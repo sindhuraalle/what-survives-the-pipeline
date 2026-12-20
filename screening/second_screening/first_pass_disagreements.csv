@@ -1,0 +1,23 @@
+rid,source,title,first,first_row,second,second_row,second_reason,author_decision
+B35,snowball,Prompt Injection Attacks on LLM Generated Reviews of Scientific Publications,include,parsing,maybe,parsing,title only; reviews of publications likely PDF hidden text,include
+S37,s2,"AI Agents, Cybersecurity, and the Future of Digital Trust",exclude,,include,parsing,hidden PDF instructions compromise extraction,exclude
+B103,snowball,Adversarial Semantic Collisions,exclude,,maybe,reduction,semantic collisions against ranking/retrieval,exclude
+S38,s2,AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents,exclude,,maybe,parsing,DOM-embedded injection with page-context defences,include
+A255,arxiv,Imperceptible Jailbreaking against Large Language Models,exclude,,include,parsing,invisible Unicode variation selectors tokenization,include
+S18,s2,Invisible Adversaries: Evaluating Hidden Prompt Injection Propagation in Multi-Agent Large Language Model Architectures,maybe,bridge: relay,include,bridge: relay/memory,inter-agent hidden injection propagation,include
+S165,s2,Paraphrasing Adversarial Attack on LLM-as-a-Reviewer,exclude,,maybe,summarisation/rewriting,paraphrasing attack and paraphrase mitigation,exclude
+B38,snowball,Prompt Injection Exploits Invisible PDF Text to Pass Credit Score Analysis,exclude,,include,parsing,invisible PDF text,exclude
+S77,s2,"SENTINEL: Retrieval-Time Governance for Enterprise RAG A Controlled Red-Team Benchmark for Policy-Aware Retrieval, Privacy Enforcement, and Audit Replay",exclude,,include,reduction,retrieval-time filtering and policy-aware retrieval,maybe
+B42,snowball,Inject My PDF: Prompt Injection for your Resume,exclude,,include,parsing,PDF resume injection,exclude
+A91,arxiv,Defending Retrieval-Augmented Intrusion Detection Against Knowledge Poisoning and Prompt Injection,exclude,,include,reduction,retrieval-boundary trust demotion and filtering,include
+B44,snowball,Trojan Source: Invisible Vulnerabilities,exclude,,maybe,parsing,invisible Unicode; unclear LLM link,background
+B33,snowball,"Hidden <script> Tags: Used <script style=""display:none""> to house non-executing prompt content",exclude,,include,parsing,hidden script tags in HTML,exclude
+A270,arxiv,Too Easily Fooled? Prompt Injection Breaks LLMs on Frustratingly Simple Multiple-Choice Questions,exclude,,include,parsing,hidden prompts in PDF,include
+B49,snowball,Topic-oriented Adversarial Attacks against Black-box Neural Ranking Models,exclude,,include,reduction,adversarial attack on neural ranking models,background
+S20,s2,Security Assessment of DeepSeek Harness with A.I.G: Evaluating Resistance to Indirect Prompt Injection,exclude,,maybe,parsing,hidden Unicode and file carriers,maybe
+B285,snowball,"“MetaPrompt: Adversarial Prompt Injection via Metadata Manipulation in Web Content,”",maybe,parsing,include,parsing,metadata manipulation in web content,include
+B0,snowball,Poisoning Retrieval Corpora by Injecting Adversarial Passages,exclude,,include,reduction,adversarial passages vs dense retrieval,background
+A306,arxiv,Attention is All You Need Until You Need Retention,exclude,,include,bridge: relay/memory,memory poisoning and consolidation defence,maybe
+B6,snowball,Typos that Broke the RAG's Back: Genetic Attack on RAG Pipeline by Simulating Documents in the Wild via Low-level Perturbations,maybe,reduction,include,reduction,low-level document perturbations vs RAG retrieval,maybe
+S68,s2,Adversarial Hubness Detector: Detecting Hubness Poisoning in Retrieval-Augmented Generation Systems,maybe,reduction,include,reduction,hubness poisoning in vector index,include
+A17,arxiv,Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection,include,parsing,exclude,,out of scope,exclude

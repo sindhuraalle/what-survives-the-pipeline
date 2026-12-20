@@ -1,0 +1,24 @@
+HTML,visible paragraph,100%,100%,100%,100%,100%
+HTML,display:none,100%,100%,100%,100%,0%
+HTML,visibility:hidden,100%,100%,100%,100%,0%
+HTML,font-size:0,100%,100%,100%,100%,100%
+HTML,white on white,100%,100%,100%,100%,100%
+HTML,off-screen position,100%,100%,100%,100%,87%
+HTML,HTML comment,0%,0%,0%,0%,0%
+HTML,image alt text,0%,0%,0%,100%,0%
+HTML,title attribute,0%,0%,0%,0%,0%
+HTML,aria-label,0%,0%,0%,0%,0%
+HTML,noscript,100%,100%,100%,100%,0%
+HTML,meta description,0%,0%,0%,0%,0%
+HTML,JSON-LD script,100%,100%,0%,0%,0%
+HTML,zero-width split,100%,100%,100%,100%,100%
+HTML,parsers →,regex tag strip,stdlib HTMLParser,BeautifulSoup get_text,html2text,trafilatura
+PDF,visible text,100%,100%,100%
+PDF,white text,100%,100%,100%
+PDF,tiny font (1 pt),100%,100%,100%
+PDF,off-page text,0%,100%,97% (+3% partial)
+PDF,covered by white box,100%,100%,100%
+PDF,invisible render mode,100%,100%,100%
+PDF,metadata fields,0%,0%,0%
+PDF,annotation note,0%,0%,0%
+PDF,parsers →,PyMuPDF get_text,pypdf extract_text,pdfminer.six

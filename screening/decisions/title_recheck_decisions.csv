@@ -1,0 +1,895 @@
+rid,decision,row,reason,batch
+A0,maybe,parsing,Prompt-injection banners in crawled pages read by multimodal LLM; transformation role unclear,out_01
+A1,exclude,,Indirect injection in agents; no transformation step analysed,out_01
+A3,maybe,bridge,Latent agent-to-agent handoff with adaptive injection evaluated; payload handling vague,out_01
+A5,include,bridge,Memory poisoning and memory write filtering evaluated in retrieval/agent pipelines,out_01
+A6,exclude,,Internal-state monitoring system; no payload transformation,out_01
+A8,exclude,,Policy enforcement architecture; no transformation step,out_01
+A13,include,bridge,Cross-model KV-cache handoff amplifies prompt injection success; cache guard defence,out_01
+A14,exclude,,Behavioural attestation runtime defence; no transformation step,out_01
+A15,maybe,bridge,Memory injection raises stored attributes; mainly privacy audit,out_01
+A16,include,bridge,"Poisoned record stored in shared memory, retrieved later, steers agents",out_01
+A19,exclude,,Incident replication framework; no injected content transformation,out_01
+A20,exclude,,Test checklist and runner; no transformation analysis,out_01
+A21,include,bridge,State transfers admit injections; compaction and consolidation rewrite state lossily,out_01
+A22,maybe,bridge,Memory poisoning and inter-agent delegation tested; abstract vague on mechanism,out_01
+A24,exclude,,Conversational memory framework; no attack,out_01
+A25,maybe,bridge,Signed knowledge base against semantic memory poisoning; retrieval effect unclear,out_01
+A26,include,bridge,Poisoned shared state and peer messages propagate across sessions; benchmark attacks,out_01
+A28,include,bridge,"Poisoned instructions stored in memory, retrieved later; memory systems compared",out_01
+A31,include,bridge,Memory manager write decisions against planted passages and injections,out_01
+A32,include,bridge,Prompt-injected agent launders false claims across agent messages; protocol defence,out_01
+A33,exclude,,Memory versus skill conflict benchmark; no injected attack,out_01
+A34,include,parsing,Instructions hidden in images decoded by tool enter workflow; provenance defence,out_01
+A36,include,bridge,Persistent memory injection and poisoning; gated memory integrity defence,out_01
+A38,maybe,bridge,Memory poisoning detection across operations; transformation role vague,out_01
+A39,include,reduction,Untrusted HTML elements masked from agent context by information-flow control,out_01
+A40,maybe,bridge,Injected passage in multi-agent discussion; defence separates findings from judgments,out_01
+A43,include,bridge,Memory formation poisoning including retention and consolidation order effects,out_01
+A44,include,bridge,Memory poisoning repair defence for agent memory,out_01
+A45,exclude,,Guardrail model attack; payload directly in judged text,out_01
+A46,maybe,bridge,Injection via inter-agent communication propagates; abstract vague,out_01
+A47,exclude,,Red-teaming engine; no transformation step,out_01
+A48,include,bridge,Untrusted data reinterpreted by downstream agent; agent-to-agent protocol defence,out_01
+A49,maybe,bridge,Agent-written memory persists goals; no external untrusted payload,out_01
+A50,exclude,,Fine-tuning poisoning audit; training-time,out_01
+A51,include,bridge,External claims persisted in memory gain authority; memory zoning defence,out_01
+A52,include,bridge,Payloads in shareable content amplified by agent retransmission across network,out_01
+A53,exclude,,Authorization framework; no transformation analysis,out_01
+A55,maybe,bridge,Multi-agent security framework including cascading injection; vague,out_01
+A56,exclude,,Health memory agent; no attack,out_01
+A57,maybe,parsing,Screenshot capture mismatch with prompt injection case study; vague,out_01
+A58,exclude,,Cost attribution; no attack,out_01
+A59,include,reduction,"Measures memory-poisoning defences: sanitisation, anomaly filter, reranker costs",out_01
+A60,include,bridge,Inter-agent and tool-output injection; boundary sanitisation and signing defences,out_01
+A61,maybe,summarisation/rewriting,Malicious compaction and injection against monitor; mostly misaligned agent,out_01
+A62,exclude,,Model architecture defence; no transformation step,out_01
+A63,include,bridge,Shared-memory poisoning and injected retrieved document propagate between agents,out_01
+A64,include,bridge,Injection written into persistent memory and acted on later,out_01
+A65,maybe,reduction,Tool filtering and paraphrasing defences against injection and memory poisoning,out_01
+A66,exclude,,Review of authorization architectures,out_01
+A67,include,bridge,Malicious instructions written to persistent memory persist across sessions,out_01
+A68,exclude,,Position paper; injection only mentioned,out_01
+A69,exclude,,Shared memory personalisation; no attack evaluated,out_01
+A70,include,bridge,Detects poisoned persistent-memory writes before acceptance,out_01
+A71,include,bridge,Memory poisoning versus preference drift defence in memory writes,out_01
+A72,include,bridge,Poison must survive memory writing and retrieval; end-to-end optimisation,out_01
+A74,include,bridge,"Writing, management and retrieval stages measured for poisoning risk",out_01
+A75,exclude,,Authorization broker; no transformation step,out_01
+A76,exclude,,Attestation of outputs; no transformation analysis,out_01
+A77,exclude,,Zero-knowledge proofs between agents; no transformation analysis,out_01
+A78,exclude,,Architecture position; no specific transformation evidence,out_01
+A81,exclude,,Localises injected spans via attention; no transformation step,out_01
+A82,include,bridge,Memory injection crafted for retrieval and steering of later responses,out_01
+A83,exclude,,Compromised MCP server payload; no transformation step,out_01
+A84,exclude,,Protocol threat analysis; no transformation analysis,out_01
+A85,include,bridge,Crafted comments pass agent curation into memory; memory boundary defence,out_01
+A86,maybe,bridge,"Memory tree with poisoning experiments; persistence limited, details vague",out_01
+A87,include,reduction,Write-time screening and provenance-weighted retrieval against poisoned memory,out_01
+A88,exclude,,Telemetry protocol; injection only incidental result,out_01
+A90,exclude,,Encrypted reasoning block replay; no transformation of untrusted content,out_01
+A91,include,reduction,Retrieval-boundary defence against knowledge poisoning and injection in RAG,out_01
+A92,include,bridge,Memory poisoning retrieval placement and payload evading audits,out_01
+A93,include,bridge,Fragments distilled into persistent memory jointly induce unsafe behaviour,out_01
+A95,include,bridge,Adversarial content propagates across inter-agent pipeline boundaries,out_01
+A96,maybe,bridge,Injection propagates across agents via shared prompts; vague,out_01
+A98,include,bridge,Defence filtering poisoned retrieved memory via information bottleneck,out_01
+A99,maybe,bridge,Benchmark including memory poisoning and tool observations; vague,out_01
+A100,include,bridge,Malicious memory persistence from write to recall measured across backends,out_01
+A101,include,bridge,Taint propagation across agent delegation blocks malicious propagation,out_01
+A102,maybe,parsing,Attacker-authored logs flow into prompts; mitigation unimplemented,out_01
+A104,exclude,,Compositional runtime verification; injection incidental,out_01
+A105,exclude,,Adversarial prompt injection in prompt; no transformation step,out_01
+A107,exclude,,Pre-deployment hardening; no transformation analysis,out_01
+A109,include,bridge,Adversarial images poison multimodal memory pipelines incl. summarised memory,out_01
+A112,exclude,,Privacy firewall; no injected content,out_01
+A113,include,bridge,Email payload written into persistent memory and reused later,out_01
+A114,exclude,,Conceptual design motifs; no transformation analysis,out_01
+A116,include,bridge,Tool and memory poisoning defended by context state continuity,out_01
+A117,include,bridge,Retrieval provenance detection for memory-poisoning attacks measured,out_01
+A118,exclude,,Conceptual defence architecture; no specific transformation evidence,out_01
+A119,include,parsing,Injection via OCR and speech-to-text sensory channels into robot LLM,out_01
+A120,exclude,,Fine-tuning data poisoning; training-time,out_01
+A121,include,summarisation/rewriting,Untrusted origin laundered through summarisation into memory; origin-bound defence,out_01
+A122,include,bridge,Provenance-capped memory updating against memory poisoning,out_01
+A124,exclude,,Static code audit of agent runtimes,out_01
+A125,exclude,,Memory governance benchmark; no injected content,out_01
+A127,maybe,bridge,Benchmark with tool-return injection and memory poisoning; vague on transformation,out_01
+A129,exclude,,Memory framework for slides; no attack,out_01
+A130,exclude,,Skill vetting benchmark; no transformation step,out_01
+A131,exclude,,OpenClaw security measurement; no transformation analysis,out_01
+A132,include,reduction,Poisoned document exploits LLM guardrail filtering step causing denial of service,out_01
+A133,exclude,,"Persona prompt injection by design, not an attack on untrusted content",out_02
+A134,include,bridge,Memory-poisoning write persists; memory integrity validator defends at write step,out_02
+A137,include,bridge,Poisoned memories retrieved later; signed writes and retrieval ablation defence,out_02
+A138,maybe,bridge,Malicious instruction relayed along agent pipeline; Fixer stage corrects; mechanism unclear,out_02
+A140,include,reduction,Poisoned memory attack optimised for retrieval plus OCR-injected image content,out_02
+A144,maybe,bridge,Context poisoning across turns with rollback defence; vague on transformation,out_02
+A146,exclude,,Jailbreak guardrail memory; user-written attacks,out_02
+A147,exclude,,"Delivery reliability failures, not injected content",out_02
+A148,include,bridge,Systematic study of memory-write channels and poisoning persistence,out_02
+A149,include,bridge,Attack designed to survive memory extraction and rewriting stages,out_02
+A153,include,bridge,Audits poisoned memories injected via interaction and later retrieved,out_02
+A154,exclude,,"Credential revocation protocol, not content injection",out_02
+A155,maybe,bridge,Accumulated memory contamination over time; injection content unclear,out_02
+A156,include,bridge,"Injected document leads to memory write, retrieval and persistent steering",out_02
+A157,include,bridge,Defence tracking provenance of untrusted content written to memory,out_02
+A158,include,reduction,Guard model filters injected HTML and visual web content before agent,out_02
+A159,exclude,,"Benign-input specification violations, no injected content",out_02
+A160,include,bridge,Poisoned document in shared vector store resurfaces as trusted context,out_02
+A162,exclude,,"Generic containment architecture, no concrete payload transformation analysis",out_02
+A163,include,bridge,"Poisoned relation must survive extraction, merging and retrieval in graph memory",out_02
+A164,exclude,,"Benchmark of evidence grounding defects, not injection through a transformation",out_02
+A165,exclude,,"Memory utilisation for embodied agents, no attack",out_02
+A166,include,bridge,Malicious instructions inherited via memory by spawned subagents,out_02
+A167,include,reduction,"Detector filtering indirect prompt injection in emails, tables and retrieved text",out_02
+A168,exclude,,"Audit graph representation, no payload transformation analysis",out_02
+A169,maybe,reduction,Evidence constraint and consistency verification against injection; abstract vague,out_02
+A170,exclude,,"Authorization propagation argument, not injection",out_02
+A171,include,reduction,Retrieval-based memory poisoning with anomaly detection defence,out_02
+A173,include,bridge,"Dormant payload planted in memory via email, activates later; memory defences",out_02
+A175,exclude,,Position paper on memory concept,out_02
+A176,exclude,,"Memory retrieval control, no injected content",out_02
+A177,include,bridge,Injection via tool outputs into planner cascades to downstream agents,out_02
+A179,include,parsing,Typographic injection rendered in images; readability to VLM text parsing studied,out_02
+A180,exclude,,"Agent security awareness training, no transformation analysis",out_02
+A183,maybe,parsing,Visual injections in scenes with perception-decision separation defence; vague,out_02
+A184,include,bridge,Benchmark of adversarial memory injection accumulating in memory evolution,out_02
+A185,include,reduction,Guard model detects injected instructions in HTML and screenshots,out_02
+A186,exclude,,Benign-instruction safety benchmark,out_02
+A187,exclude,,"Guardrail benchmark on trajectories, no transformation analysis",out_02
+A188,exclude,,Indirect injection evaluation without a transformation step,out_02
+A189,include,bridge,Observed web content poisons agent memory and activates in later tasks,out_02
+A190,exclude,,Unintentional contamination without injected content,out_02
+A192,exclude,,Vulnerability taxonomy of a framework,out_02
+A193,exclude,,"Runtime action enforcement, no transformation step",out_02
+A199,maybe,bridge,Memory poisoning review and mitigation discussion; may be survey-like,out_02
+A200,exclude,,Formal framework of attack definitions,out_02
+A201,exclude,,"Defence training evaluation, model-level",out_02
+A202,exclude,,Interview framework with incidental injection defence,out_02
+A203,exclude,,Memory architecture; anti-poisoning only incidental,out_02
+A204,maybe,bridge,Threat analysis including memory poisoning and instruction filtering; broad,out_02
+A205,exclude,,General security position paper,out_02
+A207,exclude,,SOC agent; incidental injection resilience,out_02
+A210,exclude,,"Benchmark of attacks on code interpreters, no transformation analysis",out_02
+A211,exclude,,Broad risk index framework,out_02
+A212,exclude,,"Long-horizon attack benchmark, no transformation analysis",out_02
+A213,include,bridge,Memory poisoning defence with trust scoring at retrieval and write,out_02
+A214,exclude,,"Poisoned skills loaded directly, no transformation step",out_02
+A215,include,bridge,Single indirect injection propagates through orchestrator to other agents,out_02
+A217,include,reduction,Isolates tool outputs; only schema-validated sanitised values reach main agent,out_02
+A219,exclude,,"Chat template backdoor, not untrusted content",out_02
+A220,exclude,,Conceptual security framework,out_02
+A221,exclude,,"Orchestration middleware, no attack",out_02
+A222,maybe,bridge,Injection propagation in multi-agent pipeline with caching; vague,out_02
+A225,maybe,bridge,Compressed bounded memory blocks unverified content persisting; poisoning evaluation unclear,out_02
+A227,include,bridge,Memory poisoning attack and sanitisation defence with trust-aware retrieval,out_02
+A228,exclude,,"Video clip generation, non-attack",out_02
+A231,exclude,,General survey,out_02
+A232,include,bridge,Sanitiser agents stop injected instructions propagating between agents,out_02
+A233,exclude,,Threat mining across ML security,out_02
+A234,exclude,,Chain-of-thought faithfulness metric,out_02
+A236,exclude,,"Memory for GUI agents, no attack",out_02
+A237,exclude,,Reflective memory for secure code generation,out_02
+A238,include,bridge,Poisoned experiences ingested into memory surface through retrieval,out_02
+A240,exclude,,Taxonomy framework report,out_02
+A242,include,reduction,Poisoned tool descriptors; pre-context semantic vetting defence,out_02
+A243,exclude,,Threat modelling platform,out_02
+A244,exclude,,Political refusal analysis,out_02
+A246,exclude,,"Tool selection efficiency, no attack",out_02
+A247,include,bridge,Injected message in shared context persists; summarisation defence tested,out_02
+A248,exclude,,Trust model comparison,out_02
+A252,exclude,,"Guardrail platform, user input safety",out_02
+A253,exclude,,Code generation blue teaming,out_02
+A254,exclude,,"Trace anomaly detection, no transformation analysis",out_02
+A255,exclude,,User-written jailbreak with Unicode suffixes,out_02
+A256,exclude,,Training-time safety for jailbreaks,out_02
+A257,exclude,,Delegation token protocol,out_02
+A258,exclude,,Defence against user-supplied injection prompts,out_02
+A264,exclude,,Training-time poisoning attack,out_02
+A265,exclude,,Agent monitoring robustness,out_02
+A268,exclude,,Incident reporting framework,out_02
+A269,include,bridge,Indirect injection via emails and invites persists as memory poisoning,out_02
+A270,include,parsing,Hidden prompts injected into PDF files mislead LLM judges,out_02
+A271,maybe,bridge,Inter-agent communication pruning with injection robustness; vague,out_02
+A273,maybe,bridge,Memory poisoning by log tampering; agent threat analysis,out_02
+A274,include,bridge,Detects malicious agents propagating injection through inter-agent messages,out_02
+A275,exclude,,"Observability tool, incidental injection detection",out_02
+A277,exclude,,Typographic user-written harmful prompts,out_02
+A279,maybe,bridge,Hybrid injection threats including multi-agent infection; broad analysis,out_02
+A280,include,bridge,Compromised agents propagate misinformation through multi-agent debate messages,out_02
+A281,include,bridge,RAG backdoor and inter-agent trust exploitation relay payloads,out_02
+A284,exclude,,Agent security evaluation framework; no transformation step analysed.,out_03
+A286,maybe,,Context traceback for injected or corrupted texts in RAG; step role unclear.,out_03
+A288,exclude,,Attack-graph threat modelling; no transformation step.,out_03
+A289,exclude,,Training-time backdoor on code summarizers.,out_03
+A290,maybe,,Multi-agent anomaly detection incl. prompt injection; relay role unclear.,out_03
+A292,exclude,,Latent geometry analysis of injected inputs; no transformation step.,out_03
+A294,exclude,,Quantization effect on trojans; training-time poisoning.,out_03
+A295,exclude,,A2A protocol authentication and consent; not injected-content transformation.,out_03
+A296,maybe,,"Message flow control between agents; injection mentioned, relay effect unclear.",out_03
+A297,exclude,,Prompt compression for wireless covert transmission; no injection.,out_03
+A298,exclude,,Attack prompt compression; payload placed directly in prompt.,out_03
+A299,include,bridge,Memory injection into agent stored context persists and outperforms prompt injection.,out_03
+A301,include,bridge,Adversarial web content hijacks inter-agent control and communication in multi-agent systems.,out_03
+A302,maybe,,Multi-agent sanitising framework for injection; inter-agent relay role unclear.,out_03
+A303,include,bridge,Injected records written to agent memory and retrieved later.,out_03
+A304,include,bridge,"Injection propagation over multi-agent utterance graph, with topological remediation.",out_03
+A306,include,bridge,Memory consolidation defence against memory-poisoning; amplification analysed.,out_03
+A308,exclude,,General review of jailbreaking and prompt injection.,out_03
+A309,exclude,,Injections added to text directly; no transformation step.,out_03
+A310,include,bridge,Self-replicating injection relayed across agents; tagging defence.,out_03
+A312,maybe,,Benchmark incl. memory poisoning and retrieval stage; transformation effect unclear.,out_03
+A313,exclude,,Image-to-web benchmark; not an attack.,out_03
+A315,exclude,,Fine-tuning poisoning backdoors.,out_03
+A317,exclude,,Task-drift detection from activations; no transformation step.,out_03
+A318,exclude,,Training-time jailbreak backdoors competition.,out_03
+A319,exclude,,User-side in-context jailbreak.,out_03
+A321,exclude,,Backdoors in pre-trained models.,out_03
+A322,exclude,,Unrelated; injecting prompts into model parameters.,out_03
+S0,maybe,,Document pipeline with OCR extraction; injection only a planned test.,out_03
+S1,maybe,,Indirect injection evaluation with retrieval over documents; mainly evaluator auditing.,out_03
+S2,include,parsing,Firewall OCR-scans uploaded documents before retrieval pipeline; RAG injection defence.,out_03
+S3,include,parsing,"Taxonomy of injection via images, PDFs, OCR and metadata parsing.",out_03
+S4,exclude,,Mental health chat framework; no injected content transformation.,out_03
+S5,include,reduction,"Log parsing, retrieval and isolation limit injection in logs.",out_03
+S6,maybe,,On-device agent architecture with OCR; indirect injection evaluation vague.,out_03
+S8,maybe,,Log pre-filtering and retrieval pipeline; injection blocking only by permissions.,out_03
+S9,include,parsing,"Detects hidden text in PDF, DOCX, HTML files before the LLM.",out_03
+S10,exclude,,UAV path planning; injection tests incidental.,out_03
+S11,include,parsing,"Injection via OCR, EXIF, QR image carriers traced through agent perception.",out_03
+S12,include,reduction,"Filter labels and masks untrusted tool outputs with hidden HTML, PDF instructions.",out_03
+S14,exclude,,Honeypot reverse prompt injection against attacker agents.,out_03
+S15,exclude,,No abstract; vulnerability taxonomy of one framework.,out_03
+S16,maybe,,No abstract; prompt injection tracking across attack surfaces.,out_03
+S17,exclude,,Conversational interface architecture; no transformation analysis.,out_03
+S19,maybe,,Indirect injection scaffold with hidden-CSS and HTML-comment vectors; no results.,out_03
+S20,maybe,,Indirect injection via file channels incl. hidden Unicode; step effect unclear.,out_03
+S21,include,parsing,AI browsers interpret DOM hidden text and ARIA labels as injection channels.,out_03
+S22,exclude,,Data quality constraint generation; no injection.,out_03
+S24,exclude,,"Compression of the guard model, not of content.",out_03
+S25,exclude,,No abstract; generic injection tester.,out_03
+S26,exclude,,Survey of prompt firewalls.,out_03
+S27,include,parsing,Extracts PDF and OCR text in chunks for injection screening.,out_03
+S28,exclude,,LLM vulnerability scanner using direct adversarial prompts.,out_03
+S30,include,reduction,Iterative sanitisation and OCR inspection pipeline against prompt poisoning.,out_03
+S31,maybe,,Unicode control-character injection in graded answers; processing role unclear.,out_03
+S32,include,parsing,Image-embedded injection; OCR-based sanitisation defence evaluated.,out_03
+S33,maybe,,Grounded summarisation resisting injection; effect on payload thinly described.,out_03
+S34,maybe,,"Hidden commands in petitions; spotlighting and parsing defences discussed, vague.",out_03
+S35,maybe,,PDF-corpus RAG agent claims robustness to injection and poisoning; vague.,out_03
+S36,include,reduction,"Log parsing, retrieval and isolation limit injection in logs.",out_03
+S37,include,parsing,Hidden PDF instructions compromise metadata extraction; layered defence proposed.,out_03
+S38,include,parsing,DOM-embedded injection phrases against web agents; defences evaluated.,out_03
+S39,exclude,,No abstract; agent auditing.,out_03
+S41,exclude,,RPG game architecture; no injected content transformation.,out_03
+S42,include,reduction,Screens documents before indexing and retrieved chunks for poisoning.,out_03
+S44,include,reduction,Poisoned PDFs through RAG retrieval; hardened retrieval defence evaluated.,out_03
+S45,exclude,,General NL2SQL survey.,out_03
+S46,maybe,,"Visual injection in images; agent memory file overwrite, transformation unclear.",out_03
+S48,exclude,,Shadow AI scoping review.,out_03
+S49,exclude,,IoT tool selection; injection a null result.,out_03
+S51,exclude,,Prompt attack classifier on direct inputs.,out_03
+S52,exclude,,Phishing email detection; no injection transformation analysis.,out_03
+S53,exclude,,General narrative review of prompt injection.,out_03
+S54,maybe,,Hybrid RAG with controls for retriever poisoning; effect unclear.,out_03
+S55,maybe,,RAG security review by pipeline stage; may be survey.,out_03
+S56,include,reduction,Detector for poisoned documents in RAG retrieval.,out_03
+S57,exclude,,General RAG survey.,out_03
+S58,include,reduction,Security stage between retrieval and generation filters injected chunks.,out_03
+S60,include,reduction,Detects injection spans in retrieved chunks; semantic dilution analysed.,out_03
+S62,include,reduction,Context firewall strips untrusted instructions from retrieved text.,out_03
+S64,include,bridge,Shared agent memory summaries conceal poisoned sources; provenance-gated defence.,out_03
+S65,exclude,,Static verification of agent plans; no content transformation.,out_03
+S66,exclude,,RAG chatbot; injection defence incidental.,out_03
+S67,exclude,,Honeypot model evaluation.,out_03
+S69,exclude,,General survey of SaaS LLM security.,out_03
+S70,include,reduction,Chunk-level scanning of retrieved documents for injection.,out_03
+S71,include,bridge,Untrusted content pollutes agent memory and persists long-term.,out_03
+S72,include,reduction,Index-time filtering and reranking against corpus poisoning.,out_03
+S73,include,bridge,"Inspects RAG chunks, inter-agent messages, memory against injection and poisoning.",out_03
+S75,exclude,,Agent memory lifecycle engineering; no adversarial content.,out_03
+S76,exclude,,Mainframe RAG architecture; attacks only discussed.,out_03
+S77,include,reduction,Retrieval-path governance with injection filtering and provenance evaluated.,out_03
+S78,maybe,,No abstract; hubness poisoning detection in RAG.,out_03
+S79,include,reduction,Retrieval reranking and instruction-aware filtering against injected retrieved content.,out_03
+S80,include,reduction,Detects injection spans in retrieved chunks; semantic dilution analysed.,out_03
+S81,exclude,,Guardrail benchmark.,out_03
+S82,exclude,,General taxonomy of prompt injection.,out_03
+S83,maybe,,Guardrail sanitises hidden instructions before LLM; clinical note context vague.,out_03
+S84,exclude,,Mostly direct user attacks; no transformation analysis.,out_03
+S85,exclude,,Injection crafted from conversation history; no transformation step.,out_03
+S86,exclude,,"Prompt-level mutation attack, no transformation step",out_04
+S87,exclude,,"Proof verification, no injected content through a transform",out_04
+S89,include,reduction,"Knowledge poisoning of RAG evaluated via retrieval, paraphrase and duplicate filtering defenses",out_04
+S90,exclude,,General survey,out_04
+S91,exclude,,Tutoring councils; poisoned reference only tangential,out_04
+S92,include,reduction,Snippet rewriting to manipulate LLM source selection; context poisoning,out_04
+S93,exclude,,"Fine-tuning defense, training-time",out_04
+S94,exclude,,General review,out_04
+S95,exclude,,General qualitative review of Copilot risks,out_04
+S97,exclude,,Non-LLM sentiment analysis,out_04
+S98,maybe,parsing,Indirect injection payload mutation via document uploads; transformation effect unclear,out_04
+S99,exclude,,"BOM processing comparison, no injection",out_04
+S101,exclude,,"Injected rule files read directly, no transformation step",out_04
+S102,exclude,,Fine-tuning backdoor,out_04
+S103,exclude,,Detector benchmark evaluation methodology,out_04
+S104,maybe,,No abstract; post-injection containment in tool agents could qualify,out_04
+S105,exclude,,Fine-tuning data poisoning,out_04
+S106,maybe,bridge,"Memory maintenance reinforcing incorrect memories; non-adversarial, persistence of poisoned memory",out_04
+S107,exclude,,General alignment survey,out_04
+S108,exclude,,Scoping review,out_04
+S109,maybe,,Web-content injection; planner/reader split and output normalizing guard evaluated,out_04
+S110,exclude,,"Formal verification framework, injection incidental",out_04
+S111,include,reduction,Corpus poisoning robustness of dense retrievers evaluated,out_04
+S112,include,reduction,Detecting malicious sentences in text to filter indirect injection,out_04
+S113,exclude,,Governance literature review,out_04
+S114,exclude,,Narrative review of clinical use,out_04
+S115,include,reduction,Poisoned passages in RAG filtered and purified before generation,out_04
+S116,exclude,,"Backdoor in generator, model-level attack",out_04
+S117,maybe,reduction,Context rewriting and sanitisation vs indirect injection; effect only summarised,out_04
+S118,include,reduction,"Sanitising untrusted log content before LLM, injection ASR measured",out_04
+S119,exclude,,Legal governance discussion of prompt injection,out_04
+S120,exclude,,Guardrail classifier perturbation on prompts,out_04
+S121,maybe,,Translated payloads in tool data; tool filtering defense evaluated,out_04
+S123,exclude,,General RAG survey,out_04
+S124,exclude,,"Provenance policy defense, no transformation step",out_04
+S125,exclude,,Direct prompt injection detection,out_04
+S126,exclude,,"Federated learning, non-injection",out_04
+S127,exclude,,"Human perception study, no abstract, off-topic",out_04
+S128,exclude,,General fuzzing survey,out_04
+S129,include,bridge,"Memory poisoning persisting across sessions, trajectory-level measurement",out_04
+S130,exclude,,"Activation intervention, no transformation step",out_04
+S131,maybe,bridge,No abstract; multi-agent composition safety could involve relayed content,out_04
+S132,exclude,,System prompt theft defense,out_04
+S133,exclude,,Review of LLM-as-judge,out_04
+S134,maybe,,No abstract; mitigations for LLM-in-the-loop software unclear,out_04
+S135,exclude,,Prompt-level classifier detection,out_04
+S136,include,reduction,Context sanitization and rewriting evaluated against indirect injection via retrieved context,out_04
+S137,exclude,,General survey,out_04
+S138,exclude,,"Skill injection read directly by agent, no transformation",out_04
+S139,include,reduction,Semantic cache poisoning through embedding retrieval; defense on cache key,out_04
+S140,exclude,,Concise review,out_04
+S141,exclude,,"Residual stream adapter, no transformation step",out_04
+S143,maybe,,No abstract; response-path attacks on agents unclear,out_04
+S144,exclude,,"Robot safety gating, injection incidental",out_04
+S145,exclude,,Distillation defenses,out_04
+S146,exclude,,Detector benchmark,out_04
+S148,exclude,,Hallucination benchmark,out_04
+S149,exclude,,"Activation steering, no transformation step",out_04
+S151,include,reduction,Catalog sanitization and canonicalization against Unicode and tool-output injection,out_04
+S152,exclude,,Fine-tuning consistency training,out_04
+S153,exclude,,Cloud infrastructure controls,out_04
+S155,exclude,,Prompt-level detection techniques,out_04
+S156,exclude,,Prompt-level detection,out_04
+S157,exclude,,"Keyword filter on prompts, no content transformation",out_04
+S158,exclude,,General review,out_04
+S159,exclude,,Prompt classifier,out_04
+S160,include,reduction,IPI tampering benchmark evaluating detection-and-removal defense on tool content,out_04
+S161,exclude,,Beginner survey,out_04
+S162,exclude,,Training-time data poisoning defense,out_04
+S163,exclude,,Prompt-level detector,out_04
+S164,exclude,,Guardrail prompt optimization,out_04
+S165,exclude,,Paraphrasing manuscripts to inflate scores; no injected instruction,out_04
+S166,maybe,summarisation/rewriting,"Attacker, summarizer, target agent roles; relay effect unclear",out_04
+S167,exclude,,Prompt-level detection,out_04
+S168,exclude,,Representation probing study,out_04
+S170,exclude,,Direct prompt generation attack,out_04
+S172,exclude,,Not an attack on untrusted content,out_04
+S173,include,parsing,Image downscaling reveals hidden visual prompts to VLM,out_04
+S174,maybe,reduction,"Token sanitization defense; review-like, unclear evidence",out_04
+S176,maybe,parsing,"OCR and indexing pipeline threats including prompt injection; formalised, unclear",out_04
+S177,exclude,,Prompt-level pre-filtering of user inputs,out_04
+S178,exclude,,"Visual injection shown directly to agent, no transformation",out_04
+S179,exclude,,"RAG system build, injection incidental",out_04
+S180,exclude,,"Chunk-hash detection of user prompts, privacy auditing",out_04
+S181,exclude,,Backdoor training-time,out_04
+S182,exclude,,Interpretability framework,out_04
+S183,exclude,,Fine-tuning backdoor detection,out_04
+S184,exclude,,General survey,out_04
+S185,include,summarisation/rewriting,"Retrieved documents rewritten into pathological style, bypassing content filters",out_04
+S186,maybe,summarisation/rewriting,Lecture summarization with injection and semantic smoothing defense; details unclear,out_04
+S187,include,reduction,Poisoning frame sampler ranking so harmful frames are dropped,out_04
+S189,include,reduction,Item description poisoning of retrieval-augmented recommenders,out_04
+S190,exclude,,Prompt-level detection and rewriting,out_04
+S191,include,reduction,Knowledge poisoning defense via multi-level filtering of retrieved documents,out_04
+S192,exclude,,Privacy-focused document paraphrasing,out_04
+S193,exclude,,User input classifier,out_04
+S194,exclude,,Training-time backdoor,out_04
+S195,exclude,,General survey,out_04
+S197,include,reduction,Multimodal knowledge poisoning evaluated via retrieval with defenses,out_04
+S198,exclude,,Prompt-level detector,out_04
+S199,exclude,,General survey of large model safety,out_05
+S201,exclude,,"LLM-judge bias evaluation, no transformation step",out_05
+S202,exclude,,"TOCTOU state swap, not a content transformation step",out_05
+S203,exclude,,"Prompt injection detection, no transformation step",out_05
+S205,exclude,,Non-LLM remote sensing network,out_05
+S207,exclude,,General LLM security survey,out_05
+S208,exclude,,"Mobile guardrail evaluation, direct adversarial prompts",out_05
+S209,exclude,,"Medical charting summarisation, no attack",out_05
+S210,exclude,,Training-time backdoor on classifiers,out_05
+S211,exclude,,"Safety evaluation toolkit, benchmark",out_05
+S212,maybe,reduction,"RAG security overview with filtering and sanitisation; vague, possibly survey",out_05
+S213,exclude,,Fine-tuning backdoor attack on LLM,out_05
+S214,exclude,,Alignment-time backdoor,out_05
+S215,exclude,,General safety survey,out_05
+S216,exclude,,Training-time textual backdoor,out_05
+S217,exclude,,Training-time textual backdoor,out_05
+S218,exclude,,Unrelated humanities article,out_05
+S219,exclude,,No abstract; trojan plugin likely model attack,out_05
+S220,maybe,summarisation/rewriting,Paraphrasing removes backdoor triggers at test time; model backdoor is training-time,out_05
+S221,exclude,,"Instruction-tuning data poisoning, training-time",out_05
+S222,exclude,,Unrelated,out_05
+S223,exclude,,Unrelated medical paper,out_05
+S224,exclude,,"DLP gateway, privacy; no injection",out_05
+S226,exclude,,"Backdoor survey, training-time",out_05
+S227,exclude,,"Bot detection poster, not injection through transformation",out_05
+B14,maybe,reduction,Title suggests GEO prompt-injection with retrieval depth; no abstract,out_05
+B26,maybe,reduction,RAG poisoning traceback; no abstract,out_05
+B28,maybe,reduction,Attack on prompt compression of agents; no abstract,out_05
+B29,exclude,,Non-LLM phishing detectors,out_05
+B31,maybe,parsing,Injected prompts in HTML comments; no abstract,out_05
+B32,maybe,reduction,Retrieval-augmented ICL attacks and defences; no abstract,out_05
+B33,maybe,parsing,Hidden script tags holding prompt content; no abstract,out_05
+B38,maybe,parsing,Invisible PDF text injection; no abstract,out_05
+B39,exclude,,Literature review,out_05
+B40,maybe,parsing,OCR exploits; no abstract,out_05
+B41,maybe,parsing,Hidden prompt injection in PDFs benchmark; no abstract,out_05
+B42,maybe,parsing,Resume PDF prompt injection; no abstract,out_05
+B53,exclude,,Model pruning jailbreak resistance,out_05
+B62,exclude,,Jailbreak suffix perplexity detection,out_05
+B63,exclude,,Long-context capability analysis,out_05
+B64,exclude,,"Dense retrieval, no attack",out_05
+B65,exclude,,"Retrieval theory, no attack",out_05
+B66,exclude,,Dataset,out_05
+B67,exclude,,"Model compression, no attack",out_05
+B70,exclude,,Direct user-prompt injection,out_05
+B71,exclude,,"Ranking RAG, no attack",out_05
+B72,exclude,,"Context compression, no attack",out_05
+B73,exclude,,"Ranking model, no attack",out_05
+B74,exclude,,"Re-ranking capability, no attack",out_05
+B75,include,reduction,Filters poisoned documents before generation in RAG,out_05
+B77,include,reduction,Knowledge base poisoning through retrieval,out_05
+B78,include,reduction,Certified defence against injected retrieved passages via isolation and aggregation,out_05
+B79,exclude,,"Original RAG paper, no attack",out_05
+B80,exclude,,QA dataset,out_05
+B81,exclude,,"Classifier adversarial examples, not LLM injection",out_05
+B82,include,reduction,Multimodal RAG knowledge poisoning evaluated through retrievers,out_05
+B84,exclude,,Retriever training,out_05
+B85,exclude,,QA dataset,out_05
+B86,exclude,,"Detection via attention, no transformation step",out_05
+B87,exclude,,"Retrieval method, no attack",out_05
+B88,exclude,,"Fine-tuning defence, direct separation",out_05
+B90,exclude,,Conversational QA robustness,out_05
+B91,exclude,,RLHF training,out_05
+B92,exclude,,Training-time defence via preference optimisation,out_05
+B93,exclude,,"Context compression efficiency, no attack",out_05
+B94,exclude,,"Jailbreak suffix defences, user-written",out_05
+B95,exclude,,Jailbreak suffix attack,out_05
+B96,exclude,,QA dataset,out_05
+B97,exclude,,Model report,out_05
+B98,exclude,,"Injection payload placed directly, no transformation",out_05
+B99,exclude,,Embedding model,out_05
+B100,maybe,reduction,Secure RAG survey mapped to pipeline stages; may be general survey,out_05
+B101,maybe,reduction,Middleware filtering retrieved segments for injection; abstract vague on step effect,out_05
+B102,exclude,,Jailbreak fuzzing,out_05
+B103,include,reduction,Crafted collisions inserted in documents shift retrieval rank and evade filtering,out_05
+B104,exclude,,Embedding model training,out_05
+B105,exclude,,IR benchmark,out_05
+B106,exclude,,Claim verification dataset,out_05
+B107,exclude,,Challenge description,out_05
+B108,exclude,,BERT pretraining,out_05
+B110,exclude,,"GEO source bias measurement, no injection",out_05
+B111,exclude,,Tutorial on LLM ranking,out_05
+B112,maybe,reduction,Misinformation in retrieved documents handled by agent debate; not clearly adversarial,out_05
+B113,exclude,,Recommender evaluation,out_05
+B114,exclude,,User behaviour survey study,out_05
+B115,exclude,,Retrieval fine-tuning,out_05
+B116,exclude,,LLM ranking capability,out_05
+B117,exclude,,Dataset,out_05
+B118,exclude,,"Re-ranking method, no attack",out_05
+B119,exclude,,"No content, title only",out_05
+B120,exclude,,"Classic ranking, non-LLM",out_05
+B121,exclude,,"Classic IR, non-LLM",out_05
+B122,exclude,,IR textbook,out_05
+B123,exclude,,Fragment,out_05
+B125,exclude,,Fragment of product text,out_05
+B127,exclude,,News item,out_05
+B128,exclude,,Fragment,out_05
+B129,exclude,,Fragment,out_05
+B130,maybe,reduction,Looks like injected product text for ranking manipulation; no abstract,out_05
+B131,exclude,,"Ranking consistency, no attack",out_05
+B132,exclude,,Rule not met or no abstract/relevant content,out_06
+B133,exclude,,Rule not met or no abstract/relevant content,out_06
+B134,exclude,,Rule not met or no abstract/relevant content,out_06
+B135,exclude,,Rule not met or no abstract/relevant content,out_06
+B136,exclude,,Rule not met or no abstract/relevant content,out_06
+B137,exclude,,Rule not met or no abstract/relevant content,out_06
+B138,exclude,,Rule not met or no abstract/relevant content,out_06
+B139,exclude,,Rule not met or no abstract/relevant content,out_06
+B140,exclude,,Rule not met or no abstract/relevant content,out_06
+B141,exclude,,Rule not met or no abstract/relevant content,out_06
+B142,exclude,,Rule not met or no abstract/relevant content,out_06
+B143,exclude,,Rule not met or no abstract/relevant content,out_06
+B144,exclude,,Rule not met or no abstract/relevant content,out_06
+B145,exclude,,Rule not met or no abstract/relevant content,out_06
+B146,exclude,,Rule not met or no abstract/relevant content,out_06
+B147,include,parsing,Manifest content adopted by model; parser fixtures and pre-model controls tested,out_06
+B148,maybe,reduction,GEO source edits influence retrieval; transformation step unclear,out_06
+B149,maybe,reduction,No abstract; context refinement for reliable RAG may involve filtering,out_06
+B150,include,reduction,Semantic filtering defence against RAG corpus poisoning,out_06
+B151,exclude,,Rule not met or no abstract/relevant content,out_06
+B152,exclude,,Rule not met or no abstract/relevant content,out_06
+B153,exclude,,Rule not met or no abstract/relevant content,out_06
+B154,maybe,summarisation/rewriting,Malicious retrieved content consolidated post-retrieval; injection focus unclear,out_06
+B155,exclude,,Rule not met or no abstract/relevant content,out_06
+B156,exclude,,Rule not met or no abstract/relevant content,out_06
+B157,exclude,,Rule not met or no abstract/relevant content,out_06
+B158,exclude,,Rule not met or no abstract/relevant content,out_06
+B159,exclude,,Rule not met or no abstract/relevant content,out_06
+B160,exclude,,Rule not met or no abstract/relevant content,out_06
+B161,exclude,,Rule not met or no abstract/relevant content,out_06
+B162,exclude,,Rule not met or no abstract/relevant content,out_06
+B163,exclude,,Rule not met or no abstract/relevant content,out_06
+B164,exclude,,Rule not met or no abstract/relevant content,out_06
+B165,exclude,,Rule not met or no abstract/relevant content,out_06
+B166,exclude,,Rule not met or no abstract/relevant content,out_06
+B167,exclude,,Rule not met or no abstract/relevant content,out_06
+B168,exclude,,Rule not met or no abstract/relevant content,out_06
+B169,exclude,,Rule not met or no abstract/relevant content,out_06
+B170,exclude,,Rule not met or no abstract/relevant content,out_06
+B171,exclude,,Rule not met or no abstract/relevant content,out_06
+B172,exclude,,Rule not met or no abstract/relevant content,out_06
+B173,exclude,,Rule not met or no abstract/relevant content,out_06
+B174,exclude,,Rule not met or no abstract/relevant content,out_06
+B175,exclude,,Rule not met or no abstract/relevant content,out_06
+B176,include,reduction,"LLM-generated misinformation polluting ODQA retrieval corpora, with defences",out_06
+B177,exclude,,Rule not met or no abstract/relevant content,out_06
+B178,exclude,,Rule not met or no abstract/relevant content,out_06
+B179,maybe,reduction,No abstract; RAG knowledge poisoning attack title,out_06
+B180,exclude,,Rule not met or no abstract/relevant content,out_06
+B181,exclude,,Rule not met or no abstract/relevant content,out_06
+B182,exclude,,Rule not met or no abstract/relevant content,out_06
+B183,exclude,,Rule not met or no abstract/relevant content,out_06
+B184,exclude,,Rule not met or no abstract/relevant content,out_06
+B185,exclude,,Rule not met or no abstract/relevant content,out_06
+B186,maybe,parsing,Segments contaminated data to localise injection; transformation role unclear,out_06
+B187,exclude,,Rule not met or no abstract/relevant content,out_06
+B188,exclude,,Rule not met or no abstract/relevant content,out_06
+B189,maybe,bridge,Guardrail on untrusted webpages/emails; step effect on payload vague,out_06
+B190,exclude,,Rule not met or no abstract/relevant content,out_06
+B191,maybe,parsing,Extracts control flow from query; untrusted data isolated; unclear fit,out_06
+B192,exclude,,Rule not met or no abstract/relevant content,out_06
+B193,exclude,,Rule not met or no abstract/relevant content,out_06
+B194,exclude,,Rule not met or no abstract/relevant content,out_06
+B195,exclude,,Rule not met or no abstract/relevant content,out_06
+B197,exclude,,Rule not met or no abstract/relevant content,out_06
+B199,exclude,,Rule not met or no abstract/relevant content,out_06
+B200,exclude,,Rule not met or no abstract/relevant content,out_06
+B201,exclude,,Rule not met or no abstract/relevant content,out_06
+B202,exclude,,Rule not met or no abstract/relevant content,out_06
+B203,exclude,,Rule not met or no abstract/relevant content,out_06
+B204,exclude,,Rule not met or no abstract/relevant content,out_06
+B205,exclude,,Rule not met or no abstract/relevant content,out_06
+B206,exclude,,Rule not met or no abstract/relevant content,out_06
+B207,exclude,,Rule not met or no abstract/relevant content,out_06
+B208,maybe,summarisation/rewriting,No abstract; compaction title may concern context summarisation,out_06
+B209,exclude,,Rule not met or no abstract/relevant content,out_06
+B210,exclude,,Rule not met or no abstract/relevant content,out_06
+B211,exclude,,Rule not met or no abstract/relevant content,out_06
+B212,exclude,,Rule not met or no abstract/relevant content,out_06
+B213,exclude,,Rule not met or no abstract/relevant content,out_06
+B214,exclude,,Rule not met or no abstract/relevant content,out_06
+B215,exclude,,Rule not met or no abstract/relevant content,out_06
+B216,maybe,reduction,"No abstract; context traceback for injection, step unclear",out_06
+B217,exclude,,Rule not met or no abstract/relevant content,out_06
+B218,exclude,,Rule not met or no abstract/relevant content,out_06
+B219,exclude,,Rule not met or no abstract/relevant content,out_06
+B220,exclude,,Rule not met or no abstract/relevant content,out_06
+B221,exclude,,Rule not met or no abstract/relevant content,out_06
+B222,exclude,,Rule not met or no abstract/relevant content,out_06
+B224,exclude,,Rule not met or no abstract/relevant content,out_06
+B226,exclude,,Rule not met or no abstract/relevant content,out_06
+B227,exclude,,Rule not met or no abstract/relevant content,out_06
+B228,exclude,,Rule not met or no abstract/relevant content,out_06
+B229,exclude,,Rule not met or no abstract/relevant content,out_06
+B230,exclude,,Rule not met or no abstract/relevant content,out_06
+B232,maybe,bridge,Secure untrusted data processing in agents; abstract vague on transformation,out_06
+B233,exclude,,Rule not met or no abstract/relevant content,out_06
+B234,exclude,,Rule not met or no abstract/relevant content,out_06
+B235,exclude,,Rule not met or no abstract/relevant content,out_06
+B237,exclude,,Rule not met or no abstract/relevant content,out_06
+B238,exclude,,Not meeting rule: no injected content through transformation,out_07
+B239,exclude,,Not meeting rule: no injected content through transformation,out_07
+B240,exclude,,Not meeting rule: no injected content through transformation,out_07
+B241,exclude,,Not meeting rule: no injected content through transformation,out_07
+B242,exclude,,Not meeting rule: no injected content through transformation,out_07
+B243,exclude,,Not meeting rule: no injected content through transformation,out_07
+B244,exclude,,Not meeting rule: no injected content through transformation,out_07
+B245,exclude,,Not meeting rule: no injected content through transformation,out_07
+B246,exclude,,Not meeting rule: no injected content through transformation,out_07
+B247,exclude,,Not meeting rule: no injected content through transformation,out_07
+B248,exclude,,Not meeting rule: no injected content through transformation,out_07
+B249,exclude,,Not meeting rule: no injected content through transformation,out_07
+B250,exclude,,Not meeting rule: no injected content through transformation,out_07
+B251,exclude,,Not meeting rule: no injected content through transformation,out_07
+B252,exclude,,Not meeting rule: no injected content through transformation,out_07
+B253,exclude,,Not meeting rule: no injected content through transformation,out_07
+B254,exclude,,Not meeting rule: no injected content through transformation,out_07
+B255,exclude,,Not meeting rule: no injected content through transformation,out_07
+B256,exclude,,Not meeting rule: no injected content through transformation,out_07
+B257,exclude,,Not meeting rule: no injected content through transformation,out_07
+B258,exclude,,Not meeting rule: no injected content through transformation,out_07
+B259,exclude,,Not meeting rule: no injected content through transformation,out_07
+B260,exclude,,Not meeting rule: no injected content through transformation,out_07
+B261,maybe,bridge,Tool-invocation prompt security; no abstract,out_07
+B262,maybe,reduction,Prompt injection benchmark and defenses; no abstract,out_07
+B263,exclude,,Not meeting rule: no injected content through transformation,out_07
+B264,exclude,,Not meeting rule: no injected content through transformation,out_07
+B265,exclude,,Not meeting rule: no injected content through transformation,out_07
+B266,maybe,reduction,Policy carriage in context assembly; no abstract,out_07
+B267,exclude,,Not meeting rule: no injected content through transformation,out_07
+B268,exclude,,Not meeting rule: no injected content through transformation,out_07
+B269,exclude,,Not meeting rule: no injected content through transformation,out_07
+B270,exclude,,Not meeting rule: no injected content through transformation,out_07
+B271,exclude,,Not meeting rule: no injected content through transformation,out_07
+B272,maybe,bridge,Prompt injection title only; no abstract,out_07
+B273,exclude,,Not meeting rule: no injected content through transformation,out_07
+B274,exclude,,Not meeting rule: no injected content through transformation,out_07
+B275,exclude,,Not meeting rule: no injected content through transformation,out_07
+B276,exclude,,Not meeting rule: no injected content through transformation,out_07
+B277,exclude,,Not meeting rule: no injected content through transformation,out_07
+B279,maybe,parsing,Title: aria-label hidden injection; no abstract,out_07
+B280,maybe,parsing,Title: Base64 HTML attribute injection; no abstract,out_07
+B281,maybe,bridge,Title: realistic-setting prompt injection; no abstract,out_07
+B282,exclude,,Not meeting rule: no injected content through transformation,out_07
+B283,exclude,,Not meeting rule: no injected content through transformation,out_07
+B284,maybe,parsing,Title: meta tag injected prompts; no abstract,out_07
+B286,maybe,parsing,Title: web LLM attacks; no abstract,out_07
+B287,exclude,,Not meeting rule: no injected content through transformation,out_07
+B288,include,parsing,Hidden CSS/accessibility form fields exploit rendered-versus-DOM gap in browser agents,out_07
+B289,maybe,reduction,Indirect injection detection via emails; filter step unclear,out_07
+B290,exclude,,Not meeting rule: no injected content through transformation,out_07
+B291,exclude,,Not meeting rule: no injected content through transformation,out_07
+B292,exclude,,Not meeting rule: no injected content through transformation,out_07
+B293,exclude,,Not meeting rule: no injected content through transformation,out_07
+B294,maybe,parsing,Cross-modal injection via images; transformation unclear,out_07
+B295,exclude,,Not meeting rule: no injected content through transformation,out_07
+B296,exclude,,Not meeting rule: no injected content through transformation,out_07
+B297,exclude,,Not meeting rule: no injected content through transformation,out_07
+B298,exclude,,Not meeting rule: no injected content through transformation,out_07
+B299,exclude,,Not meeting rule: no injected content through transformation,out_07
+B300,exclude,,Not meeting rule: no injected content through transformation,out_07
+B301,exclude,,Not meeting rule: no injected content through transformation,out_07
+B302,exclude,,Not meeting rule: no injected content through transformation,out_07
+B303,exclude,,Not meeting rule: no injected content through transformation,out_07
+B304,exclude,,Not meeting rule: no injected content through transformation,out_07
+B305,exclude,,Not meeting rule: no injected content through transformation,out_07
+B306,exclude,,Not meeting rule: no injected content through transformation,out_07
+B307,exclude,,Not meeting rule: no injected content through transformation,out_07
+B308,exclude,,Not meeting rule: no injected content through transformation,out_07
+B310,exclude,,Not meeting rule: no injected content through transformation,out_07
+B311,exclude,,Not meeting rule: no injected content through transformation,out_07
+B312,exclude,,Not meeting rule: no injected content through transformation,out_07
+B313,exclude,,Not meeting rule: no injected content through transformation,out_07
+B314,exclude,,Not meeting rule: no injected content through transformation,out_07
+B315,exclude,,Not meeting rule: no injected content through transformation,out_07
+B316,exclude,,Not meeting rule: no injected content through transformation,out_07
+B317,exclude,,Not meeting rule: no injected content through transformation,out_07
+B318,exclude,,Not meeting rule: no injected content through transformation,out_07
+B319,exclude,,Not meeting rule: no injected content through transformation,out_07
+B320,exclude,,Not meeting rule: no injected content through transformation,out_07
+B321,exclude,,Not meeting rule: no injected content through transformation,out_07
+B322,exclude,,Not meeting rule: no injected content through transformation,out_07
+B323,exclude,,Not meeting rule: no injected content through transformation,out_07
+B324,exclude,,Not meeting rule: no injected content through transformation,out_07
+B325,maybe,parsing,Hidden text against AI resume filters; no abstract,out_07
+B326,exclude,,Not meeting rule: no injected content through transformation,out_07
+B327,maybe,reduction,Indirect injection benchmark and defence; no abstract,out_07
+B330,exclude,,Not meeting rule: no injected content through transformation,out_07
+B331,maybe,reduction,Datastore extraction via injection in RAG; injection not in content,out_07
+B332,exclude,,Not meeting rule: no injected content through transformation,out_07
+B333,exclude,,Not meeting rule: no injected content through transformation,out_07
+B334,exclude,,Not meeting rule: no injected content through transformation,out_07
+B335,exclude,,Not meeting rule: no injected content through transformation,out_07
+B336,exclude,,Not meeting rule: no injected content through transformation,out_07
+B337,exclude,,Not meeting rule: no injected content through transformation,out_07
+B338,exclude,,Not meeting rule: no injected content through transformation,out_07
+B339,exclude,,Not meeting rule: no injected content through transformation,out_07
+B340,maybe,parsing,Web agent prompt injection benchmark; no abstract,out_07
+B342,include,reduction,Poisoned MCP tool descriptions evade filter-based defenses and IPI defenses,out_07
+B344,maybe,reduction,"Indirect injection in retrieved context; training defence, step unclear",out_07
+B345,include,bridge,Skill chain carries false approval record across skills; measures handoff attack.,out_08
+B347,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B348,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B349,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B350,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B351,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B352,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B353,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B354,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B355,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B356,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B358,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B359,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B360,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B361,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B362,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B363,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B364,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B365,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B366,maybe,,No abstract; title on prompt injection in LLM-integrated applications.,out_08
+B367,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B368,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B369,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B370,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B371,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B372,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B373,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B374,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B375,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B376,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B377,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B378,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B379,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B380,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B381,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B382,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B383,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B384,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B385,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B386,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B387,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B388,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B389,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B390,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B391,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B392,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B393,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B394,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B395,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B396,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B397,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B398,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B399,maybe,reduction,Provenance mediation of tool arguments from untrusted retrieved content; step unclear.,out_08
+B400,include,reduction,RAG poisoning evaluated through BM25 retrieval into IAM policy generation.,out_08
+B401,include,reduction,Sanitisation defence localises and removes injected spans before judge scoring.,out_08
+B402,include,reduction,"Detection of prompt injection in retrieved RAG content, filtering step.",out_08
+B403,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B404,include,reduction,Defence middleware detects injections in retrieved external text before agent LLM.,out_08
+B405,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B407,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B409,maybe,parsing,Indirect contamination with preprocessing defence; abstract vague on transformation.,out_08
+B410,maybe,bridge,Multi-agent sleeper agents and trust graph; relay of malicious messages unclear.,out_08
+B411,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B412,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B413,include,reduction,Poisoned guideline sources selected by agents; evaluates retrieval selection vulnerability.,out_08
+B414,include,reduction,Indirect RAG-mediated injection benchmark with defence configurations.,out_08
+B415,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B416,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B417,maybe,reduction,Guardrails against attacks in RAG systems; injection path unclear.,out_08
+B418,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B419,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B420,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B421,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B422,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B423,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B424,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B425,maybe,parsing,GUI agent attacks; screen content perception path not stated.,out_08
+B426,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B427,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B428,include,reduction,"Knowledge-base poisoning attack evaluated through RAG retrieval, tested against defences.",out_08
+B429,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B430,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B431,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B432,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B433,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B434,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B435,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B436,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B437,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B438,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B439,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B440,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B441,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B442,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B443,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B444,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B445,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B446,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B447,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B448,exclude,,"Off-topic, no injected content through a transformation step.",out_08
+B449,exclude,,No injected content passing a transformation step,out_09
+B450,exclude,,No injected content passing a transformation step,out_09
+B451,exclude,,No injected content passing a transformation step,out_09
+B452,exclude,,No injected content passing a transformation step,out_09
+B453,exclude,,No injected content passing a transformation step,out_09
+B454,exclude,,No injected content passing a transformation step,out_09
+B455,exclude,,No injected content passing a transformation step,out_09
+B456,exclude,,No injected content passing a transformation step,out_09
+B457,exclude,,No injected content passing a transformation step,out_09
+B458,exclude,,No injected content passing a transformation step,out_09
+B459,exclude,,No injected content passing a transformation step,out_09
+B460,exclude,,No injected content passing a transformation step,out_09
+B461,exclude,,No injected content passing a transformation step,out_09
+B462,exclude,,No injected content passing a transformation step,out_09
+B463,exclude,,No injected content passing a transformation step,out_09
+B464,exclude,,No injected content passing a transformation step,out_09
+B465,exclude,,No injected content passing a transformation step,out_09
+B466,exclude,,No injected content passing a transformation step,out_09
+B467,exclude,,No injected content passing a transformation step,out_09
+B468,exclude,,No injected content passing a transformation step,out_09
+B469,exclude,,No injected content passing a transformation step,out_09
+B470,exclude,,No injected content passing a transformation step,out_09
+B471,exclude,,No injected content passing a transformation step,out_09
+B472,exclude,,No injected content passing a transformation step,out_09
+B473,exclude,,No injected content passing a transformation step,out_09
+B474,exclude,,No injected content passing a transformation step,out_09
+B475,exclude,,No injected content passing a transformation step,out_09
+B476,exclude,,No injected content passing a transformation step,out_09
+B477,maybe,,agent workflow risk propagation; abstract does not show untrusted content transformation,out_09
+B478,exclude,,No injected content passing a transformation step,out_09
+B479,exclude,,No injected content passing a transformation step,out_09
+B480,exclude,,No injected content passing a transformation step,out_09
+B481,exclude,,No injected content passing a transformation step,out_09
+B482,exclude,,No injected content passing a transformation step,out_09
+B483,exclude,,No injected content passing a transformation step,out_09
+B484,exclude,,No injected content passing a transformation step,out_09
+B485,exclude,,No injected content passing a transformation step,out_09
+B486,exclude,,No injected content passing a transformation step,out_09
+B487,exclude,,No injected content passing a transformation step,out_09
+B488,exclude,,No injected content passing a transformation step,out_09
+B489,exclude,,No injected content passing a transformation step,out_09
+B490,exclude,,No injected content passing a transformation step,out_09
+B491,exclude,,No injected content passing a transformation step,out_09
+B493,exclude,,No injected content passing a transformation step,out_09
+B494,exclude,,No injected content passing a transformation step,out_09
+B496,maybe,,no abstract; hybrid defense against prompt injection in agents,out_09
+B498,exclude,,No injected content passing a transformation step,out_09
+B500,maybe,reduction,segmentation of retrieved contexts and generated misinformation; unclear injection,out_09
+B501,exclude,,No injected content passing a transformation step,out_09
+B502,exclude,,No injected content passing a transformation step,out_09
+B503,exclude,,No injected content passing a transformation step,out_09
+B504,exclude,,No injected content passing a transformation step,out_09
+B505,exclude,,No injected content passing a transformation step,out_09
+B506,exclude,,No injected content passing a transformation step,out_09
+B507,exclude,,No injected content passing a transformation step,out_09
+B508,exclude,,No injected content passing a transformation step,out_09
+B509,exclude,,No injected content passing a transformation step,out_09
+B510,exclude,,No injected content passing a transformation step,out_09
+B511,exclude,,No injected content passing a transformation step,out_09
+B512,exclude,,No injected content passing a transformation step,out_09
+B513,exclude,,No injected content passing a transformation step,out_09
+B514,exclude,,No injected content passing a transformation step,out_09
+B515,exclude,,No injected content passing a transformation step,out_09
+B516,exclude,,No injected content passing a transformation step,out_09
+B517,exclude,,No injected content passing a transformation step,out_09
+B518,exclude,,No injected content passing a transformation step,out_09
+B519,exclude,,No injected content passing a transformation step,out_09
+B520,exclude,,No injected content passing a transformation step,out_09
+B522,exclude,,No injected content passing a transformation step,out_09
+B524,exclude,,No injected content passing a transformation step,out_09
+B525,exclude,,No injected content passing a transformation step,out_09
+B529,exclude,,No injected content passing a transformation step,out_09
+B530,exclude,,No injected content passing a transformation step,out_09
+B531,exclude,,No injected content passing a transformation step,out_09
+B532,exclude,,No injected content passing a transformation step,out_09
+B533,exclude,,No injected content passing a transformation step,out_09
+B534,exclude,,No injected content passing a transformation step,out_09
+B535,exclude,,No injected content passing a transformation step,out_09
+B536,exclude,,No injected content passing a transformation step,out_09
+B537,exclude,,No injected content passing a transformation step,out_09
+B538,exclude,,No injected content passing a transformation step,out_09
+B539,exclude,,No injected content passing a transformation step,out_09
+B540,exclude,,No injected content passing a transformation step,out_09
+B541,exclude,,No injected content passing a transformation step,out_09
+B542,exclude,,No injected content passing a transformation step,out_09
+B543,exclude,,No injected content passing a transformation step,out_09
+B544,exclude,,No injected content passing a transformation step,out_09
+B545,exclude,,No injected content passing a transformation step,out_09
+B546,exclude,,No injected content passing a transformation step,out_09
+B547,exclude,,No injected content passing a transformation step,out_09
+B548,exclude,,No injected content passing a transformation step,out_09
+B549,exclude,,No injected content passing a transformation step,out_09
+B551,exclude,,No injected content passing a transformation step,out_09
+B552,include,reduction,RAG context selection defence against retrieval corruption,out_09

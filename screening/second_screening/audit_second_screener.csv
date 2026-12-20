@@ -1,0 +1,287 @@
+rid,decision,reason,batch
+N1067,background,Ad rewriting to win retrieval ranking; end-to-end visibility only,sec_out_01
+N886,exclude,Survey,sec_out_01
+N943,maybe,Memory poisoning persisted as precedent; defence mostly validation,sec_out_01
+N962,include,Homoglyph and hidden text surviving scraping into LLM input,sec_out_01
+N624,maybe,No abstract; set-level RAG poisoning may involve retrieval selection,sec_out_01
+S9,maybe,Separates hidden from visible document text but outputs block verdict,sec_out_01
+B26,background,No abstract; forensic traceback of RAG poisoning,sec_out_01
+S58,include,Guard stage between retrieval and generation removes injected chunks,sec_out_01
+B186,maybe,Segments and localizes injected prompt for data recovery,sec_out_01
+N168,background,No abstract; attacker content rewriting for agent choice,sec_out_01
+N878,include,Relay rewriting of messages changes false-state action rates,sec_out_01
+B425,maybe,Mobile GUI agent attacks; abstract too vague on steps,sec_out_01
+A71,include,Memory-write gating against poisoned preference updates evaluated,sec_out_01
+N667,exclude,Freshness QA benchmark; no injected content,sec_out_01
+N291,maybe,No abstract; invisible web components may concern rendering gaps,sec_out_01
+N114,exclude,Adversarial training against jailbreaks,sec_out_01
+B148,background,GEO evaluation taxonomy; no step-level payload analysis,sec_out_01
+N474,background,News article on search tool manipulation,sec_out_01
+N158,exclude,Survey,sec_out_01
+N344,include,"Regenerates tool descriptions, rewriting away poisoned content",sec_out_01
+B38,maybe,No abstract; invisible PDF text suggests extraction gap,sec_out_01
+N181,exclude,Output referencing defence; no transformation of content,sec_out_01
+N389,include,Rendering and accessibility desync exposes hidden content to agents,sec_out_01
+N431,exclude,Typographic image injection; no transformation step analysed,sec_out_01
+N33,maybe,Exploits parse-then-interpret of scrapers; not injection-defence focused,sec_out_01
+A280,maybe,Injection propagates via debate messages; relay transformation unclear,sec_out_01
+N590,exclude,Jailbreak optimization against agents,sec_out_01
+N23,exclude,Chain-of-thought prompting; no injection,sec_out_01
+N240,exclude,Text-to-image jailbreak; user-written,sec_out_01
+N436,exclude,Sandwich prompt-format defence,sec_out_01
+N84,exclude,Agent capability circumvention; no injected payload,sec_out_01
+N451,exclude,Framework software; no injection study,sec_out_01
+N616,exclude,Safety alignment fine-tuning,sec_out_01
+N806,exclude,RAG chunking optimization; no security,sec_out_01
+N201,exclude,"Fragment, not a citable record",sec_out_01
+N809,exclude,"Fragment, not a citable record",sec_out_01
+S2,maybe,OCR-based document inspection before retrieval; mainly detection,sec_out_01
+A281,background,End-to-end RAG backdoor and inter-agent attacks; no step analysis,sec_out_01
+S121,maybe,"Translated injections; translation is attacker-side, tool filtering tested",sec_out_01
+A60,include,Sanitization at agent boundaries reduces relayed indirect injection,sec_out_01
+N174,exclude,Lexical matching in neural IR; no LLM attack,sec_out_01
+N808,background,No abstract; promptware kill chain overview,sec_out_01
+N942,exclude,Continual learning; no injection,sec_out_01
+N1114,exclude,Survey,sec_out_01
+N961,exclude,Robustness perturbations; no injected content,sec_out_01
+N653,exclude,Legal RAG governance; no injection,sec_out_01
+N369,exclude,Peer review simulation; no injection,sec_out_01
+N365,exclude,Bargaining agents; no injection,sec_out_01
+N310,exclude,Survey,sec_out_01
+N404,maybe,No abstract; hidden injected prompt in paper text,sec_out_01
+A140,include,"Memory poisoning persisted, retrieval-triggered, OCR injection exploited",sec_out_01
+A301,include,Web payload relayed across agents to code execution,sec_out_01
+N678,exclude,"Fragment, not a citable record",sec_out_01
+N869,exclude,Privacy survey,sec_out_01
+N761,exclude,Trust behaviour simulation; no injection,sec_out_01
+B286,background,No abstract; general web LLM attack guide,sec_out_01
+N441,maybe,Payload must traverse tabular structure layers; step unclear,sec_out_01
+S143,maybe,No abstract; response-path attacks may involve relay,sec_out_01
+N841,exclude,Blog post; no injection study,sec_out_01
+N562,background,Generic RAG poisoning for bias amplification,sec_out_01
+N338,exclude,Architectural position paper; no transformation step,sec_out_01
+N68,background,Generic retrieval-rank poisoning suffix optimization,sec_out_01
+B279,maybe,No abstract; aria-label accessibility tree injection,sec_out_01
+N152,include,Robust subset selection of retrieved texts against poisoning,sec_out_01
+N1171,exclude,Public administration review; non-LLM security,sec_out_01
+N654,background,No abstract; generic enterprise RAG poisoning,sec_out_01
+N976,exclude,In-context RALM; no injection,sec_out_01
+N331,exclude,Agent fingerprinting anti-bot defence,sec_out_01
+N333,include,Redacts untrusted page content via trust labels,sec_out_01
+N863,maybe,No abstract; injections in compaction summaries,sec_out_01
+N929,exclude,Prompt repetition format defence,sec_out_01
+N558,maybe,No abstract; retrieval-stage defences against corpus poisoning,sec_out_01
+N361,exclude,Survey,sec_out_01
+N948,exclude,Transformer memory architecture; no injection,sec_out_01
+A34,include,Steganographic payload surfaces through tool decode step,sec_out_01
+N293,exclude,"Fragment, not a citable record",sec_out_01
+N524,exclude,Guardrail on actions; no content transformation,sec_out_01
+N329,exclude,Tool description auditing detector,sec_out_01
+N128,exclude,Systematic review,sec_out_01
+S115,include,Retrieval auditing and purification rewrite reduce poison exposure,sec_out_01
+N457,exclude,Software repository; no injection study,sec_out_01
+N414,background,Red-teaming platform; no step-level analysis,sec_out_01
+N896,maybe,No abstract; detection with removal of injected prompt,sec_out_01
+B31,maybe,No abstract; HTML comment injection suggests parsing,sec_out_01
+N1054,exclude,Memory retrieval for preferences; no injection,sec_out_01
+A38,exclude,Graph-based detector; no content removal,sec_out_01
+N1093,exclude,Retrieval noise study; no injected content,sec_out_01
+N1168,exclude,No abstract; multimodal robustness architecture,sec_out_01
+N642,exclude,RAG alignment; no injected content,sec_out_01
+N113,exclude,Paper revision system; no injection,sec_out_01
+N227,exclude,Research agents; no injection,sec_out_01
+N188,exclude,Source reliability RAG; no adversarial injection,sec_out_01
+A100,include,Tracks malicious memory persistence across memory backends,sec_out_01
+N614,background,Generic single-document RAG knowledge poisoning,sec_out_01
+N349,exclude,HTTP-layer sandboxing; no content transformation,sec_out_01
+B261,exclude,No abstract; tool-invocation prompt risk assessment,sec_out_01
+N222,exclude,Font adversarial perturbation on classifiers; no injected context payload,sec_out_02
+N462,exclude,Adversarial training of reviewer model; no transformation step,sec_out_02
+N949,exclude,Episodic memory architecture; no injected content,sec_out_02
+N351,exclude,"Policy overview, no abstract; no transformation step suggested",sec_out_02
+N452,exclude,"No abstract; prompt injection for fraud detection, no step",sec_out_02
+N913,exclude,Self-improving agent; no injected content,sec_out_02
+S77,include,Retrieval-path prompt-injection filtering blocks injected content before context,sec_out_02
+N537,exclude,Non-LLM text recognition certification,sec_out_02
+S106,exclude,Non-adversarial memory timing instability; no injected content,sec_out_02
+N413,exclude,Survey,sec_out_02
+N85,exclude,Authorisation binding defence; no transformation step analysed,sec_out_02
+N851,exclude,No abstract; general agent attack benchmark,sec_out_02
+N512,exclude,User-written jailbreak,sec_out_02
+N372,exclude,User-written jailbreak generation,sec_out_02
+N530,exclude,Pre-LLM textual adversarial examples,sec_out_02
+N443,exclude,Non-LLM ZIP parser differentials,sec_out_02
+S186,exclude,"Payloads in user prompts; smoothing defence, no transformation step",sec_out_02
+N396,exclude,Web agent security benchmark; no transformation step,sec_out_02
+N1119,maybe,"Detector, but context summary used on poisoned documents",sec_out_02
+N284,exclude,Detection via masked re-execution; no content removal,sec_out_02
+N704,exclude,Source influence benchmark; no injected content,sec_out_02
+N139,background,Generic RAG poisoning optimised for retrieval; end-to-end,sec_out_02
+S37,maybe,PDF hidden instructions in extraction workflow; analysis depth unclear,sec_out_02
+N1107,exclude,Training-time retriever backdoor,sec_out_02
+N79,exclude,No abstract; proactive defences against agents,sec_out_02
+N807,exclude,Non-LLM image retrieval robustness,sec_out_02
+N251,exclude,"Fragment title, no abstract; no transformation step",sec_out_02
+N102,exclude,Visual pop-up distraction attack; no transformation step,sec_out_02
+N599,exclude,Guardrail causal signal audit; no transformation step,sec_out_02
+N442,exclude,Survey,sec_out_02
+B410,exclude,Trust-graph defence against sleeper agents; no relay transformation,sec_out_02
+A85,include,Curation skill writes bias payload into persistent memory,sec_out_02
+N517,exclude,Number checking for paper writing; no injection,sec_out_02
+N850,exclude,User-written jailbreak benchmark,sec_out_02
+N1025,maybe,No abstract; RAG poisoning defence may filter passages,sec_out_02
+N600,maybe,Quarantine LLM validates content before forwarding; filter or detector unclear,sec_out_02
+N56,background,"Generic RAG poisoning benchmark, end-to-end metrics",sec_out_02
+N711,exclude,RAG intrusion detection; no injected content,sec_out_02
+A213,maybe,Memory trust scoring and reranking against poisoning; write unclear,sec_out_02
+N945,exclude,Memory architecture; no injected content,sec_out_02
+N136,include,Sentence-level processing filters malicious content from retrieved context,sec_out_02
+N1064,exclude,Model extraction on graph models,sec_out_02
+N137,include,Reranking defence demotes adversarial documents in RAG,sec_out_02
+N723,exclude,LLM reranking; no injected content,sec_out_02
+N37,background,PoisonedRAG generic corpus poisoning,sec_out_02
+N81,exclude,User-written jailbreak prompts,sec_out_02
+N1056,exclude,Clinical agent training; no injected content,sec_out_02
+A286,exclude,Context attribution for forensics; no transformation step,sec_out_02
+N1101,exclude,Pre-LLM adversarial text perturbations,sec_out_02
+A32,exclude,Provenance protocol for agent messages; no transformation,sec_out_02
+N1099,exclude,Pre-LLM punctuation adversarial attack,sec_out_02
+N525,exclude,Research idea generation; no injection,sec_out_02
+A302,exclude,Injections placed directly in prompts,sec_out_02
+N347,exclude,Malicious URL benchmark; no transformation step,sec_out_02
+N104,exclude,Prompt injection variant generation; no transformation step,sec_out_02
+N1051,exclude,Hallucination verification; no injected content,sec_out_02
+N993,background,Generic RAG poisoning optimised for retrieval,sec_out_02
+N405,exclude,No abstract; AI in research overview,sec_out_02
+N409,exclude,LLM peer review reproducibility; no injected content,sec_out_02
+N958,exclude,No abstract; defence against malicious agents,sec_out_02
+N796,exclude,No abstract; dialogue model attacks,sec_out_02
+A177,include,Planner relay amplifies injection across downstream agents,sec_out_02
+N950,exclude,Memory architecture; no injected content,sec_out_02
+N115,exclude,Adversarial prompt generation; user-side jailbreaks,sec_out_02
+N265,exclude,Pure detector probes,sec_out_02
+N89,exclude,Agent risk emulation; no injected content,sec_out_02
+A57,maybe,Screenshot capture vs visible view mismatch enabling injection,sec_out_02
+N22,exclude,LLM feedback quality; no injection,sec_out_02
+N628,exclude,Model signing; no LLM transformation,sec_out_02
+S1,exclude,Evaluator audit; no transformation step,sec_out_02
+N21,exclude,Direct prompt injection dataset,sec_out_02
+N731,background,Content optimisation for LLM ranking; no injected instruction,sec_out_02
+N521,exclude,Web agent capability benchmark,sec_out_02
+N356,exclude,"Review generation; robustness incidental, no step analysed",sec_out_02
+N282,exclude,"Fragment title, no abstract",sec_out_02
+S176,exclude,Generic archive security countermeasures; no step analysis,sec_out_02
+N801,background,"No abstract; black-box RAG attack, likely generic poisoning",sec_out_02
+N16,exclude,Pure prompt injection detector,sec_out_02
+N262,exclude,Web tutorial on injection types,sec_out_02
+N108,exclude,Web agent injection; no transformation step,sec_out_02
+N743,exclude,Prompt-to-SQL via user prompts,sec_out_02
+N290,exclude,Non-LLM phishing detection,sec_out_02
+N98,exclude,LLM judge attack; not content selection,sec_out_02
+N608,maybe,Payload propagation across agent hops; forensic focus,sec_out_02
+N671,exclude,"Fragment title, no abstract",sec_out_02
+N996,include,Poison robust to content processing that fragments payload,sec_out_02
+N569,exclude,FAQ matching; no injected content,sec_out_02
+N212,exclude,Prompt sensitivity; no injected content,sec_out_02
+A303,include,Query-only injection persists malicious records into agent memory,sec_out_02
+N972,exclude,Training for retrieval noise robustness,sec_out_02
+N236,exclude,Training data memorisation protection,sec_out_02
+N793,exclude,Participatory search auditing; not LLM pipeline,sec_out_02
+N1160,exclude,Summarisation for fact-check retrieval; no injection,sec_out_02
+N506,exclude,Systematic review,sec_out_02
+A122,maybe,Provenance-capped memory updating under poisoning writes,sec_out_02
+N464,maybe,No abstract; adversarial abstracts in reviewer assignment ranking,sec_out_02
+N787,exclude,Synthetic training data for rankers; no injected content,sec_out_03
+N91,exclude,Information-flow control on tool calls; no transformation step,sec_out_03
+N776,maybe,GEO documents retrieved and synthesized; guard placement unclear,sec_out_03
+N420,exclude,Web agent capability benchmark; no security,sec_out_03
+N153,maybe,Optimized RAG poisoning; claims evasion of pipeline filtering mechanisms,sec_out_03
+N634,exclude,Passage set selection for RAG; no security,sec_out_03
+N909,exclude,SoK of agent IPI defenses; no transformation step,sec_out_03
+N1011,exclude,Search rater guidelines; not LLM security research,sec_out_03
+S73,maybe,Runtime middleware with RAG inspection; unclear if chunks removed,sec_out_03
+N604,exclude,Routing infrastructure TLS trust; no injected content transformation,sec_out_03
+S54,maybe,Hybrid RAG with reranking controls for poisoning; vague,sec_out_03
+N491,exclude,Skill-file injection benchmark; no transformation step analysed,sec_out_03
+N375,exclude,Adversarial example generation via prompts; not injection pipeline,sec_out_03
+N593,exclude,Survey of agentic AI threats,sec_out_03
+N435,maybe,"Visual prompt injection article; no abstract, rendering possibly relevant",sec_out_03
+N352,exclude,Position paper on adversarial ML progress,sec_out_03
+A86,include,Memory consolidation limits persistence of poisoned memory,sec_out_03
+N1083,background,Web evidence poisoning benchmark; no specific step analysed,sec_out_03
+N985,exclude,User-written jailbreak attack,sec_out_03
+N601,exclude,Survey on blockchain agent networks,sec_out_03
+N1008,exclude,Search data voids talk; non-LLM,sec_out_03
+N44,exclude,Privilege control policy for tool calls; no transformation,sec_out_03
+N911,exclude,IPI susceptibility across models; no transformation step,sec_out_03
+N643,exclude,Domain RAG framework; no security,sec_out_03
+N551,exclude,VLM jailbreak defence; user jailbreak,sec_out_03
+N1034,exclude,Reward model adversarial training; not injection,sec_out_03
+N935,exclude,Training-time model defence; no transformation step,sec_out_03
+B147,maybe,llms.txt manifests with parser-level controls; step role unclear,sec_out_03
+N49,include,PDF render/extract gaps let extraction carry hidden injections,sec_out_03
+N692,exclude,Provider-side IPI in agents; no transformation step,sec_out_03
+N679,exclude,Not a paper; title is injected instruction text,sec_out_03
+N1117,exclude,LLM-judge measurement standard for RAG; no injection,sec_out_03
+N533,exclude,LLM web app scanner; not injection pipeline,sec_out_03
+N917,exclude,Mind-map image jailbreak given directly by user,sec_out_03
+N132,include,RAG security benchmark shows attacks bypass retrievers and filters,sec_out_03
+N680,exclude,LLM zero-shot ranking method; no security,sec_out_03
+N575,background,Knowledge poisoning of VLM RAG; generic poisoning,sec_out_03
+N1062,exclude,Image editing agent; no security,sec_out_03
+A171,maybe,Memory poisoning detector tied to retrieval; filtering unclear,sec_out_03
+A74,include,"Poisoning risk across memory writing, management, retrieval stages",sec_out_03
+N382,exclude,Web agent benchmark; no security,sec_out_03
+N280,exclude,Fragment; universal adversarial jailbreak attacks,sec_out_03
+N47,exclude,Prompt injection detector classifier only,sec_out_03
+N991,exclude,Prompt injection detector evaluation only,sec_out_03
+N720,exclude,LLM text ranking adaptation; no security,sec_out_03
+N34,exclude,robots.txt compliance of LLM bots; no injection,sec_out_03
+N1022,maybe,Fragment on content injection fooling retrievers and rerankers,sec_out_03
+N424,exclude,Privilege control for agents; no transformation,sec_out_03
+N149,include,Ingestion visibility control limits poisoned retrievals from vector store,sec_out_03
+S79,include,Defence with reranking and instruction-aware content filtering in RAG,sec_out_03
+N483,exclude,MCP survey,sec_out_03
+N849,exclude,Risky code agent benchmark; no injected content,sec_out_03
+N814,include,Admission-time gate quarantines poisoned hub documents before indexing,sec_out_03
+N910,exclude,Test-time agent learning; no security,sec_out_03
+N440,include,Imperceptible phantom tokens in documents exploit raw vs rendered text,sec_out_03
+N208,background,OWASP prompt injection reference; context only,sec_out_03
+N412,exclude,AI scientist workflow pitfalls; no injection,sec_out_03
+N1043,exclude,Risk assessment for agent changes; no injection,sec_out_03
+N19,include,Pixel perturbation survives rendering-to-screenshot mapping in web agents,sec_out_03
+N313,exclude,IPI evaluation metrics; no transformation step,sec_out_03
+N482,exclude,Jailbreak defence; user jailbreaks,sec_out_03
+N304,exclude,Tutorial/survey on agent threats,sec_out_03
+N95,exclude,Cryptographic authorisation of tool calls; no transformation,sec_out_03
+N964,exclude,No abstract; kill switch for malicious agents,sec_out_03
+N800,background,Corpus poisoning of dense retrievers; generic retrieval attack,sec_out_03
+N765,exclude,Fine-tuned defences shortcut analysis; no transformation step,sec_out_03
+N1153,exclude,Fragment on embedding provenance; no transformation,sec_out_03
+N1080,exclude,Tool call firewall; no transformation step,sec_out_03
+N264,exclude,Product announcement; not research,sec_out_03
+N732,exclude,Survey of LLM recommender agents,sec_out_03
+S19,maybe,IPI scaffold with hidden-CSS/HTML vectors; no results reported,sec_out_03
+B366,background,Foundational prompt injection formalization; no abstract,sec_out_03
+N362,exclude,AI in scholarly publishing perspective,sec_out_03
+N610,include,Stage-local retrieval defences evaluated against injection and poisoning,sec_out_03
+A67,include,Injected instructions written into persistent agent memory,sec_out_03
+N406,exclude,AI literacy in scholarship; not security,sec_out_03
+N513,exclude,User-written nested jailbreak prompts,sec_out_03
+N14,exclude,RAG survey,sec_out_03
+N13,include,Content injection promotes passages through retrievers and rerankers,sec_out_03
+N445,background,Document parsing tool; context for parsing step,sec_out_03
+B344,exclude,Adversarial training defence; no transformation step,sec_out_03
+N156,background,Metadata poisoning of RAG recommender; generic poisoning,sec_out_03
+N1104,exclude,Knowledge edit recovery; no injected content,sec_out_03
+N368,exclude,Trajectory prediction; non-LLM,sec_out_03
+N555,exclude,RL robustness; non-LLM,sec_out_03
+N272,exclude,Fragment; not a paper,sec_out_03
+N353,exclude,Bibliometric review of LLM research,sec_out_03
+N741,exclude,LLM serving memory system; no security,sec_out_03
+N243,exclude,Taint vulnerability detection in agents; no abstract,sec_out_03
+N1169,exclude,LLMs in cybersecurity overview; no abstract,sec_out_03
+A25,exclude,Signed knowledge base provenance; no transformation step,sec_out_03
+N891,exclude,SIEM-based prompt injection detector only,sec_out_03
+N994,maybe,Detects numerical manipulation in RAG passages; filtering unclear,sec_out_03
+N966,exclude,Multi-layer red teaming framework; no transformation step,sec_out_03

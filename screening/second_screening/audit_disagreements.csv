@@ -1,0 +1,22 @@
+rid,first,second,title
+N624,background,maybe,LENS: The Sum Is Worse Than the Parts for Set-Level Poisoning in Retrieval-Augmented Generation
+N168,maybe,background,You Won’t Believe This Click: Content Rewriting for Agentic Choice
+B425,exclude,maybe,"Systematic Categorization, Construction and Evaluation of New Attacks against Multi-modal Mobile GUI"
+A71,exclude,include,CAPTURE: Disentangling Preference Drift from Memory Poisoning in Personalized LLM Agents
+N33,exclude,maybe,WebCloak: Characterizing and Mitigating Threats From LLM-Driven Web Agents as Intelligent Scrapers
+A280,exclude,maybe,MAD-Spear: A Conformity-Driven Prompt Injection Attack on Multi-Agent Debate Systems
+N201,maybe,exclude,Retrieval analysis
+A281,include,background,The Dark Side of LLMs: Agent-based Attack Vectors for System-level Compromise
+N404,exclude,maybe,Example of a paper with an injected prompt with human-readable different text
+B261,maybe,exclude,2025. On the Security of Tool-Invocation Prompts for LLM-Based Agentic Systems: An Empirical Risk As
+S186,include,exclude,A Secure and Effective Framework for Key Concept Mining from Educational Content Using Large Languag
+A213,exclude,maybe,SuperLocalMemory: Privacy-Preserving Multi-Agent Memory with Bayesian Trust Defense Against Memory P
+A302,maybe,exclude,Prompt Injection Detection and Mitigation via AI Multi-Agent NLP Frameworks
+S176,maybe,exclude,Cybersecurity of Intellectual Information Aggregation Processes into Digital Archives
+A122,exclude,maybe,When Does Belief-Based Agent Memory Help? Reliability-Conditional Updating and Provenance-Capped Poi
+N464,exclude,maybe,LLM-based Defense Against Adversarial Abstracts in ML/AI Conference Reviewer Assignments
+S73,exclude,maybe,Semantic Drift in Autonomous Agents: Detecting Runtime Goal Mutation in Multi-Agent LLM Systems
+N435,exclude,maybe,"The beginner’s guide to visual prompt injections: Invisibility cloaks, cannibalistic adverts, and ro"
+N917,maybe,exclude,Mind Mapping Prompt Injection: Visual Prompt Injection Attacks in Modern Large Language Models
+A171,exclude,maybe,MEMSAD: Gradient-Coupled Anomaly Detection for Memory Poisoning in Retrieval-Augmented Agents
+N994,background,maybe,RAGShield: Detecting Numerical Claim Manipulation in Government RAG Systems

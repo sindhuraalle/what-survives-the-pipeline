@@ -1,0 +1,23 @@
+add_rid,other_rid,why,add_title,other_title
+A91,A91,same id,Defending Retrieval-Augmented Intrusion Detection Against Knowledge Poisoning and Prompt I,Defending Retrieval-Augmented Intrusion Detection Against Knowledge Poisoning and Prompt I
+A270,A270,same id,Too Easily Fooled? Prompt Injection Breaks LLMs on Frustratingly Simple Multiple-Choice Qu,Too Easily Fooled? Prompt Injection Breaks LLMs on Frustratingly Simple Multiple-Choice Qu
+A306,A306,same id,Attention is All You Need Until You Need Retention,Attention is All You Need Until You Need Retention
+A310,N852,near title,Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems,2024. Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems
+S5,S36,same title,EB-AIOps: Evidence-Bound and Injection-Resilient Intelligent Triage for Cloud Security Log,EB-AIOps: Evidence-Bound and Injection-Resilient Intelligent Triage for Cloud Security Log
+S16,A191,same id,Kill-Chain Canaries: Stage-Level Tracking of Prompt Injection Across Attack Surfaces and M,Kill-Chain Canaries: Stage-Level Tracking of Prompt Injection Across Attack Surfaces and F
+S20,S20,same id,Security Assessment of DeepSeek Harness with A.I.G: Evaluating Resistance to Indirect Prom,Security Assessment of DeepSeek Harness with A.I.G: Evaluating Resistance to Indirect Prom
+S38,S38,same id,AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agent,AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agent
+S77,S77,same id,SENTINEL: Retrieval-Time Governance for Enterprise RAG A Controlled Red-Team Benchmark for,SENTINEL: Retrieval-Time Governance for Enterprise RAG A Controlled Red-Team Benchmark for
+S78,S68,same id,HubScan: Detecting Hubness Poisoning in Retrieval-Augmented Generation Systems,Adversarial Hubness Detector: Detecting Hubness Poisoning in Retrieval-Augmented Generatio
+B28,A251,near title,2026. Artifact of When Compression Becomes an Attack Surface: Black-Box Attacks on Prompt-,When Compression Becomes an Attack Surface: Black-Box Attacks on Prompt-Compressed LLM Age
+B75,N145,same id,TrustRAG: Enhancing Robustness and Trustworthiness in Retrieval-Augmented Generation,TrustRAG: Enhancing Robustness and Trustworthiness in RAG
+B78,N190,near title,Certifiably Robust RAG against Retrieval Corruption,2024. Certifi-ably robust rag against retrieval corruption
+B78,N984,near title,Certifiably Robust RAG against Retrieval Corruption,2025. Cer-tifiably Robust RAG against Retrieval Corruption Attacks
+N11,N1025,near title,Defending Against Knowledge Poisoning Attacks During Retrieval-Augmented Generation,2025. Defending against knowledge poisoning attacks during retrieval-augmented generation
+N13,L1,same id,"Illusions of Relevance: Arbitrary Content Injection Attacks Deceive Retrievers, Rerankers,","Illusions of Relevance: Arbitrary Content Injection Attacks Deceive Retrievers, Rerankers,"
+N167,N699,same id,SCI-Defense: Defending Manipulation Attacks from Generative Engine Optimization,SCI-Defense: Detecting Persuasion-Structured Manipulation of LLM-Based Ranking in Generati
+N190,N984,near title,2024. Certifi-ably robust rag against retrieval corruption,2025. Cer-tifiably Robust RAG against Retrieval Corruption Attacks
+N202,B554,near title,Black-Box Adversarial Memory Injection Attacks on Long-Term Memory-Augmented Large Languag,ER-MIA: Black-Box Adversarial Memory Injection Attacks on Long-Term Memory-Augmented Large
+N226,B36,near title,"2025b. Invisible prompts, visible threats: Malicious font injection in external resources ","Invisible Prompts, Visible Threats: Malicious Font Injection in External Resources for Lar"
+N544,N572,near title,2024. Neural Exec: Learning (and Learning from) Execution Triggers for Prompt Injection At,Neural Exec: Learning (and Learning from) Execution Triggers for Prompt Injection Attacks
+N998,N1144,same id,Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG,Through the Stealth Lens: Rethinking Attacks and Defenses in RAG

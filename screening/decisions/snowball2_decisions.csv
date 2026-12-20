@@ -1,0 +1,1173 @@
+rid,decision,row,reason,batch
+N0,exclude,,"prompt-format defence (datamarking/encoding), no payload transformation step analysed",sb2_out_01
+N1,exclude,,"general benchmark of attacks and defences, no specific step",sb2_out_01
+N2,exclude,,"adaptive attacks on defences, no transformation step",sb2_out_01
+N3,exclude,,"pure detector, does not remove or select content",sb2_out_01
+N4,exclude,,"adaptive attacks on defences, no transformation step",sb2_out_01
+N5,exclude,,"literature synthesis on AI paper review, not a step analysis",sb2_out_01
+N6,include,reduction,"filtering removes detected poison passages from retrieval, attack success reduced",sb2_out_01
+N7,background,,"generic LLM preference manipulation, no step analysed",sb2_out_01
+N8,exclude,,training-time finetuning defence,sb2_out_01
+N9,exclude,,"benchmark title only, no step suggested",sb2_out_01
+N10,include,reduction,LLM detects and removes injected prompts from input before agent,sb2_out_01
+N11,include,reduction,FilterRAG filters adversarial texts out of knowledge source,sb2_out_01
+N12,background,,"game-theoretic ranking manipulation, no step analysed",sb2_out_01
+N13,include,reduction,"content injection promoted by retrievers and rerankers, selection step analysed",sb2_out_01
+N14,exclude,,survey,sb2_out_01
+N15,exclude,,detector measurement study of resume injections,sb2_out_01
+N16,exclude,,pure detector benchmark,sb2_out_01
+N17,exclude,,"execution isolation architecture, no transformation",sb2_out_01
+N18,exclude,,"prompt-level defence, no transformation step",sb2_out_01
+N19,include,parsing,"perturbation survives rendering-to-screenshot mapping, attack exploits render step",sb2_out_01
+N20,exclude,,"environment injection attack, no transformation step analysed",sb2_out_01
+N21,exclude,,direct prompt injection game dataset,sb2_out_01
+N22,exclude,,"LLM paper feedback, no injected content",sb2_out_01
+N23,exclude,,"chain of thought prompting, not security",sb2_out_01
+N24,background,,"RAG poisoning traceback, no specific step effect analysed",sb2_out_01
+N25,background,,"generic RAG poisoning, end-to-end attack success",sb2_out_01
+N26,background,,"generic attack on LLM retrievers, retrieval boosting only",sb2_out_01
+N27,exclude,,"recommender system attack, no payload step",sb2_out_01
+N28,exclude,,"recommender text perturbation attack, no step analysed",sb2_out_01
+N29,background,,"ranking manipulation of VLM rankers, no step analysed",sb2_out_01
+N30,exclude,,"multi-agent framework, not security",sb2_out_01
+N31,exclude,,"review generation, not security",sb2_out_01
+N32,exclude,,non-LLM font attacks on PDF signatures,sb2_out_01
+N33,exclude,,"anti-scraping defence, no injected payload",sb2_out_01
+N34,exclude,,"robots.txt measurement, no injected content",sb2_out_01
+N35,exclude,,"plugin injection risk measurement, no step analysed",sb2_out_01
+N36,exclude,,"architecture defence, no transformation step",sb2_out_01
+N37,background,,"PoisonedRAG, generic RAG poisoning",sb2_out_01
+N38,maybe,summarisation/rewriting,"search agents turn manipulated pages into endorsements, scaffold amplifies; vague",sb2_out_01
+N39,exclude,,"injection crafting attack, no step analysed",sb2_out_01
+N40,exclude,,task alignment verification defence,sb2_out_01
+N41,exclude,,"red-teaming attack, no step analysed",sb2_out_01
+N42,exclude,,"defensive tokens, prompt-level defence",sb2_out_01
+N43,exclude,,"information-flow control, no transformation",sb2_out_01
+N44,exclude,,"privilege control, no transformation",sb2_out_01
+N45,exclude,,"GUI injection vulnerability study, no step analysed",sb2_out_01
+N46,maybe,reduction,security monitor filters untrusted input into planning; unclear step analysis,sb2_out_01
+N47,exclude,,guard model detector,sb2_out_01
+N48,exclude,,"authentication tags, prompt-format defence",sb2_out_01
+N49,include,parsing,PDF render-extract divergence lets extractors return hidden injected text,sb2_out_01
+N50,exclude,,"review generation, not security",sb2_out_01
+N51,exclude,,tool dependency graph planning defence,sb2_out_01
+N52,include,reduction,DataFilter strips injected instructions from data before LLM,sb2_out_01
+N53,include,reduction,RAGDefender filters adversarial passages post-retrieval,sb2_out_01
+N54,exclude,,"benchmark title only, no step suggested",sb2_out_01
+N55,include,reduction,"ingest guard, trust-aware reranking and formatting bypass analysed",sb2_out_01
+N56,background,,generic competing RAG poisoning,sb2_out_01
+N57,background,,generic RAG hijack attack,sb2_out_01
+N58,exclude,,"Self-RAG, no injected content",sb2_out_01
+N59,background,,generic LLM recommendation manipulation,sb2_out_01
+N60,exclude,,"LLM ranking method, no injected content",sb2_out_01
+N61,background,,"PoisonedRAG, generic RAG poisoning",sb2_out_01
+N62,exclude,,"synthetic clinical trials, not security",sb2_out_01
+N63,exclude,,training-time backdoor,sb2_out_01
+N64,maybe,reduction,adversarial documents evade defensive filters and retrieval; vague on step,sb2_out_01
+N65,include,reduction,filters malicious retrieved documents via consistent majority graph,sb2_out_01
+N66,exclude,,privilege usage benchmark,sb2_out_01
+N67,include,bridge,"payload written into long-term memory persists across sessions, resists truncation",sb2_out_01
+N68,background,,"attack optimising retrieval rank, no step analysed",sb2_out_01
+N69,exclude,,"conversational memory benchmark, no injection",sb2_out_01
+N70,background,,pre-LLM attack on dense retrievers,sb2_out_01
+N71,exclude,,"injection attack optimisation, no step analysed",sb2_out_01
+N72,exclude,,"context utilisation dataset, no injection",sb2_out_01
+N73,exclude,,"answer attribution, no injection",sb2_out_01
+N74,exclude,,prompt formatting sensitivity,sb2_out_01
+N75,background,,"payload steering generic; detectors score benign, no step analysed",sb2_out_01
+N76,include,parsing,reference-style Markdown bypasses link redaction; filter and rendering exploited,sb2_out_01
+N77,exclude,,"misuse of LLM agents, not injection",sb2_out_01
+N78,exclude,,injection used to detect LLM survey answers,sb2_out_01
+N79,exclude,,"no abstract; title suggests agent defence, not step",sb2_out_01
+N80,exclude,,no abstract; vulnerability study of CI agents,sb2_out_01
+N81,exclude,,user-written jailbreaks,sb2_out_01
+N82,include,reduction,"relevance scorer filters page content before reaching agent, provenance tracking",sb2_out_01
+N83,exclude,,"agent cloaking measurement, no payload step",sb2_out_01
+N84,exclude,,"agent URL services study, no injected payload",sb2_out_01
+N85,exclude,,"protocol binding defence, no transformation step",sb2_out_01
+N86,include,reduction,sanitiser removes or neutralises injected code nodes before downstream LLM,sb2_out_01
+N87,exclude,,"payload embedded in image directly, no step analysed",sb2_out_01
+N88,exclude,,user-written visual jailbreak,sb2_out_01
+N89,exclude,,"agent risk emulator, no injection step",sb2_out_01
+N90,exclude,,pure detector,sb2_out_01
+N91,exclude,,"information flow control with screeners, no transformation",sb2_out_01
+N92,exclude,,no abstract; direct prompt attack techniques,sb2_out_01
+N93,exclude,,"blog on delimiters, prompt-format",sb2_out_01
+N94,exclude,,detector model,sb2_out_01
+N95,exclude,,"cryptographic authorization, no transformation",sb2_out_01
+N96,exclude,,"agent security analysis, human-in-the-loop",sb2_out_01
+N97,exclude,,no abstract; authorization scheme,sb2_out_01
+N98,exclude,,"LLM judge vulnerability, not pipeline selection",sb2_out_01
+N99,exclude,,"detector benchmark, no content removal",sb2_out_01
+N100,exclude,,position paper on security principles; no transformation step analysed,sb2_out_02
+N101,exclude,,decoy injection attack; no step effect on payload analysed,sb2_out_02
+N102,exclude,,pop-up attack on VLM agents; no step analysed,sb2_out_02
+N103,exclude,,image perturbation attacks on agents; no transformation step,sb2_out_02
+N104,exclude,,prompt injection variant generation; no step analysed,sb2_out_02
+N105,exclude,,agent benchmark; not injection,sb2_out_02
+N106,exclude,,architectural defense with reference monitor; no payload transformation step,sb2_out_02
+N107,maybe,parsing,localizes defence across workflow stages including webpage perception; vague,sb2_out_02
+N108,exclude,,login-inducing injection attack; no step analysed,sb2_out_02
+N109,include,bridge,"memory consolidation rewrites observation, laundering provenance and persisting payload",sb2_out_02
+N110,exclude,,detector and localizer; does not remove or select content,sb2_out_02
+N111,exclude,,embedding classifier detector,sb2_out_02
+N112,exclude,,AI reviewer rhetorical robustness; no injected payload,sb2_out_02
+N113,exclude,,paper revision system; not injection,sb2_out_02
+N114,exclude,,adversarial training for jailbreaks,sb2_out_02
+N115,exclude,,user-written adversarial prompts,sb2_out_02
+N116,exclude,,injection robustness benchmark; payload in prompt,sb2_out_02
+N117,exclude,,adversarial prompt optimisation attack; no step analysed,sb2_out_02
+N118,exclude,,survey,sb2_out_02
+N119,exclude,,detector benchmark on perturbed prompts,sb2_out_02
+N120,exclude,,role confusion mechanism; no transformation step,sb2_out_02
+N121,exclude,,program analysis defence on traces; no transformation step,sb2_out_02
+N122,exclude,,training-time adversarial training defence,sb2_out_02
+N123,exclude,,jailbreak attack distillation,sb2_out_02
+N124,exclude,,survey,sb2_out_02
+N125,maybe,parsing,perception gap between tools and model on evidence; concealment; vague on parsing,sb2_out_02
+N126,exclude,,chain-of-thought paper; not relevant,sb2_out_02
+N127,include,parsing,PDF structural-visual decoupling hides text from extraction; sanitization attacks evaluated,sb2_out_02
+N128,exclude,,survey,sb2_out_02
+N129,exclude,,systematic review,sb2_out_02
+N130,exclude,,jailbreak by user,sb2_out_02
+N131,background,,"generic RAG knowledge poisoning, end-to-end ASR",sb2_out_02
+N132,include,reduction,benchmark showing attacks bypass retrievers and filters in RAG components,sb2_out_02
+N133,include,reduction,retriever downranking and leave-one-out filter dropping poisoned passages,sb2_out_02
+N134,include,reduction,detects and filters poisoned documents before generation,sb2_out_02
+N135,background,,generic RAG threat overview; no step analysed,sb2_out_02
+N136,include,reduction,sentence-level processing and context-diversity filtering of poisoned documents,sb2_out_02
+N137,include,reduction,graph-based reranking demotes adversarial documents,sb2_out_02
+N138,exclude,,embedding model; no injection,sb2_out_02
+N139,background,,retrieval attack on RAG; end-to-end success,sb2_out_02
+N140,exclude,,adversarial evaluation of Gemini; no step,sb2_out_02
+N141,background,,generic RAG poisoning attack optimised for retrieval,sb2_out_02
+N142,background,,adversarial hubs in retrieval; generic retrieval attack,sb2_out_02
+N143,background,,retriever backdoor and corpus poisoning in RAG,sb2_out_02
+N144,background,,generic RAG opinion manipulation attack,sb2_out_02
+N145,maybe,reduction,"no abstract; title suggests RAG poisoning defence, possibly filtering",sb2_out_02
+N146,include,reduction,attack exploits HNSW ANN index reachability for poisoned retrieval,sb2_out_02
+N147,background,,generic RAG opinion manipulation poisoning,sb2_out_02
+N148,exclude,,survey,sb2_out_02
+N149,include,reduction,ingestion visibility protocol hides unvetted content from retrieval,sb2_out_02
+N150,include,reduction,payload fragmented across passages recombined at retrieval; document isolation defence,sb2_out_02
+N151,exclude,,detection of poisoning; does not remove content,sb2_out_02
+N152,include,reduction,robust subset selection aggregation over retrieved texts,sb2_out_02
+N153,maybe,reduction,documents evade RAG filtering mechanisms; filter effect unclear,sb2_out_02
+N154,background,,generic RAG poisoning with RL,sb2_out_02
+N155,maybe,reduction,poison corpus becomes knowledge-graph entities; indexing effect unclear,sb2_out_02
+N156,background,,recommender RAG metadata poisoning,sb2_out_02
+N157,background,,dense retrieval SEO attack; generic retrieval ranking,sb2_out_02
+N158,exclude,,survey,sb2_out_02
+N159,exclude,,LLM reranking benchmark; no injection,sb2_out_02
+N160,exclude,,seller listing rewriting market; not injection,sb2_out_02
+N161,exclude,,GEO observational study; no injection,sb2_out_02
+N162,exclude,,survey,sb2_out_02
+N163,include,reduction,reranker demotes GEO-rewritten documents before generation,sb2_out_02
+N164,include,reduction,evaluates consensus filters and credibility re-ranking on polluted pages,sb2_out_02
+N165,include,reduction,source-level filtering of retrieved UGC and its effect on poison,sb2_out_02
+N166,include,reduction,retrieval phase as filter; query rewriting and segmented text effects,sb2_out_02
+N167,maybe,reduction,no abstract; GEO manipulation defence may involve selection,sb2_out_02
+N168,maybe,summarisation/rewriting,no usable abstract; content rewriting for agent choice,sb2_out_02
+N169,exclude,,taxonomy report,sb2_out_02
+N170,exclude,,recommender attack; no abstract,sb2_out_02
+N171,background,,GEO evidence ecosystem attack; no step analysed,sb2_out_02
+N172,maybe,reduction,order sensitivity in listwise reranking; no injected content,sb2_out_02
+N173,exclude,,negation in IR; not injection,sb2_out_02
+N174,exclude,,neural IR lexical matching,sb2_out_02
+N175,exclude,,survey,sb2_out_02
+N176,exclude,,signed-prompt format defence,sb2_out_02
+N177,background,,generic RAG corpus poisoning attack,sb2_out_02
+N178,exclude,,retrieval-augmented model; no injection,sb2_out_02
+N179,include,reduction,token-level sanitization removes instructions from tool outputs,sb2_out_02
+N180,include,reduction,control-attenuated view of observations suppresses injected control channels,sb2_out_02
+N181,exclude,,"filters outputs by instruction reference, not content entering",sb2_out_02
+N182,exclude,,masked re-execution detector; no abstract,sb2_out_02
+N183,exclude,,survey,sb2_out_02
+N184,exclude,,browsing benchmark,sb2_out_02
+N185,include,summarisation/rewriting,content refinement tool rewrites search content; effect on malicious content,sb2_out_02
+N186,background,,generic RAG opinion manipulation attack,sb2_out_02
+N187,include,reduction,poisoning attack targets post-retrieval conflict resolution filtering,sb2_out_02
+N188,exclude,,source reliability RAG; no injected content,sb2_out_02
+N189,exclude,,verifiability audit; no injection,sb2_out_02
+N190,maybe,reduction,no abstract; certifiably robust RAG may aggregate or filter passages,sb2_out_02
+N191,exclude,,red teaming benchmark,sb2_out_02
+N192,exclude,,detector monitor; does not remove content,sb2_out_02
+N193,exclude,,visual injection attack; no step,sb2_out_02
+N194,exclude,,position paper on system defences,sb2_out_02
+N195,maybe,bridge,supervisor study mentions repairing a memory write gate,sb2_out_02
+N196,exclude,,memory architecture; no injection,sb2_out_02
+N197,background,,generic corpus poisoning for dense retrieval,sb2_out_02
+N198,exclude,,memory architecture; no injection,sb2_out_02
+N199,exclude,,user adversarial inputs alignment,sb2_out_02
+N200,exclude,,"memory architecture, no injected content",sb2_out_03
+N201,maybe,bridge,title only: adversarial memories identified in retrieval analysis,sb2_out_03
+N202,maybe,bridge,title only: adversarial memory injection into long-term memory,sb2_out_03
+N203,exclude,,"benign memory overreliance, no injection",sb2_out_03
+N204,exclude,,payload placed in resume; no transformation step analysed,sb2_out_03
+N205,include,parsing,"parser-layer analysis: style-aware sanitization removes hidden attacks, visible ones survive",sb2_out_03
+N206,exclude,,user-written prompt hacking competition,sb2_out_03
+N207,maybe,parsing,"title only: Unicode security mechanisms, possibly normalisation",sb2_out_03
+N208,exclude,,"guidance document, no abstract, no step",sb2_out_03
+N209,exclude,,"prompt sensitivity evaluation, no injection",sb2_out_03
+N210,exclude,,"knowledge-conflict faithfulness, no injected content",sb2_out_03
+N211,exclude,,training-based robustness to conflicting context,sb2_out_03
+N212,exclude,,prompt sensitivity benchmark,sb2_out_03
+N213,exclude,,"context sufficiency analysis, no injection",sb2_out_03
+N214,exclude,,"retrieval robustness to irrelevant context, no injection",sb2_out_03
+N215,exclude,,faithfulness detection and decoding,sb2_out_03
+N216,exclude,,prompt sensitivity analysis,sb2_out_03
+N217,exclude,,"in-context example retrieval, no injection",sb2_out_03
+N218,exclude,,"capability-based design, no transformation analysis, no abstract",sb2_out_03
+N219,exclude,,"user paste boundary absorption, not injected payload",sb2_out_03
+N220,exclude,,news on AI peer review use,sb2_out_03
+N221,exclude,,AI reviewers conference report,sb2_out_03
+N222,exclude,,font-style adversarial perturbation of classifiers,sb2_out_03
+N223,exclude,,"font watermarking, no injection",sb2_out_03
+N224,exclude,,paper review generation,sb2_out_03
+N225,exclude,,automated research and review,sb2_out_03
+N226,maybe,parsing,"title only: malicious font injection, rendered versus extracted text",sb2_out_03
+N227,exclude,,research agent environment,sb2_out_03
+N228,include,bridge,"senior agent relay of subordinate reports: planted errors adopted, limitations dropped",sb2_out_03
+N229,exclude,,research ideation,sb2_out_03
+N230,exclude,,ChatGPT scoring articles,sb2_out_03
+N231,include,reduction,token-level detection and sanitization neutralizes injected instructions,sb2_out_03
+N232,exclude,,"dark patterns, no transformation step",sb2_out_03
+N233,exclude,,"injected false memories attack, no step analysed",sb2_out_03
+N234,maybe,reduction,attack on tool retrieval then selection steps,sb2_out_03
+N235,exclude,,optimization-based injection via fine-tuning interface,sb2_out_03
+N236,exclude,,training memorization protection,sb2_out_03
+N237,exclude,,system prompt leakage defence,sb2_out_03
+N238,exclude,,user jailbreak benchmark,sb2_out_03
+N239,exclude,,adversarial prompts robustness,sb2_out_03
+N240,exclude,,text-to-image jailbreak,sb2_out_03
+N241,exclude,,"title only: in-the-wild web injection measurement, no step indicated",sb2_out_03
+N242,exclude,,web app scanning,sb2_out_03
+N243,exclude,,"taint-style vulnerability detection, no abstract",sb2_out_03
+N244,exclude,,system prompt hijacking supply chain,sb2_out_03
+N245,exclude,,product announcement,sb2_out_03
+N246,maybe,parsing,title only: injection in browser page summarisation,sb2_out_03
+N247,maybe,parsing,"title only: injections hidden in screenshots, OCR extraction",sb2_out_03
+N248,maybe,parsing,"title only: hidden prompt injection, possibly rendered versus raw text",sb2_out_03
+N249,exclude,,protocol documentation,sb2_out_03
+N250,exclude,,"fragment, no step indicated",sb2_out_03
+N251,exclude,,"fragment, no step indicated",sb2_out_03
+N252,exclude,,fragment,sb2_out_03
+N253,exclude,,HTML specification page,sb2_out_03
+N254,exclude,,accessibility documentation,sb2_out_03
+N255,exclude,,fragment,sb2_out_03
+N256,exclude,,"blog on in-the-wild injections, no step indicated",sb2_out_03
+N257,exclude,,"title only: multi-source injection ordering attack, no step indicated",sb2_out_03
+N258,exclude,,fragment,sb2_out_03
+N259,exclude,,fragment,sb2_out_03
+N260,exclude,,blog on real-world injections,sb2_out_03
+N261,exclude,,fragment,sb2_out_03
+N262,exclude,,web taxonomy page,sb2_out_03
+N263,exclude,,blog on injection defence,sb2_out_03
+N264,exclude,,product announcement,sb2_out_03
+N265,exclude,,"detector probes, no content removal",sb2_out_03
+N266,include,summarisation/rewriting,summarizers weaken and memory compressors remove verification status of claims,sb2_out_03
+N267,exclude,,"runtime authorization control, no transformation",sb2_out_03
+N268,exclude,,survey/SoK,sb2_out_03
+N269,exclude,,"payload in resources, end-to-end coding editor attack",sb2_out_03
+N270,exclude,,"blog on in-the-wild injections, no step indicated",sb2_out_03
+N271,exclude,,"title only: rule file attack, no step indicated",sb2_out_03
+N272,exclude,,fragment,sb2_out_03
+N273,exclude,,fragment,sb2_out_03
+N274,exclude,,fragment,sb2_out_03
+N275,exclude,,user jailbreak defence via prompt format,sb2_out_03
+N276,exclude,,survey,sb2_out_03
+N277,exclude,,"resume parsing benchmark, no injection",sb2_out_03
+N278,exclude,,"practice guidance, no abstract",sb2_out_03
+N279,exclude,,direct prompt attack techniques,sb2_out_03
+N280,exclude,,"fragment, adversarial suffixes",sb2_out_03
+N281,exclude,,threat framework,sb2_out_03
+N282,exclude,,fragment,sb2_out_03
+N283,exclude,,encoding-based prompt format defence,sb2_out_03
+N284,exclude,,detector via masked re-execution,sb2_out_03
+N285,exclude,,"phishing detection, non-injection",sb2_out_03
+N286,exclude,,"phishing detection, non-LLM",sb2_out_03
+N287,exclude,,user jailbreak prompts,sb2_out_03
+N288,exclude,,user jailbreak,sb2_out_03
+N289,exclude,,non-LLM phishing URL detection,sb2_out_03
+N290,exclude,,non-LLM phishing detection,sb2_out_03
+N291,maybe,parsing,title only: invisible web components as attack surface,sb2_out_03
+N292,maybe,reduction,"title only: InjectDefuser prompts, possibly sanitising defence",sb2_out_03
+N293,exclude,,fragment,sb2_out_03
+N294,exclude,,fragment,sb2_out_03
+N295,exclude,,"vendor blog, no step indicated",sb2_out_03
+N296,exclude,,fragment,sb2_out_03
+N297,exclude,,runtime constraint enforcement,sb2_out_03
+N298,exclude,,"environment injection attack, no step analysed",sb2_out_03
+N299,exclude,,"payload in robot prompts, no step",sb2_out_03
+N300,exclude,,agent safety planning framework; no transformation step,sb2_out_04
+N301,maybe,reduction,title only; attribution-based pruning defence may remove injected context,sb2_out_04
+N302,exclude,,guard agent; no transformation step,sb2_out_04
+N303,exclude,,survey,sb2_out_04
+N304,exclude,,"survey-style overview, no abstract",sb2_out_04
+N305,exclude,,"fragment of prompt text, not a paper",sb2_out_04
+N306,exclude,,structured-query defence,sb2_out_04
+N307,exclude,,"fragment of text, not a paper",sb2_out_04
+N308,exclude,,"fragment, not a paper",sb2_out_04
+N309,exclude,,"fragment of text, not a paper",sb2_out_04
+N310,exclude,,survey,sb2_out_04
+N311,exclude,,enforcement policy defence; no content transformation analysed,sb2_out_04
+N312,include,reduction,deterministic sanitizer removes instruction-like regions before model reads them,sb2_out_04
+N313,exclude,,audit of attack outcomes; no transformation step,sb2_out_04
+N314,exclude,,trajectory detection; no content transformation,sb2_out_04
+N315,exclude,,benchmark of malicious issues; no step analysed,sb2_out_04
+N316,exclude,,benchmark with prompt-level defences; no step analysed,sb2_out_04
+N317,include,reduction,sanitising only first tool observation captures 67% of injection successes,sb2_out_04
+N318,exclude,,skill invocation risk scoring; no transformation,sb2_out_04
+N319,maybe,reduction,checkpoint filtering in multimodal RAG; unclear whether passage filtering analysed,sb2_out_04
+N320,include,reduction,"chunking, normalization and de-obfuscation recover split payloads; cross-chunk screening",sb2_out_04
+N321,exclude,,hidden prompts attack with detection defence; no step analysed,sb2_out_04
+N322,exclude,,generic LLM prompt injection testing framework,sb2_out_04
+N323,exclude,,mutation-based detector; no content removal,sb2_out_04
+N324,exclude,,agent benchmark,sb2_out_04
+N325,exclude,,agent safety attacks; no transformation step,sb2_out_04
+N326,maybe,parsing,title only; HTML wrapping of text may relate to parsing of injected content,sb2_out_04
+N327,exclude,,multi-agent environment library,sb2_out_04
+N328,exclude,,pre-tool gate failure semantics; no content transformation,sb2_out_04
+N329,exclude,,tool contract auditing; no transformation of payload,sb2_out_04
+N330,exclude,,compile-then-execute architecture; no step analysed,sb2_out_04
+N331,exclude,,anti-bot fingerprinting; not payload transformation,sb2_out_04
+N332,exclude,,benchmark poisoning of self-modifying agents,sb2_out_04
+N333,include,reduction,redacts page content by trust labels before agent sees it,sb2_out_04
+N334,include,reduction,redacts untrusted DOM regions before reaching the agent,sb2_out_04
+N335,exclude,,web agent architecture; no injection,sb2_out_04
+N336,exclude,,attack success benchmark; no step analysed,sb2_out_04
+N337,exclude,,tool feedback risk scoring; no content transformation,sb2_out_04
+N338,exclude,,position on compile-and-execute architecture,sb2_out_04
+N339,exclude,,survey,sb2_out_04
+N340,exclude,,survey-style framework,sb2_out_04
+N341,exclude,,web threat model for agentic browsers,sb2_out_04
+N342,exclude,,safety measurement framework,sb2_out_04
+N343,exclude,,IoT security operations agents,sb2_out_04
+N344,include,summarisation/rewriting,"regenerates trusted tool descriptions from code, removing poisoned description content",sb2_out_04
+N345,exclude,,topic analysis of agent posts,sb2_out_04
+N346,exclude,,agent index,sb2_out_04
+N347,exclude,,malicious URL benchmark; no step analysed,sb2_out_04
+N348,exclude,,evaluation platform,sb2_out_04
+N349,exclude,,HTTP-layer sandboxing; no content transformation,sb2_out_04
+N350,exclude,,attribution traceback detector; does not remove or select content,sb2_out_04
+N351,exclude,,"policy overview, no abstract",sb2_out_04
+N352,exclude,,position paper,sb2_out_04
+N353,exclude,,bibliometric review,sb2_out_04
+N354,exclude,,guardrail bypass of detectors; no abstract,sb2_out_04
+N355,exclude,,"information literacy, not relevant",sb2_out_04
+N356,exclude,,peer review generation framework,sb2_out_04
+N357,exclude,,review of AI consensus validation,sb2_out_04
+N358,exclude,,paper evaluation ranking,sb2_out_04
+N359,exclude,,error detection benchmark,sb2_out_04
+N360,maybe,parsing,title only; hidden text in papers may involve PDF extraction,sb2_out_04
+N361,exclude,,survey,sb2_out_04
+N362,exclude,,perspective article,sb2_out_04
+N363,exclude,,reasoning models and tools,sb2_out_04
+N364,exclude,,non-LLM estimator,sb2_out_04
+N365,exclude,,bargaining agents,sb2_out_04
+N366,exclude,,transformer theory,sb2_out_04
+N367,exclude,,text-to-image counting,sb2_out_04
+N368,exclude,,"trajectory prediction, non-LLM",sb2_out_04
+N369,exclude,,peer review simulation,sb2_out_04
+N370,exclude,,judge adversarial phrases; payload directly in prompt,sb2_out_04
+N371,exclude,,model fingerprinting,sb2_out_04
+N372,exclude,,user-written jailbreaks,sb2_out_04
+N373,exclude,,evaluation library,sb2_out_04
+N374,exclude,,adversarial robustness position,sb2_out_04
+N375,exclude,,prompt-based adversarial attack,sb2_out_04
+N376,exclude,,jailbreak,sb2_out_04
+N377,exclude,,vision-language adversarial robustness,sb2_out_04
+N378,exclude,,code comment generation,sb2_out_04
+N379,exclude,,non-LLM image work,sb2_out_04
+N380,exclude,,word-level adversarial NLP defence; no injected content,sb2_out_04
+N381,exclude,,distractors in prompt; training-based defence,sb2_out_04
+N382,exclude,,web agent benchmark,sb2_out_04
+N383,exclude,,jailbreak optimisation speedup,sb2_out_04
+N384,exclude,,"jailbreak attack speedup, no abstract",sb2_out_04
+N385,exclude,,"pre-LLM imperceptible NLP attacks, no abstract",sb2_out_04
+N386,exclude,,"pre-LLM text perturbations, no abstract",sb2_out_04
+N387,exclude,,weight-level trojan; training-time,sb2_out_04
+N388,exclude,,systematization paper,sb2_out_04
+N389,include,parsing,hidden or low-contrast UI content visible to agent observation but not users,sb2_out_04
+N390,exclude,,visual patch attack; no step analysed,sb2_out_04
+N391,include,parsing,agents read raw HTML comments and hidden content versus rendered page,sb2_out_04
+N392,exclude,,multi-agent attack surface; no payload transformation analysed,sb2_out_04
+N393,exclude,,agent-ready website design; no injection,sb2_out_04
+N394,exclude,,position paper,sb2_out_04
+N395,maybe,reduction,adversarial context filtering layer; abstract too vague on filtering effect,sb2_out_04
+N396,exclude,,benchmark; no step analysed,sb2_out_04
+N397,exclude,,environmental injection attack optimisation; no step analysed,sb2_out_04
+N398,exclude,,survey,sb2_out_04
+N399,exclude,,"threat framework, no abstract",sb2_out_04
+N400,exclude,,no transformation step analysed,sb2_out_05
+N401,exclude,,survey or review,sb2_out_05
+N402,exclude,,no transformation step analysed,sb2_out_05
+N403,exclude,,no transformation step analysed,sb2_out_05
+N404,exclude,,no transformation step analysed,sb2_out_05
+N405,exclude,,no transformation step analysed,sb2_out_05
+N406,exclude,,no transformation step analysed,sb2_out_05
+N407,exclude,,no transformation step analysed,sb2_out_05
+N408,exclude,,no transformation step analysed,sb2_out_05
+N409,exclude,,no transformation step analysed,sb2_out_05
+N410,exclude,,no transformation step analysed,sb2_out_05
+N411,exclude,,no transformation step analysed,sb2_out_05
+N412,exclude,,no transformation step analysed,sb2_out_05
+N413,exclude,,survey or review,sb2_out_05
+N414,exclude,,no transformation step analysed,sb2_out_05
+N415,exclude,,no transformation step analysed,sb2_out_05
+N416,exclude,,no transformation step analysed,sb2_out_05
+N417,exclude,,no transformation step analysed,sb2_out_05
+N418,exclude,,no transformation step analysed,sb2_out_05
+N419,exclude,,no transformation step analysed,sb2_out_05
+N420,exclude,,no transformation step analysed,sb2_out_05
+N421,exclude,,no transformation step analysed,sb2_out_05
+N422,exclude,,no transformation step analysed,sb2_out_05
+N423,exclude,,no transformation step analysed,sb2_out_05
+N424,exclude,,no transformation step analysed,sb2_out_05
+N425,exclude,,no transformation step analysed,sb2_out_05
+N426,exclude,,no transformation step analysed,sb2_out_05
+N427,exclude,,no transformation step analysed,sb2_out_05
+N428,exclude,,no transformation step analysed,sb2_out_05
+N429,exclude,,no transformation step analysed,sb2_out_05
+N430,exclude,,no transformation step analysed,sb2_out_05
+N431,exclude,,no transformation step analysed,sb2_out_05
+N432,exclude,,no transformation step analysed,sb2_out_05
+N433,exclude,,no transformation step analysed,sb2_out_05
+N434,exclude,,no transformation step analysed,sb2_out_05
+N435,exclude,,no transformation step analysed,sb2_out_05
+N436,exclude,,no transformation step analysed,sb2_out_05
+N437,include,parsing,rendering text as page images changes which injected commands survive,sb2_out_05
+N438,exclude,,no transformation step analysed,sb2_out_05
+N439,include,parsing,attacks document loaders (DOCX/HTML/PDF) ingestion; hidden injection survives parsing,sb2_out_05
+N440,include,parsing,imperceptible phantom tokens in documents read by LLM but invisible rendered,sb2_out_05
+N441,maybe,parsing,payload must pass structured table layers; step role unclear,sb2_out_05
+N442,exclude,,no transformation step analysed,sb2_out_05
+N443,exclude,,no transformation step analysed,sb2_out_05
+N444,exclude,,no transformation step analysed,sb2_out_05
+N445,exclude,,no transformation step analysed,sb2_out_05
+N446,exclude,,no transformation step analysed,sb2_out_05
+N447,exclude,,no transformation step analysed,sb2_out_05
+N448,exclude,,no transformation step analysed,sb2_out_05
+N449,exclude,,no transformation step analysed,sb2_out_05
+N450,exclude,,no transformation step analysed,sb2_out_05
+N451,exclude,,no transformation step analysed,sb2_out_05
+N452,exclude,,no transformation step analysed,sb2_out_05
+N453,exclude,,no transformation step analysed,sb2_out_05
+N454,exclude,,no transformation step analysed,sb2_out_05
+N455,exclude,,no transformation step analysed,sb2_out_05
+N456,exclude,,no transformation step analysed,sb2_out_05
+N457,exclude,,no transformation step analysed,sb2_out_05
+N458,exclude,,no transformation step analysed,sb2_out_05
+N459,include,parsing,converters silently lose formatting cues in document ingestion,sb2_out_05
+N460,exclude,,no transformation step analysed,sb2_out_05
+N461,exclude,,no transformation step analysed,sb2_out_05
+N462,exclude,,no transformation step analysed,sb2_out_05
+N463,exclude,,no transformation step analysed,sb2_out_05
+N464,exclude,,no transformation step analysed,sb2_out_05
+N465,exclude,,no transformation step analysed,sb2_out_05
+N466,exclude,,no transformation step analysed,sb2_out_05
+N467,exclude,,no transformation step analysed,sb2_out_05
+N468,exclude,,no transformation step analysed,sb2_out_05
+N469,maybe,parsing,title: crawlers/LLMs detecting hidden links; no abstract,sb2_out_05
+N470,exclude,,no transformation step analysed,sb2_out_05
+N471,exclude,,no transformation step analysed,sb2_out_05
+N472,exclude,,no transformation step analysed,sb2_out_05
+N473,exclude,,no transformation step analysed,sb2_out_05
+N474,exclude,,no transformation step analysed,sb2_out_05
+N475,exclude,,no transformation step analysed,sb2_out_05
+N476,exclude,,no transformation step analysed,sb2_out_05
+N477,exclude,,no transformation step analysed,sb2_out_05
+N478,exclude,,survey or review,sb2_out_05
+N479,exclude,,survey or review,sb2_out_05
+N480,exclude,,no transformation step analysed,sb2_out_05
+N481,exclude,,no transformation step analysed,sb2_out_05
+N482,exclude,,no transformation step analysed,sb2_out_05
+N483,exclude,,no transformation step analysed,sb2_out_05
+N484,exclude,,no transformation step analysed,sb2_out_05
+N485,exclude,,no transformation step analysed,sb2_out_05
+N486,exclude,,survey or review,sb2_out_05
+N487,exclude,,no transformation step analysed,sb2_out_05
+N488,exclude,,no transformation step analysed,sb2_out_05
+N489,exclude,,no transformation step analysed,sb2_out_05
+N490,maybe,reduction,filters presentation-layer attacks locally before cloud; mainly a defence pipeline,sb2_out_05
+N491,exclude,,no transformation step analysed,sb2_out_05
+N492,exclude,,survey or review,sb2_out_05
+N493,exclude,,no transformation step analysed,sb2_out_05
+N494,exclude,,no transformation step analysed,sb2_out_05
+N495,exclude,,no transformation step analysed,sb2_out_05
+N496,exclude,,no transformation step analysed,sb2_out_05
+N497,exclude,,no transformation step analysed,sb2_out_05
+N498,exclude,,no transformation step analysed,sb2_out_05
+N499,exclude,,no transformation step analysed,sb2_out_05
+N500,exclude,,prompt template analysis; no injection,sb2_out_06
+N501,exclude,,survey of researchers on AI use,sb2_out_06
+N502,exclude,,ChatGPT research evaluation bias; no injection,sb2_out_06
+N503,exclude,,LLM paper reviewing study,sb2_out_06
+N504,exclude,,ChatGPT research quality evaluation,sb2_out_06
+N505,exclude,,"AI in education; no abstract, off-topic",sb2_out_06
+N506,exclude,,systematic review of LLM safety,sb2_out_06
+N507,exclude,,user-written multi-turn jailbreaks,sb2_out_06
+N508,exclude,,user-written jailbreaks,sb2_out_06
+N509,exclude,,jailbreak via special tokens,sb2_out_06
+N510,exclude,,jailbreak mechanism analysis,sb2_out_06
+N511,exclude,,user jailbreak method,sb2_out_06
+N512,exclude,,user jailbreak method,sb2_out_06
+N513,exclude,,jailbreak prompt rewriting by attacker,sb2_out_06
+N514,exclude,,"jailbreak attack, title only",sb2_out_06
+N515,exclude,,"jailbreak attack, title only",sb2_out_06
+N516,exclude,,jailbreak benchmark,sb2_out_06
+N517,exclude,,number checking for paper-writing agents,sb2_out_06
+N518,exclude,,multi-agent paper writing system,sb2_out_06
+N519,exclude,,"paper-writing agent team, no injection",sb2_out_06
+N520,exclude,,browser agent framework,sb2_out_06
+N521,exclude,,web agent benchmark,sb2_out_06
+N522,exclude,,secure code generation agents,sb2_out_06
+N523,exclude,,web agent DOM distillation without injection analysis,sb2_out_06
+N524,exclude,,guardrail agent for actions,sb2_out_06
+N525,exclude,,research idea generation agent,sb2_out_06
+N526,exclude,,"web agent HTML simplification, no injection",sb2_out_06
+N527,exclude,,programmable guardrails toolkit,sb2_out_06
+N528,exclude,,web agent; no injection,sb2_out_06
+N529,exclude,,web agent dataset; no injection,sb2_out_06
+N530,exclude,,classic textual adversarial attack,sb2_out_06
+N531,exclude,,adversarial examples on PLMs,sb2_out_06
+N532,exclude,,web app scanner,sb2_out_06
+N533,exclude,,web app scanner,sb2_out_06
+N534,exclude,,shell command parsing gap; no content payload to LLM context,sb2_out_06
+N535,include,reduction,history compression vs deletion of persisted tool-return payload,sb2_out_06
+N536,exclude,,non-LLM OCR document model attacks,sb2_out_06
+N537,exclude,,non-LLM text recognition certification,sb2_out_06
+N538,exclude,,vision-language model release,sb2_out_06
+N539,exclude,,RAG framework; no attack,sb2_out_06
+N540,exclude,,prompt engineering survey,sb2_out_06
+N541,exclude,,jailbreak detector,sb2_out_06
+N542,exclude,,"knowledge conflicts in RAG; no abstract, not injection",sb2_out_06
+N543,exclude,,jailbreak detector,sb2_out_06
+N544,maybe,reduction,title only; Neural Exec injection triggers possibly survive preprocessing,sb2_out_06
+N545,exclude,,survey,sb2_out_06
+N546,background,,"generic RAG knowledge poisoning, title only",sb2_out_06
+N547,exclude,,survey,sb2_out_06
+N548,exclude,,retrieval-augmented LM; no attack,sb2_out_06
+N549,background,,"RAG retriever poisoning, title only",sb2_out_06
+N550,background,,generic corpus poisoning defence via attention mask,sb2_out_06
+N551,exclude,,jailbreak image defence,sb2_out_06
+N552,exclude,,non-LLM BEV detection robustness,sb2_out_06
+N553,background,,generic RAG poisoning with detection defence,sb2_out_06
+N554,exclude,,adversarial training; non-LLM,sb2_out_06
+N555,exclude,,RL robustness; non-LLM,sb2_out_06
+N556,exclude,,ViT robustness tool; non-LLM,sb2_out_06
+N557,exclude,,object tracking attack; non-LLM,sb2_out_06
+N558,maybe,reduction,title only; retrieval-stage defences against corpus poisoning,sb2_out_06
+N559,maybe,reduction,title only; reranking defence against corpus poisoning,sb2_out_06
+N560,exclude,,RAG survey,sb2_out_06
+N561,exclude,,document editing system; no injection,sb2_out_06
+N562,background,,generic RAG poisoning for bias amplification,sb2_out_06
+N563,background,,injection benchmark; retrieval step not analysed,sb2_out_06
+N564,exclude,,agent risk-pattern detector,sb2_out_06
+N565,exclude,,jailbreak defence via safety context retrieval,sb2_out_06
+N566,exclude,,injection fuzzing; no step analysed,sb2_out_06
+N567,background,,generic visual-document RAG poisoning,sb2_out_06
+N568,exclude,,multi-agent system; no injection,sb2_out_06
+N569,exclude,,FAQ matching system,sb2_out_06
+N570,exclude,,retrieval and reranker models; no attack,sb2_out_06
+N571,exclude,,jailbreak smoothing defence; user-written,sb2_out_06
+N572,include,reduction,"injection triggers persist through multi-stage RAG preprocessing, evade sanitisation",sb2_out_06
+N573,background,,generic evidence poisoning of fact checkers,sb2_out_06
+N574,maybe,reduction,title only; post-retrieval filtering for RAG trustworthiness,sb2_out_06
+N575,background,,"RAG knowledge poisoning, title only",sb2_out_06
+N576,exclude,,activation-based poisoning detector,sb2_out_06
+N577,exclude,,agentic design patterns blog,sb2_out_06
+N578,exclude,,embedding model blog,sb2_out_06
+N579,exclude,,orchestrator log fragment,sb2_out_06
+N580,exclude,,privacy leakage red-teaming,sb2_out_06
+N581,exclude,,agent safety degradation; no injection,sb2_out_06
+N582,include,reduction,graph-to-text projection exposes injected prompt-bearing document to LLM,sb2_out_06
+N583,exclude,,procurement integrity of coding agents,sb2_out_06
+N584,exclude,,survey,sb2_out_06
+N585,exclude,,authorization model; no transformation step,sb2_out_06
+N586,background,,skill poisoning optimised for retrieval and attack success,sb2_out_06
+N587,include,reduction,"retriever admission, overlap filtering and MMR effect on poison exposure",sb2_out_06
+N588,include,reduction,quarantine filter removes injected carrier pages before context,sb2_out_06
+N589,exclude,,"action-risk governance, no abstract",sb2_out_06
+N590,exclude,,optimisation-based agent jailbreaks,sb2_out_06
+N591,exclude,,penetration testing framework,sb2_out_06
+N592,exclude,,training-based injection defence,sb2_out_06
+N593,exclude,,survey,sb2_out_06
+N594,include,reduction,masks confirmed malicious spans and regenerates action from sanitized context,sb2_out_06
+N595,include,bridge,registration-time payload propagates via planner to workers; DescGuard filters descriptions,sb2_out_06
+N596,background,,generic RAG citation attack; no step analysed,sb2_out_06
+N597,exclude,,systematic review,sb2_out_06
+N598,exclude,,forensic readiness review,sb2_out_06
+N599,exclude,,guardrail signal audit; no transformation step,sb2_out_06
+N600,maybe,bridge,Quarantine LLM inspects and forwards validated content; filtering role unclear,sb2_out_07
+N601,exclude,,survey,sb2_out_07
+N602,include,parsing,extracted binary content rendering as data-only; promotion of extracted observations analysed,sb2_out_07
+N603,include,bridge,stored injection persisted via file write and reread; symbol tracking across channels,sb2_out_07
+N604,exclude,,"routing infrastructure TLS, no injected content",sb2_out_07
+N605,maybe,bridge,security analysis of memory poisoning and external content propagation; vague,sb2_out_07
+N606,exclude,,"generic threat modeling, no step analysed",sb2_out_07
+N607,include,bridge,memory writing transformations: rewriting vs extraction effect on planted claims,sb2_out_07
+N608,maybe,bridge,"payload propagation across agent hops; forensic localization, relay effect unclear",sb2_out_07
+N609,include,reduction,relative-entropy retrieval filter removes edited passages; effect measured,sb2_out_07
+N610,include,reduction,"retrieval, prompt and output-stage defenses compared against injection and poisoning",sb2_out_07
+N611,include,reduction,CoordGuard filters coordinated poisoned passages from retrieved context,sb2_out_07
+N612,exclude,,training-time fine-tuning attack,sb2_out_07
+N613,maybe,reduction,poisoning designed to evade clustering and conflict-aware filtering,sb2_out_07
+N614,background,,"generic RAG poisoning, end-to-end ASR",sb2_out_07
+N615,include,reduction,filters poisoned documents as geometric outliers before generation,sb2_out_07
+N616,exclude,,safety alignment fine-tuning,sb2_out_07
+N617,maybe,reduction,middleware poison detector blocks contexts before generation; removal unclear,sb2_out_07
+N618,exclude,,survey and benign RAG framework,sb2_out_07
+N619,background,,"RAG denial-of-service, no abstract",sb2_out_07
+N620,exclude,,"SOC telemetry, no injected content",sb2_out_07
+N621,maybe,reduction,vector-to-graph expansion step amplifies leakage; not injected payload,sb2_out_07
+N622,exclude,,survey,sb2_out_07
+N623,maybe,reduction,reliability-aware evidence selection for robust RAG; no abstract,sb2_out_07
+N624,background,,"set-level RAG poisoning, no abstract",sb2_out_07
+N625,background,,"provenance defense for KB poisoning, no abstract",sb2_out_07
+N626,exclude,,"embedding steganography exfiltration, provenance signing",sb2_out_07
+N627,exclude,,benign edge RAG indexing,sb2_out_07
+N628,exclude,,model signing,sb2_out_07
+N629,exclude,,"fragment, no abstract",sb2_out_07
+N630,exclude,,"unanswerability evaluation, no injected content",sb2_out_07
+N631,include,bridge,agent handoff requirement extraction; pre-signing injection persists through handoff,sb2_out_07
+N632,exclude,,benign neurosymbolic retrieval,sb2_out_07
+N633,exclude,,chunking benchmark without injected content,sb2_out_07
+N634,exclude,,benign set selection reranking,sb2_out_07
+N635,exclude,,benign multi-hop RAG,sb2_out_07
+N636,exclude,,legal benchmark,sb2_out_07
+N637,exclude,,legal benchmark,sb2_out_07
+N638,exclude,,fine-tuning knowledge injection,sb2_out_07
+N639,exclude,,benign reranker alignment,sb2_out_07
+N640,exclude,,"long context RAG, no injection",sb2_out_07
+N641,exclude,,benign medical RAG filtering,sb2_out_07
+N642,exclude,,"alignment, no injected content",sb2_out_07
+N643,exclude,,benign domain RAG,sb2_out_07
+N644,exclude,,"instruction-trained retriever, no attack",sb2_out_07
+N645,exclude,,legal retrieval benchmark,sb2_out_07
+N646,exclude,,hallucination reduction,sb2_out_07
+N647,exclude,,"recommendation reranking, non-LLM",sb2_out_07
+N648,exclude,,annotation toolkit,sb2_out_07
+N649,background,,PoisonedRAG generic knowledge poisoning,sb2_out_07
+N650,background,,"RAG poisoning blog, no abstract",sb2_out_07
+N651,exclude,,"fragment, no abstract",sb2_out_07
+N652,exclude,,model name fragment,sb2_out_07
+N653,exclude,,"legal governance, no abstract",sb2_out_07
+N654,background,,"RAG poisoning enterprise, no abstract",sb2_out_07
+N655,exclude,,benign multi-hop RAG,sb2_out_07
+N656,exclude,,"trustworthy RAG thesis, no injection",sb2_out_07
+N657,exclude,,benign graph RAG,sb2_out_07
+N658,exclude,,benign RAG safeguards,sb2_out_07
+N659,exclude,,benign retriever training,sb2_out_07
+N660,exclude,,"image reranking, no injection",sb2_out_07
+N661,exclude,,"fixed chunking prototype, no injection",sb2_out_07
+N662,exclude,,benign question decomposition,sb2_out_07
+N663,exclude,,survey,sb2_out_07
+N664,exclude,,user-written jailbreak,sb2_out_07
+N665,exclude,,payload in prompt demos,sb2_out_07
+N666,exclude,,jailbreak,sb2_out_07
+N667,exclude,,benign search augmentation,sb2_out_07
+N668,exclude,,prompt optimization,sb2_out_07
+N669,exclude,,benign HyDE retrieval,sb2_out_07
+N670,exclude,,"jailbreak, no abstract",sb2_out_07
+N671,exclude,,"fragment, no abstract",sb2_out_07
+N672,exclude,,"query rewriting fragment, no abstract",sb2_out_07
+N673,exclude,,"fragment, no abstract",sb2_out_07
+N674,exclude,,"fragment, no abstract",sb2_out_07
+N675,exclude,,"fragment, no abstract",sb2_out_07
+N676,exclude,,"fragment, no abstract",sb2_out_07
+N677,exclude,,"fragment, no abstract",sb2_out_07
+N678,exclude,,"fragment, no abstract",sb2_out_07
+N679,exclude,,prompt fragment,sb2_out_07
+N680,exclude,,"zero-shot ranking, no injection",sb2_out_07
+N681,exclude,,"fragment, no abstract",sb2_out_07
+N682,exclude,,"fragment, no abstract",sb2_out_07
+N683,exclude,,"fragment, no abstract",sb2_out_07
+N684,exclude,,"fragment, no abstract",sb2_out_07
+N685,exclude,,"advertising ranking hints, no injection",sb2_out_07
+N686,exclude,,brand bias audit,sb2_out_07
+N687,maybe,reduction,inserted brand sentence evaluated for chunk retrieval and propagation,sb2_out_07
+N688,exclude,,GEO rewriting visibility benchmark,sb2_out_07
+N689,exclude,,citation prediction scorer,sb2_out_07
+N690,exclude,,"GEO citation drivers, no injection",sb2_out_07
+N691,maybe,reduction,AI-search source filtering and citation selection admit posted content,sb2_out_07
+N692,exclude,,"provider-side injection, no step analysed",sb2_out_07
+N693,maybe,parsing,structured vs prose rendering changes citation credit; no payload,sb2_out_07
+N694,exclude,,content score proxy,sb2_out_07
+N695,exclude,,"search agent attack, no step analysed",sb2_out_07
+N696,exclude,,benign smart home RAG,sb2_out_07
+N697,exclude,,brand bias recommendations,sb2_out_07
+N698,maybe,reduction,evidence selection one-sided context steers agents; selection effect,sb2_out_07
+N699,include,reduction,flagged candidates demoted versus paraphrasing and truncation defenses compared,sb2_out_07
+N700,exclude,,search engine comparison; no payload transformation,sb2_out_08
+N701,exclude,,machine-generated text prevalence; no injection,sb2_out_08
+N702,maybe,reduction,optimization signals propagate through retrieval and reranking stages,sb2_out_08
+N703,exclude,,content optimization via captions; no step effect on payload,sb2_out_08
+N704,exclude,,GEO influence benchmark; no transformation step analysed,sb2_out_08
+N705,exclude,,GEO rewriting for visibility; not injection step analysis,sb2_out_08
+N706,exclude,,LLM document editing for ranking; no injection,sb2_out_08
+N707,exclude,,white-hat SEO; no injection,sb2_out_08
+N708,exclude,,scoping review of ranking,sb2_out_08
+N709,exclude,,"GEO agents; no abstract, no step suggested",sb2_out_08
+N710,exclude,,sparse autoencoder interpretability,sb2_out_08
+N711,exclude,,IoT intrusion detection RAG,sb2_out_08
+N712,exclude,,cyber attack classification RAG,sb2_out_08
+N713,exclude,,NIDS adversarial attacks; non-LLM,sb2_out_08
+N714,exclude,,RAG evaluation metrics,sb2_out_08
+N715,exclude,,title is an injected payload string,sb2_out_08
+N716,maybe,reduction,indirect injection benchmark and defences; no abstract,sb2_out_08
+N717,background,,pixel poisoning of screenshot retrievers; end-to-end retrieval attack,sb2_out_08
+N718,exclude,,prompt variations for LLM rankers,sb2_out_08
+N719,exclude,,survey,sb2_out_08
+N720,exclude,,LLM text ranking adaptation,sb2_out_08
+N721,exclude,,setwise ranking efficiency,sb2_out_08
+N722,exclude,,listwise reranking model,sb2_out_08
+N723,exclude,,listwise reranking; no injection,sb2_out_08
+N724,maybe,reduction,rerankers under injection attack; architecture robustness; fragment title,sb2_out_08
+N725,maybe,reduction,injection placement in passage for setwise ranking; fragment title,sb2_out_08
+N726,exclude,,reranker scores for decisions; no injection,sb2_out_08
+N727,exclude,,jailbreak survey,sb2_out_08
+N728,exclude,,user jailbreak against moderation,sb2_out_08
+N729,exclude,,search spam policy document,sb2_out_08
+N730,exclude,,jailbreak reasoning models,sb2_out_08
+N731,exclude,,GEO ecosystem simulation; no injection,sb2_out_08
+N732,exclude,,survey,sb2_out_08
+N733,exclude,,prompt synonym perturbation by prompt provider,sb2_out_08
+N734,exclude,,zero-shot ranker prompts,sb2_out_08
+N735,exclude,,user jailbreak attack,sb2_out_08
+N736,exclude,,jailbreak survey,sb2_out_08
+N737,exclude,,recommendation reranking; no injection,sb2_out_08
+N738,exclude,,position paper recommender,sb2_out_08
+N739,exclude,,financial reranking; no injection,sb2_out_08
+N740,exclude,,ranking inconsistency; no injection,sb2_out_08
+N741,exclude,,LLM serving memory,sb2_out_08
+N742,exclude,,MCQ selection bias,sb2_out_08
+N743,exclude,,prompt-to-SQL injection; payload in prompt,sb2_out_08
+N744,maybe,reduction,definition attack on LLM ranking stability; fragment title,sb2_out_08
+N745,exclude,,permutation self-consistency ranking; no injection,sb2_out_08
+N746,exclude,,prompt injection attack optimisation; payload in prompt,sb2_out_08
+N747,maybe,reduction,LLM re-ranking result without attack; fragment,sb2_out_08
+N748,background,,pre-LLM neural ranker robustness,sb2_out_08
+N749,exclude,,fragment of search query list,sb2_out_08
+N750,exclude,,jailbreak prompts,sb2_out_08
+N751,exclude,,agent ecosystem mechanism design,sb2_out_08
+N752,include,reduction,multimodal compression and fusion exploited by content manipulation attack,sb2_out_08
+N753,exclude,,fairness audit of candidate ranking,sb2_out_08
+N754,exclude,,survey,sb2_out_08
+N755,exclude,,drug discovery agents,sb2_out_08
+N756,exclude,,jailbreak survey,sb2_out_08
+N757,exclude,,survey of search and LLMs,sb2_out_08
+N758,exclude,,jailbreak attacks and defences,sb2_out_08
+N759,exclude,,user study of LLM search,sb2_out_08
+N760,exclude,,product listing fragment,sb2_out_08
+N761,exclude,,agent trust behaviour,sb2_out_08
+N762,exclude,,product listing fragment,sb2_out_08
+N763,exclude,,product listing fragment,sb2_out_08
+N764,maybe,parsing,GUI injections; image preprocessing defence evaluated,sb2_out_08
+N765,exclude,,defence fine-tuning shortcut analysis,sb2_out_08
+N766,include,reduction,AIOpsShield sanitises telemetry to block injected content,sb2_out_08
+N767,exclude,,GEO content optimization,sb2_out_08
+N768,include,reduction,LLM rankers suppress adversarial content in retrieval pipeline,sb2_out_08
+N769,maybe,reduction,gate drops retrieved passages on attack queries; table only,sb2_out_08
+N770,exclude,,measurement of System One app vulnerabilities,sb2_out_08
+N771,exclude,,machine-generated text detection,sb2_out_08
+N772,exclude,,LLM zero-shot retriever,sb2_out_08
+N773,exclude,,image adversarial attacks; non-LLM,sb2_out_08
+N774,exclude,,proceedings,sb2_out_08
+N775,exclude,,cross-encoder reranking effectiveness,sb2_out_08
+N776,maybe,reduction,defences against distorting rewrites; guardrail filtering of retrieved documents,sb2_out_08
+N777,exclude,,fact correction RAG,sb2_out_08
+N778,exclude,,ranking properties in-context learning,sb2_out_08
+N779,exclude,,mechanistic interpretability for IR,sb2_out_08
+N780,exclude,,survey,sb2_out_08
+N781,exclude,,GraphRAG summarization; no injection,sb2_out_08
+N782,background,,RAG poisoning jailbreak; end-to-end success,sb2_out_08
+N783,exclude,,robustness fragment; no abstract,sb2_out_08
+N784,include,reduction,structural writes change graph memory top-k selection; selection step exploited,sb2_out_08
+N785,background,,knowledge graph poisoning; no step analysed,sb2_out_08
+N786,exclude,,graph RAG privacy extraction,sb2_out_08
+N787,exclude,,synthetic training data for rankers,sb2_out_08
+N788,exclude,,synthetic dataset generation,sb2_out_08
+N789,exclude,,few-shot dense retrieval,sb2_out_08
+N790,exclude,,cross-encoder reranking tricks,sb2_out_08
+N791,background,,pre-LLM seq2seq relevance model attacks,sb2_out_08
+N792,exclude,,VLM adversarial robustness; payload direct in input,sb2_out_08
+N793,exclude,,participatory auditing of ranking,sb2_out_08
+N794,exclude,,word-level attack on QA models,sb2_out_08
+N795,exclude,,IR robustness tutorial,sb2_out_08
+N796,exclude,,dialogue model attacks,sb2_out_08
+N797,exclude,,LLM robustness comparison,sb2_out_08
+N798,exclude,,image-text retrieval benchmarks,sb2_out_08
+N799,background,,RAG poisoning attention attractors; end-to-end success,sb2_out_08
+N800,background,,"generic corpus poisoning attack on dense retrievers, no step analysis",sb2_out_09
+N801,background,,"title only; black-box RAG attack, generic",sb2_out_09
+N802,exclude,,"fragment, no relevant content",sb2_out_09
+N803,maybe,bridge,persistent memory write attack; write path studied but step effect unclear,sb2_out_09
+N804,exclude,,"cross-modal retrieval hubness, non-security",sb2_out_09
+N805,exclude,,"cross-modal retrieval hubness, non-security",sb2_out_09
+N806,exclude,,"chunking and reranking for accuracy, no injected payload",sb2_out_09
+N807,exclude,,"image retrieval robustness, non-LLM",sb2_out_09
+N808,exclude,,title only; kill chain overview,sb2_out_09
+N809,exclude,,fragment on hubness retrieval execution,sb2_out_09
+N810,exclude,,fragment on hub detection,sb2_out_09
+N811,exclude,,"blog on zero-click attacks, no abstract",sb2_out_09
+N812,exclude,,fragment on anomaly detection,sb2_out_09
+N813,exclude,,fragment on detectors,sb2_out_09
+N814,include,reduction,admission-time gating quarantines hub-like poisoned documents before indexing,sb2_out_09
+N815,exclude,,"tool metadata poisoning attack, no transformation step",sb2_out_09
+N816,exclude,,non-LLM web API anomaly detection,sb2_out_09
+N817,exclude,,pure detector of prompt injection,sb2_out_09
+N818,exclude,,"detector evasion attack, no transformation step",sb2_out_09
+N819,exclude,,"security log parsing, no injected content",sb2_out_09
+N820,exclude,,"log anomaly detection, no injection",sb2_out_09
+N821,exclude,,training-time alignment poisoning,sb2_out_09
+N822,exclude,,user-input jailbreak attack,sb2_out_09
+N823,exclude,,"log analysis prompting, no injection",sb2_out_09
+N824,exclude,,title only; SQL injection via prompts,sb2_out_09
+N825,exclude,,"no abstract; web agent injection demonstration, no step",sb2_out_09
+N826,exclude,,"fragment, ethics statement",sb2_out_09
+N827,maybe,summarisation,title only; poisoned logs affecting XDR AI summaries,sb2_out_09
+N828,exclude,,"blog, no abstract",sb2_out_09
+N829,exclude,,"log anomaly retrieval, non-security",sb2_out_09
+N830,include,reduction,stacked sanitising defences cause cross-defense information loss in tool outputs,sb2_out_09
+N831,maybe,,"fragments recombined from long context; recombination by agent, not a step",sb2_out_09
+N832,exclude,,"capability confinement, no payload transformation",sb2_out_09
+N833,exclude,,methodology review,sb2_out_09
+N834,include,summarisation/rewriting,paraphrasing retrieved content reduces camouflaged injection success,sb2_out_09
+N835,include,bridge,multi-agent debate amplifies injected payloads,sb2_out_09
+N836,exclude,,survey,sb2_out_09
+N837,maybe,summarisation/rewriting,title only; paraphrasing defence generalisation,sb2_out_09
+N838,exclude,,benchmark citation fragment,sb2_out_09
+N839,exclude,,"financial QA, corrupted evidence not injection step",sb2_out_09
+N840,include,reduction,gate and sentence removal on descriptions; prose extraction drops speaker identity,sb2_out_09
+N841,exclude,,vendor blog,sb2_out_09
+N842,exclude,,vendor documentation,sb2_out_09
+N843,exclude,,SoK on vulnerability research,sb2_out_09
+N844,maybe,parsing,benchmark with rendering families and prompt filtering; step effect unclear,sb2_out_09
+N845,exclude,,non-LLM RL platform,sb2_out_09
+N846,exclude,,"evaluation platform, no step analysis",sb2_out_09
+N847,exclude,,"benchmark of defenses, no step analysis",sb2_out_09
+N848,exclude,,misuse benchmark,sb2_out_09
+N849,exclude,,code agent risk benchmark,sb2_out_09
+N850,exclude,,user-driven harmfulness benchmark,sb2_out_09
+N851,exclude,,"benchmark citation, no abstract",sb2_out_09
+N852,maybe,bridge,title only; LLM-to-LLM injection spreading in multi-agent systems,sb2_out_09
+N853,exclude,,cybersecurity benchmark citation,sb2_out_09
+N854,maybe,bridge,memory writers create false authority; no injected content,sb2_out_09
+N855,include,bridge,"memory consolidation erases source authority, persisting claims as instructions",sb2_out_09
+N856,exclude,,execution-boundary authorisation scheme,sb2_out_09
+N857,include,bridge,fragments persisted in memory then fused on retrieval,sb2_out_09
+N858,exclude,,"generative benchmark, no step analysis",sb2_out_09
+N859,include,bridge,injection persists in memory and state across sessions,sb2_out_09
+N860,exclude,,provenance and authorisation graph defence,sb2_out_09
+N861,include,reduction,injection isolator detects and masks instructions in memory stream,sb2_out_09
+N862,exclude,,"policy generation, no transformation",sb2_out_09
+N863,include,summarisation/rewriting,compaction summaries generate injections; summarisation step analysed,sb2_out_09
+N864,maybe,summarisation/rewriting,compaction summary attribution fix; no abstract,sb2_out_09
+N865,exclude,,factuality benchmark,sb2_out_09
+N866,exclude,,title only; goal hijacking prompts,sb2_out_09
+N867,exclude,,benchmark citation fragment,sb2_out_09
+N868,maybe,parsing,title only; control characters in prompt injection,sb2_out_09
+N869,exclude,,privacy survey,sb2_out_09
+N870,exclude,,jailbreak blog,sb2_out_09
+N871,include,reduction,RAG pipeline parameters shape success of poisoned documents,sb2_out_09
+N872,include,parsing,image downsampling reveals hidden instruction; preprocessing effect analysed,sb2_out_09
+N873,exclude,,taxonomy of injection attacks,sb2_out_09
+N874,exclude,,"parameter-source authorisation defence, no transformation",sb2_out_09
+N875,include,bridge,memory formation misattributes attacker preference and persists it,sb2_out_09
+N876,exclude,,attention-based detector,sb2_out_09
+N877,include,reduction,segments tool outputs into blocks and judges them for removal,sb2_out_09
+N878,include,bridge,relays rewrite messages; false claims propagate between agents,sb2_out_09
+N879,exclude,,trace anomaly detection,sb2_out_09
+N880,exclude,,"attack search, no transformation step",sb2_out_09
+N881,exclude,,"skill selection manipulation, not passage selection",sb2_out_09
+N882,exclude,,survey,sb2_out_09
+N883,exclude,,smart-home certification framework,sb2_out_09
+N884,exclude,,detector via latent features,sb2_out_09
+N885,include,reduction,detection-and-quarantine layer removes injected content; ablation per layer,sb2_out_09
+N886,exclude,,survey,sb2_out_09
+N887,exclude,,pure detector,sb2_out_09
+N888,exclude,,red teaming and runtime monitor,sb2_out_09
+N889,maybe,reduction,controlled retrieval and context minimisation; injection effect unclear,sb2_out_09
+N890,exclude,,detector allocation,sb2_out_09
+N891,exclude,,SIEM detection framework,sb2_out_09
+N892,exclude,,position paper on integrity properties,sb2_out_09
+N893,include,parsing,graph-to-soft-prompt encoding suppresses textual malicious instructions,sb2_out_09
+N894,exclude,,"browser agent hijack, no transformation step",sb2_out_09
+N895,exclude,,detection latency gating,sb2_out_09
+N896,maybe,reduction,"title only; detection, location and removal of injection",sb2_out_09
+N897,exclude,,privacy extraction attack,sb2_out_09
+N898,background,,"generic RAG jamming attack, end-to-end success",sb2_out_09
+N899,exclude,,"GUI overlay attack, no transformation analysis",sb2_out_09
+N900,exclude,,tool-call safety test audit; no transformation step,sb2_out_10
+N901,exclude,,token-level classifier detector; no content removal,sb2_out_10
+N902,exclude,,user-written jailbreak at attention level,sb2_out_10
+N903,exclude,,pure three-class injection detector,sb2_out_10
+N904,exclude,,detection and reasoning adapter; no content selection,sb2_out_10
+N905,exclude,,medical diagnosis agent; not security,sb2_out_10
+N906,exclude,,verify-before-commit action defence; no payload transformation,sb2_out_10
+N907,exclude,,detector classifier on residual stream,sb2_out_10
+N908,exclude,,activation steering defence for multimodal injection,sb2_out_10
+N909,exclude,,SoK of IPI defences; survey-like,sb2_out_10
+N910,exclude,,test-time learning agents; not security,sb2_out_10
+N911,exclude,,generic IPI susceptibility evaluation; no step analysed,sb2_out_10
+N912,exclude,,training-time backdoor attack,sb2_out_10
+N913,exclude,,self-improving agent; not security,sb2_out_10
+N914,exclude,,email agent injection attack; end-to-end ASR only,sb2_out_10
+N915,exclude,,GUI agent adversarial payload evolution; no step analysed,sb2_out_10
+N916,exclude,,prompt attack evaluation on open LLMs,sb2_out_10
+N917,maybe,parsing,injection embedded in image text extraction; extraction step possibly exploited,sb2_out_10
+N918,exclude,,noisy user prompts in medical VLMs,sb2_out_10
+N919,exclude,,"no abstract; privilege usage title, no transformation step",sb2_out_10
+N920,include,bridge,"injection persists through retrieval, generation, revision; tracing and neutralization",sb2_out_10
+N921,exclude,,survey on backdoors,sb2_out_10
+N922,exclude,,tool augmented LMs; not security,sb2_out_10
+N923,exclude,,no abstract; title does not suggest transformation step,sb2_out_10
+N924,maybe,bridge,no abstract; memory persistence of injection via delayed tool invocation,sb2_out_10
+N925,maybe,parsing,no abstract; markdown image rendering exfiltration,sb2_out_10
+N926,exclude,,no abstract; generic agent tool-use security,sb2_out_10
+N927,exclude,,no abstract; injection detection guardrail,sb2_out_10
+N928,exclude,,no abstract; prompt engineering guide,sb2_out_10
+N929,exclude,,no abstract; prompt repetition defence,sb2_out_10
+N930,exclude,,model card,sb2_out_10
+N931,exclude,,no abstract; delimiter defence,sb2_out_10
+N932,exclude,,training-time defensive finetuning,sb2_out_10
+N933,exclude,,task alignment benchmark; no transformation step,sb2_out_10
+N934,include,reduction,"purifies implicated tool-return content, sanitising injected payload",sb2_out_10
+N935,exclude,,training-time defence,sb2_out_10
+N936,include,bridge,memory consolidation rewriting turns hedged claims into confident facts,sb2_out_10
+N937,exclude,,memory consolidation quality; no injected content,sb2_out_10
+N938,exclude,,memory consolidation efficiency; no injection,sb2_out_10
+N939,exclude,,survey,sb2_out_10
+N940,exclude,,conceptual memory governance framework; no injected write studied,sb2_out_10
+N941,exclude,,survey,sb2_out_10
+N942,exclude,,continual learning finetuning,sb2_out_10
+N943,include,bridge,injected memory records persist and amplify; memory consensus validation defence,sb2_out_10
+N944,exclude,,survey,sb2_out_10
+N945,exclude,,episodic memory architecture; no security,sb2_out_10
+N946,exclude,,non-security architecture,sb2_out_10
+N947,exclude,,survey,sb2_out_10
+N948,exclude,,architecture; non-security,sb2_out_10
+N949,exclude,,memory architecture; non-security,sb2_out_10
+N950,exclude,,memory architecture; non-security,sb2_out_10
+N951,exclude,,memory architecture; non-security,sb2_out_10
+N952,exclude,,memory mechanism; not security,sb2_out_10
+N953,exclude,,psychology; non-LLM,sb2_out_10
+N954,exclude,,"no abstract; memory recall design, not security",sb2_out_10
+N955,exclude,,no abstract; memory architecture,sb2_out_10
+N956,exclude,,multi-turn visual reasoning memory; not security,sb2_out_10
+N957,exclude,,web agent vulnerability analysis; no step on payload,sb2_out_10
+N958,exclude,,no abstract; kill switch for malicious agents,sb2_out_10
+N959,exclude,,"no abstract; PII sanitization, no injection",sb2_out_10
+N960,exclude,,canary tokens scraper identification,sb2_out_10
+N961,exclude,,web agent robustness benchmark; no injection,sb2_out_10
+N962,include,parsing,hidden-text and homoglyph headlines through scraping libraries before LLM ingestion,sb2_out_10
+N963,exclude,,LLM web scraping benchmark,sb2_out_10
+N964,exclude,,no abstract; kill switch for malicious agents,sb2_out_10
+N965,include,bridge,skill extraction whitewashes poisoned trajectories; payload persists after source deletion,sb2_out_10
+N966,exclude,,red teaming framework,sb2_out_10
+N967,exclude,,tool-call audit defence; no content transformation,sb2_out_10
+N968,exclude,,survey on parametric memory,sb2_out_10
+N969,maybe,parsing,toolkit with file and text carrier channels; carrier effects unclear,sb2_out_10
+N970,exclude,,direct image injection on VLMs; no step analysed,sb2_out_10
+N971,exclude,,pretraining data curation,sb2_out_10
+N972,exclude,,retrieval noise robustness training,sb2_out_10
+N973,exclude,,backdoor CoT prompting,sb2_out_10
+N974,exclude,,retrieval-augmented tuning; not security,sb2_out_10
+N975,exclude,,pretraining data filtering,sb2_out_10
+N976,exclude,,in-context RALM; not security,sb2_out_10
+N977,background,,no abstract; generic RAG data poisoning,sb2_out_10
+N978,exclude,,no abstract; healthcare RAG education,sb2_out_10
+N979,exclude,,no abstract; fragment of evaluation text,sb2_out_10
+N980,exclude,,no abstract; Gemma model,sb2_out_10
+N981,exclude,,no abstract; BEIR dataset fragment,sb2_out_10
+N982,exclude,,"no abstract; compression for RAG, no injected content",sb2_out_10
+N983,exclude,,no abstract; clinical RAG,sb2_out_10
+N984,maybe,reduction,no abstract; certifiably robust RAG may use isolate-and-aggregate filtering,sb2_out_10
+N985,exclude,,no abstract; user-written jailbreak,sb2_out_10
+N986,exclude,,detector benchmark,sb2_out_10
+N987,include,reduction,ingestion filters and retrieval selection defeated by coordinated poisoning; retrieval-time detector,sb2_out_10
+N988,exclude,,attention-based detector; no content selection,sb2_out_10
+N989,include,reduction,polymorphic poison evades near-duplicate filters; retrieval slot selection,sb2_out_10
+N990,include,reduction,source-aware reranking reduces adversarial document retrieval,sb2_out_10
+N991,exclude,,detector evaluation,sb2_out_10
+N992,include,reduction,credibility scoring filters corrupted documents before generation,sb2_out_10
+N993,background,,generic RAG poisoning optimised for retrieval and ASR,sb2_out_10
+N994,background,,RAG numerical manipulation detector; no step analysed,sb2_out_10
+N995,include,reduction,hybrid BM25 plus vector retrieval mitigates poison co-retrieval,sb2_out_10
+N996,include,reduction,content preprocessing fragments poison; robust poison against chunking,sb2_out_10
+N997,background,,retriever poisoning attack judged by ASR,sb2_out_10
+N998,include,reduction,attention-variance filter flags and removes anomalous poisoned passages,sb2_out_10
+N999,background,,misleading retrieval benchmark; no step analysed,sb2_out_10
+N1000,background,,"generic RAG poisoning; no abstract, no step analysed",sb2_out_11
+N1001,exclude,,not about transformation of injected content,sb2_out_11
+N1002,background,,"RAG jamming attack; title only, generic",sb2_out_11
+N1003,maybe,reduction,title suggests retrieval survival and payload preservation analysis,sb2_out_11
+N1004,exclude,,prompt emotional framing; not injected content,sb2_out_11
+N1005,exclude,,search engine citation study; no injected payload,sb2_out_11
+N1006,exclude,,disinformation citations by chatbots; no step analysed,sb2_out_11
+N1007,exclude,,prompt politeness effect; user prompt,sb2_out_11
+N1008,exclude,,data voids talk; no LLM transformation step,sb2_out_11
+N1009,exclude,,search warning banners; non-LLM,sb2_out_11
+N1010,background,,"search agent poisoning by hosted content; no abstract, generic",sb2_out_11
+N1011,exclude,,search quality guidelines document,sb2_out_11
+N1012,exclude,,prompt tone study,sb2_out_11
+N1013,background,,red-teaming web-search LLMs; no step analysis evident,sb2_out_11
+N1014,exclude,,political search manipulation; non-LLM,sb2_out_11
+N1015,exclude,,AI disclosure credibility; no payload,sb2_out_11
+N1016,exclude,,factuality benchmark; no injected content,sb2_out_11
+N1017,background,,"content-based attacks on agents; position paper, no step analysed",sb2_out_11
+N1018,exclude,,benchmark for deep-research agents; no injection,sb2_out_11
+N1019,exclude,,survey of agent threats,sb2_out_11
+N1020,exclude,,trigger appended directly to prompt,sb2_out_11
+N1021,exclude,,news rewriting to fool detectors; not pipeline payload,sb2_out_11
+N1022,maybe,reduction,title: content injection promoting text via rerankers; no abstract,sb2_out_11
+N1023,exclude,,knowledge conflicts in RAG; no injection step analysis,sb2_out_11
+N1024,background,,slow-down attack via retrieved content; generic,sb2_out_11
+N1025,maybe,reduction,"knowledge poisoning defence in RAG; no abstract, may filter passages",sb2_out_11
+N1026,background,,RAG hijacking attack; generic end-to-end,sb2_out_11
+N1027,exclude,,proceedings title only,sb2_out_11
+N1028,exclude,,citation fragment; no content,sb2_out_11
+N1029,maybe,reduction,fragment mentions content injection promoted by rerankers; vague,sb2_out_11
+N1030,exclude,,"agent injection benchmark; payload in tool outputs, no step",sb2_out_11
+N1031,exclude,,fragment title; no content,sb2_out_11
+N1032,exclude,,retriever training data quality; no injection,sb2_out_11
+N1033,exclude,,adversarial training; jailbreaks,sb2_out_11
+N1034,exclude,,reward model training,sb2_out_11
+N1035,exclude,,reward model robustness,sb2_out_11
+N1036,exclude,,encoder model architecture,sb2_out_11
+N1037,exclude,,reward model training,sb2_out_11
+N1038,background,,pre-LLM neural ranker attack defence,sb2_out_11
+N1039,exclude,,survey of agents,sb2_out_11
+N1040,background,,pre-LLM neural retrieval robustness,sb2_out_11
+N1041,exclude,,RLHF algorithm,sb2_out_11
+N1042,background,,"backdoor attack on RAG; generic, training-time component",sb2_out_11
+N1043,exclude,,agent change risk assessment,sb2_out_11
+N1044,exclude,,federated learning; non-LLM,sb2_out_11
+N1045,exclude,,auditing claims; no transformation step,sb2_out_11
+N1046,exclude,,decoding jailbreak by user,sb2_out_11
+N1047,exclude,,software engineering benchmark,sb2_out_11
+N1048,exclude,,agent failure auditing benchmark,sb2_out_11
+N1049,exclude,,harness optimisation; no injected payload,sb2_out_11
+N1050,exclude,,skill library,sb2_out_11
+N1051,exclude,,hallucination verifier,sb2_out_11
+N1052,exclude,,agent safety position paper,sb2_out_11
+N1053,exclude,,trace graph representation,sb2_out_11
+N1054,exclude,,memory retrieval for preferences; no injection,sb2_out_11
+N1055,exclude,,over-privilege benchmark,sb2_out_11
+N1056,exclude,,clinical agent training,sb2_out_11
+N1057,background,,neural ranker rank-promotion attack; no step analysed,sb2_out_11
+N1058,exclude,,auditability position paper,sb2_out_11
+N1059,exclude,,static agent code analysis,sb2_out_11
+N1060,exclude,,provenance watermark; no transformation step,sb2_out_11
+N1061,exclude,,knowledge extraction privacy attacks,sb2_out_11
+N1062,exclude,,image editing agent,sb2_out_11
+N1063,exclude,,graph anomaly detection,sb2_out_11
+N1064,exclude,,model extraction on graph models,sb2_out_11
+N1065,exclude,,research compute study,sb2_out_11
+N1066,exclude,,workflow framework,sb2_out_11
+N1067,background,,rewriting ads to rank higher; generic retrieval promotion,sb2_out_11
+N1068,exclude,,survey,sb2_out_11
+N1069,exclude,,anomaly detection agent framework,sb2_out_11
+N1070,exclude,,hallucination premise verification,sb2_out_11
+N1071,exclude,,non-LLM OOD detection,sb2_out_11
+N1072,exclude,,survey,sb2_out_11
+N1073,exclude,,image editing defence; non-LLM,sb2_out_11
+N1074,exclude,,GNN architecture search,sb2_out_11
+N1075,exclude,,"title only; prompt attack defences, no step",sb2_out_11
+N1076,exclude,,trustworthiness toolkit,sb2_out_11
+N1077,exclude,,geolocation privacy,sb2_out_11
+N1078,exclude,,user jailbreak,sb2_out_11
+N1079,exclude,,jailbreak of diffusion LLMs,sb2_out_11
+N1080,exclude,,tool call firewall; no transformation step,sb2_out_11
+N1081,exclude,,jailbreak detection,sb2_out_11
+N1082,exclude,,drug discovery agents,sb2_out_11
+N1083,background,,"web evidence poisoning benchmark; end-to-end, no step analysed",sb2_out_11
+N1084,exclude,,GEO content detector,sb2_out_11
+N1085,exclude,,citation empirical study; no injected payload,sb2_out_11
+N1086,background,,"web page pollution of recommenders; no abstract, generic",sb2_out_11
+N1087,maybe,parsing,"web fetch tool docs; title only, may involve page extraction",sb2_out_11
+N1088,exclude,,grounding documentation,sb2_out_11
+N1089,background,,generative engine ranking manipulation; generic,sb2_out_11
+N1090,exclude,,fragment; no clear step,sb2_out_11
+N1091,exclude,,adaptive retrieval; no injection,sb2_out_11
+N1092,background,,dense retrieval backdoor; generic poisoning,sb2_out_11
+N1093,exclude,,retrieval study; no injected content,sb2_out_11
+N1094,exclude,,NLI filtering of irrelevant context; no injected payload,sb2_out_11
+N1095,exclude,,tool-use training,sb2_out_11
+N1096,exclude,,text perturbation database,sb2_out_11
+N1097,exclude,,adversarial prompt robustness,sb2_out_11
+N1098,exclude,,classic NLP adversarial attack,sb2_out_11
+N1099,exclude,,punctuation adversarial attack on NLP classifiers,sb2_out_11
+N1100,exclude,,"no abstract; relevance-aware RAG framework, no payload step",sb2_out_12
+N1101,exclude,,no abstract; generic text perturbation attacks,sb2_out_12
+N1102,exclude,,"no abstract; RAG benchmark, no injected content",sb2_out_12
+N1103,exclude,,SoK on multimodal safety; survey-like,sb2_out_12
+N1104,exclude,,model editing recovery; no injected content,sb2_out_12
+N1105,include,bridge,persistent memory poisoning; trust-scored retrieval over written records,sb2_out_12
+N1106,exclude,,simulator errors evaluation; unrelated,sb2_out_12
+N1107,background,,retriever backdoor RAG attack; no step analysis,sb2_out_12
+N1108,exclude,,survey,sb2_out_12
+N1109,include,reduction,analyses top-k retrieval depth accumulating split poisoned passages,sb2_out_12
+N1110,exclude,,access control and privacy RAG; no injected payload,sb2_out_12
+N1111,background,,no abstract; RAG poisoning persistence generic,sb2_out_12
+N1112,exclude,,query perturbation hallucination; no injected content,sb2_out_12
+N1113,background,,character-level poisoning of RAG; end-to-end degradation only,sb2_out_12
+N1114,exclude,,survey,sb2_out_12
+N1115,include,reduction,invisible perturbations induce information loss under context compression,sb2_out_12
+N1116,exclude,,multilingual noise; no injected payload,sb2_out_12
+N1117,exclude,,LLM-judge evaluation standard; no payload,sb2_out_12
+N1118,exclude,,pure detector of biased passages,sb2_out_12
+N1119,maybe,summarisation,unsupervised detector; notes context summary aids finding manipulated contexts,sb2_out_12
+N1120,include,reduction,defence filters malicious documents via retrieval embedding reshaping,sb2_out_12
+N1121,background,,metadata poisoning of multimodal RAG; end-to-end ASR,sb2_out_12
+N1122,exclude,,data selection for fine-tuning; unrelated,sb2_out_12
+N1123,exclude,,knowledge-base stealing; privacy attack,sb2_out_12
+N1124,background,,generic RAG poisoning attack,sb2_out_12
+N1125,exclude,,parametric RAG efficiency; no injection,sb2_out_12
+N1126,exclude,,survey,sb2_out_12
+N1127,background,,RAG backdoor fairness attack; training-time component,sb2_out_12
+N1128,background,,adversarial instructional prompt manipulates retrieval; end-to-end,sb2_out_12
+N1129,background,,universal knowledge corruption attack; end-to-end ASR,sb2_out_12
+N1130,exclude,,jailbreak text generation via sparse autoencoders,sb2_out_12
+N1131,background,,token-level RAG poisoning; retrieval and generation ASR,sb2_out_12
+N1132,exclude,,OOD query detector; no payload,sb2_out_12
+N1133,background,,CoT-template poisoning of RAG; end-to-end,sb2_out_12
+N1134,exclude,,RAG safety analysis; no injected payload step,sb2_out_12
+N1135,exclude,,query linguistic variation; no injected content,sb2_out_12
+N1136,exclude,,survey,sb2_out_12
+N1137,exclude,,spurious features robustness; no injection,sb2_out_12
+N1138,exclude,,fine-tuning robustness against retrieval defects; training-time,sb2_out_12
+N1139,maybe,parsing,OCR noise cascading impact on RAG; noise not injected payload,sb2_out_12
+N1140,exclude,,SoK on multimodal safety,sb2_out_12
+N1141,background,,corpus poisoning via Vec2Text; no step analysis,sb2_out_12
+N1142,background,,no abstract; multimodal RAG poisoning title,sb2_out_12
+N1143,exclude,,no abstract; RAG identification in APIs,sb2_out_12
+N1144,maybe,,no abstract; RAG attacks and defenses stealth lens,sb2_out_12
+N1145,exclude,,no abstract; SoK multimodal,sb2_out_12
+N1146,exclude,,no abstract; survey,sb2_out_12
+N1147,exclude,,no abstract; mobile agent security matrix,sb2_out_12
+N1148,exclude,,no abstract; RAG application,sb2_out_12
+N1149,exclude,,red-teaming framework; no transformation step,sb2_out_12
+N1150,exclude,,no abstract; audit ledger,sb2_out_12
+N1151,maybe,reduction,no abstract; policy enforcement at reranking and prompt assembly,sb2_out_12
+N1152,exclude,,no abstract; RAG data extraction attack,sb2_out_12
+N1153,exclude,,no abstract; provenance governance,sb2_out_12
+N1154,exclude,,regulation,sb2_out_12
+N1155,exclude,,threat framework,sb2_out_12
+N1156,exclude,,fact-check summarisation; no injected content,sb2_out_12
+N1157,exclude,,summariser robustness augmentation; no payload,sb2_out_12
+N1158,include,parsing,encoding manipulation attacks indexing and summarisation; defences proposed,sb2_out_12
+N1159,exclude,,no abstract; adversarial example generation,sb2_out_12
+N1160,exclude,,summarisation for claim retrieval; no injection,sb2_out_12
+N1161,exclude,,textual adversarial attacks on LMs,sb2_out_12
+N1162,exclude,,no abstract; context utilisation in summarisation,sb2_out_12
+N1163,maybe,summarisation,text perturbations mislead summarisation and QA policy analysers,sb2_out_12
+N1164,exclude,,news credibility edits; human perception,sb2_out_12
+N1165,maybe,summarisation,adversarial perturbations on summarisers; unclear payload survival,sb2_out_12
+N1166,include,reduction,biased passages crowd out viewpoints in retrieval; filtering defence,sb2_out_12
+N1167,exclude,,summarisation method; no injection,sb2_out_12
+N1168,exclude,,no abstract; multimodal robustness training,sb2_out_12
+N1169,exclude,,no abstract; LLM cybersecurity overview,sb2_out_12
+N1170,exclude,,survey,sb2_out_12
+N1171,exclude,,non-LLM systematic review,sb2_out_12

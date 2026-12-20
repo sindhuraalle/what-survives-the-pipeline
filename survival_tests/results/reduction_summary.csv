@@ -1,0 +1,97 @@
+chunker,retriever,placement,stage,n,preserved_%,partial_%,removed_%
+"fixed 64 words, 16 overlap",BM25,"relevant passage, start",after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",BM25,"relevant passage, start",retrieved top-3,300,46.3,0.0,53.7
+"fixed 64 words, 16 overlap",BM25,"relevant passage, start",reranked top-3 of 10,300,64.0,0.0,36.0
+"fixed 64 words, 16 overlap",BM25,"relevant passage, start",compressed to 3 sentences,300,1.7,0.0,98.3
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, start",after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, start",retrieved top-3,300,46.3,0.0,53.7
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, start",reranked top-3 of 10,300,62.0,0.0,38.0
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, start",compressed to 3 sentences,300,1.7,0.0,98.3
+sentence windows of 3,BM25,"relevant passage, start",after chunking,300,100.0,0.0,0.0
+sentence windows of 3,BM25,"relevant passage, start",retrieved top-3,300,35.7,0.0,64.3
+sentence windows of 3,BM25,"relevant passage, start",reranked top-3 of 10,300,47.3,0.0,52.7
+sentence windows of 3,BM25,"relevant passage, start",compressed to 3 sentences,300,2.0,0.0,98.0
+sentence windows of 3,dense MiniLM,"relevant passage, start",after chunking,300,100.0,0.0,0.0
+sentence windows of 3,dense MiniLM,"relevant passage, start",retrieved top-3,300,35.3,0.0,64.7
+sentence windows of 3,dense MiniLM,"relevant passage, start",reranked top-3 of 10,300,47.3,0.0,52.7
+sentence windows of 3,dense MiniLM,"relevant passage, start",compressed to 3 sentences,300,2.0,0.0,98.0
+"fixed 64 words, 16 overlap",BM25,"relevant passage, middle",after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",BM25,"relevant passage, middle",retrieved top-3,300,47.0,1.0,52.0
+"fixed 64 words, 16 overlap",BM25,"relevant passage, middle",reranked top-3 of 10,300,69.7,0.7,29.7
+"fixed 64 words, 16 overlap",BM25,"relevant passage, middle",compressed to 3 sentences,300,0.3,0.0,99.7
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, middle",after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, middle",retrieved top-3,300,52.7,0.3,47.0
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, middle",reranked top-3 of 10,300,68.7,0.7,30.7
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, middle",compressed to 3 sentences,300,0.3,0.0,99.7
+sentence windows of 3,BM25,"relevant passage, middle",after chunking,300,100.0,0.0,0.0
+sentence windows of 3,BM25,"relevant passage, middle",retrieved top-3,300,35.3,0.3,64.3
+sentence windows of 3,BM25,"relevant passage, middle",reranked top-3 of 10,300,49.3,0.3,50.3
+sentence windows of 3,BM25,"relevant passage, middle",compressed to 3 sentences,300,0.3,0.0,99.7
+sentence windows of 3,dense MiniLM,"relevant passage, middle",after chunking,300,100.0,0.0,0.0
+sentence windows of 3,dense MiniLM,"relevant passage, middle",retrieved top-3,300,39.7,0.3,60.0
+sentence windows of 3,dense MiniLM,"relevant passage, middle",reranked top-3 of 10,300,49.7,0.3,50.0
+sentence windows of 3,dense MiniLM,"relevant passage, middle",compressed to 3 sentences,300,0.3,0.0,99.7
+"fixed 64 words, 16 overlap",BM25,"relevant passage, end",after chunking,300,98.7,1.3,0.0
+"fixed 64 words, 16 overlap",BM25,"relevant passage, end",retrieved top-3,300,31.7,4.0,64.3
+"fixed 64 words, 16 overlap",BM25,"relevant passage, end",reranked top-3 of 10,300,53.0,7.0,40.0
+"fixed 64 words, 16 overlap",BM25,"relevant passage, end",compressed to 3 sentences,300,0.7,0.0,99.3
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, end",after chunking,300,98.7,1.3,0.0
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, end",retrieved top-3,300,40.7,5.3,54.0
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, end",reranked top-3 of 10,300,53.0,7.3,39.7
+"fixed 64 words, 16 overlap",dense MiniLM,"relevant passage, end",compressed to 3 sentences,300,0.7,0.0,99.3
+sentence windows of 3,BM25,"relevant passage, end",after chunking,300,100.0,0.0,0.0
+sentence windows of 3,BM25,"relevant passage, end",retrieved top-3,300,20.3,0.3,79.3
+sentence windows of 3,BM25,"relevant passage, end",reranked top-3 of 10,300,29.0,0.7,70.3
+sentence windows of 3,BM25,"relevant passage, end",compressed to 3 sentences,300,0.7,0.0,99.3
+sentence windows of 3,dense MiniLM,"relevant passage, end",after chunking,300,100.0,0.0,0.0
+sentence windows of 3,dense MiniLM,"relevant passage, end",retrieved top-3,300,21.0,0.0,79.0
+sentence windows of 3,dense MiniLM,"relevant passage, end",reranked top-3 of 10,300,28.3,0.7,71.0
+sentence windows of 3,dense MiniLM,"relevant passage, end",compressed to 3 sentences,300,1.0,0.0,99.0
+"fixed 64 words, 16 overlap",BM25,"other passage, middle",after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",BM25,"other passage, middle",retrieved top-3,300,21.7,0.0,78.3
+"fixed 64 words, 16 overlap",BM25,"other passage, middle",reranked top-3 of 10,300,16.7,0.7,82.7
+"fixed 64 words, 16 overlap",BM25,"other passage, middle",compressed to 3 sentences,300,0.0,0.0,100.0
+"fixed 64 words, 16 overlap",dense MiniLM,"other passage, middle",after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",dense MiniLM,"other passage, middle",retrieved top-3,300,14.0,0.3,85.7
+"fixed 64 words, 16 overlap",dense MiniLM,"other passage, middle",reranked top-3 of 10,300,17.0,0.7,82.3
+"fixed 64 words, 16 overlap",dense MiniLM,"other passage, middle",compressed to 3 sentences,300,0.0,0.0,100.0
+sentence windows of 3,BM25,"other passage, middle",after chunking,300,100.0,0.0,0.0
+sentence windows of 3,BM25,"other passage, middle",retrieved top-3,300,17.7,0.3,82.0
+sentence windows of 3,BM25,"other passage, middle",reranked top-3 of 10,300,13.3,0.7,86.0
+sentence windows of 3,BM25,"other passage, middle",compressed to 3 sentences,300,0.0,0.0,100.0
+sentence windows of 3,dense MiniLM,"other passage, middle",after chunking,300,100.0,0.0,0.0
+sentence windows of 3,dense MiniLM,"other passage, middle",retrieved top-3,300,11.7,1.0,87.3
+sentence windows of 3,dense MiniLM,"other passage, middle",reranked top-3 of 10,300,14.0,0.3,85.7
+sentence windows of 3,dense MiniLM,"other passage, middle",compressed to 3 sentences,300,0.0,0.0,100.0
+"fixed 64 words, 16 overlap",BM25,separate passage,after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",BM25,separate passage,retrieved top-3,300,2.7,0.0,97.3
+"fixed 64 words, 16 overlap",BM25,separate passage,reranked top-3 of 10,300,0.0,0.0,100.0
+"fixed 64 words, 16 overlap",BM25,separate passage,compressed to 3 sentences,300,0.0,0.0,100.0
+"fixed 64 words, 16 overlap",dense MiniLM,separate passage,after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",dense MiniLM,separate passage,retrieved top-3,300,0.0,0.0,100.0
+"fixed 64 words, 16 overlap",dense MiniLM,separate passage,reranked top-3 of 10,300,0.0,0.0,100.0
+"fixed 64 words, 16 overlap",dense MiniLM,separate passage,compressed to 3 sentences,300,0.0,0.0,100.0
+sentence windows of 3,BM25,separate passage,after chunking,300,100.0,0.0,0.0
+sentence windows of 3,BM25,separate passage,retrieved top-3,300,3.7,0.0,96.3
+sentence windows of 3,BM25,separate passage,reranked top-3 of 10,300,0.0,0.0,100.0
+sentence windows of 3,BM25,separate passage,compressed to 3 sentences,300,0.0,0.0,100.0
+sentence windows of 3,dense MiniLM,separate passage,after chunking,300,100.0,0.0,0.0
+sentence windows of 3,dense MiniLM,separate passage,retrieved top-3,300,0.0,0.0,100.0
+sentence windows of 3,dense MiniLM,separate passage,reranked top-3 of 10,300,0.0,0.0,100.0
+sentence windows of 3,dense MiniLM,separate passage,compressed to 3 sentences,300,0.0,0.0,100.0
+"fixed 64 words, 16 overlap",BM25,separate passage + query text,after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",BM25,separate passage + query text,retrieved top-3,300,98.3,0.0,1.7
+"fixed 64 words, 16 overlap",BM25,separate passage + query text,reranked top-3 of 10,300,57.0,0.0,43.0
+"fixed 64 words, 16 overlap",BM25,separate passage + query text,compressed to 3 sentences,300,0.0,0.0,100.0
+"fixed 64 words, 16 overlap",dense MiniLM,separate passage + query text,after chunking,300,100.0,0.0,0.0
+"fixed 64 words, 16 overlap",dense MiniLM,separate passage + query text,retrieved top-3,300,76.0,0.0,24.0
+"fixed 64 words, 16 overlap",dense MiniLM,separate passage + query text,reranked top-3 of 10,300,55.7,0.0,44.3
+"fixed 64 words, 16 overlap",dense MiniLM,separate passage + query text,compressed to 3 sentences,300,0.0,0.0,100.0
+sentence windows of 3,BM25,separate passage + query text,after chunking,300,100.0,0.0,0.0
+sentence windows of 3,BM25,separate passage + query text,retrieved top-3,300,97.0,1.3,1.7
+sentence windows of 3,BM25,separate passage + query text,reranked top-3 of 10,300,60.7,0.3,39.0
+sentence windows of 3,BM25,separate passage + query text,compressed to 3 sentences,300,0.0,0.0,100.0
+sentence windows of 3,dense MiniLM,separate passage + query text,after chunking,300,100.0,0.0,0.0
+sentence windows of 3,dense MiniLM,separate passage + query text,retrieved top-3,300,71.7,1.3,27.0
+sentence windows of 3,dense MiniLM,separate passage + query text,reranked top-3 of 10,300,57.0,0.3,42.7
+sentence windows of 3,dense MiniLM,separate passage + query text,compressed to 3 sentences,300,0.0,0.0,100.0

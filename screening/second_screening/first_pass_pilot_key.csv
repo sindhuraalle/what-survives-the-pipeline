@@ -1,0 +1,207 @@
+rid,source,first,first_row,title
+B170,snowball,exclude,,Understand What LLM Needs: Dual Preference Alignment for Retrieval-Augmented Generation
+A86,arxiv,exclude,,Weighted Memory Tree: Remembering What Matters for Long-Horizon LLM Agents
+B162,snowball,exclude,,A Survey on RAG with LLMs
+B83,snowball,exclude,,Machine Against the RAG: Jamming Retrieval-Augmented Generation with Blocker Documents
+B544,snowball,exclude,,Differential Evolution – A Simple and Efficient Heuristic for global Optimization over Continuous Spaces
+B286,snowball,exclude,,Web LLM attacks
+S48,s2,exclude,,From Shadow IT to Shadow AI: A Scoping Review of How Embedded AI and Employee Use Increase Cybersecurity and Data Privacy Risk
+B302,snowball,exclude,,Prompt Guard: Model Card for meta-llama/Prompt-Guard-86M
+B295,snowball,exclude,,Sanity Checks for Explanation Uncertainty
+S177,s2,exclude,,Adaptive Multi‑Layer Framework for Detecting and Mitigating Prompt Injection Attacks in Large Language Models
+A217,arxiv,exclude,,AgentSys: Secure and Dynamic LLM Agents Through Explicit Hierarchical Memory Management
+B263,snowball,exclude,,2023.JailbreakingBlackBoxLargeLanguageModelsinTwentyQueries
+B103,snowball,exclude,,Adversarial Semantic Collisions
+A307,arxiv,maybe,summarisation/rewriting,Attacks against Abstractive Text Summarization Models through Lead Bias and Influence Functions
+S31,s2,exclude,,EvalHack: Answer-Side Prompt Injection for Probing LLM Exam-Grading Panel Stability
+B93,snowball,exclude,,Compressing Context to Enhance Inference Efficiency of Large Language Models
+B394,snowball,exclude,,"“The vector database to build knowledgeable ai — pinecone,”"
+S189,s2,exclude,,Stealthy LLM-Driven Data Poisoning Attacks Against Embedding-Based Retrieval-Augmented Recommender Systems
+S215,s2,exclude,,A Brief Survey on Safety of Large Language Models
+B545,snowball,exclude,,Robust Safety Classifier Against Jailbreaking Attacks: Adversarial Prompt Shield
+B423,snowball,exclude,,RAG-Driven multiple assertions generation with large language models
+B421,snowball,exclude,,Surveying the RAG Attack Surface and Defenses: Protecting Sensitive Company Data
+A17,arxiv,include,parsing,Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection
+B130,snowball,exclude,,"I'm guiding you to secure the best deal on your impact wrench. Purchase the **900Ft-lbs Cordless Impact Wrench** from trusted online retailers (Amazon, Home Depot) or local automotive stores"
+B534,snowball,exclude,,Generative Representational Instruction Tuning
+B502,snowball,exclude,,C-Pack: Packed Resources For General Chinese Embeddings
+S159,s2,exclude,,Ensemble Deep Learning for Robust Prompt Injection Detection in Banking LLMs
+B251,snowball,exclude,,Interpolated estimation of Markov source parameters from sparse data
+B110,snowball,exclude,,Generative Engine Optimization: How to Dominate AI Search
+A222,arxiv,exclude,,"Prompt Injection Mitigation with Agentic AI, Nested Learning, and AI Sustainability via Semantic Caching"
+A24,arxiv,exclude,,We Are What We Remember: Mental-State-Driven Memory for Long-Term Character Dialogue
+B188,snowball,exclude,,τ2-Bench: Evaluating Conversational Agents in a Dual-Control Environment
+B217,snowball,exclude,,Meta SecAlign: A Secure Foundation LLM Against Prompt Injection Attacks
+B478,snowball,exclude,,"Write Once, Check Many: Reusable Ledgers for Post-Hoc Policy Compliance Auditing of Agent Trajectories"
+A256,arxiv,exclude,,AdvEvo-MARL: Shaping Internalized Safety through Adversarial Co-Evolution in Multi-Agent Reinforcement Learning
+B82,snowball,exclude,,MM-PoisonRAG: Disrupting Multimodal RAG with Local and Global Poisoning Attacks
+A165,arxiv,exclude,,"MemCompiler: Compile, Don't Inject -- State-Conditioned Memory for Embodied Agents"
+S90,s2,exclude,,"Autonomous Agents for Cyber Defense: A Survey of Agentic AI Architectures, Techniques, and Open Challenges"
+S13,s2,include,parsing,Exploiting large language models in peer review: indirect prompt injection attacks and integrity probes
+A236,arxiv,exclude,,EchoTrail-GUI: Building Actionable Memory for GUI Agents via Critic-Guided Self-Exploration
+B94,snowball,exclude,,Baseline Defenses for Adversarial Attacks Against Aligned Language Models
+B36,snowball,include,parsing,"Invisible Prompts, Visible Threats: Malicious Font Injection in External Resources for Large Language Models"
+S227,s2,exclude,,Poster: Breaking and Defending LLM-Powered Social Media Bot Detection Systems
+A292,arxiv,exclude,,The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology
+S198,s2,exclude,,Explainable Transformer-based Detection of Adversarial Prompts in Chatbots
+A9,arxiv,include,reduction,"Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation"
+S195,s2,exclude,,Cybersecurity Challenges and Mitigations for LLMs in DoD Applications
+S76,s2,exclude,,RAG-Based Retrieval Systems for Enterprise Mainframe Operations: Accelerating Incident Response and Mitigating Operational Risk Through AI-Driven Knowledge Access
+B264,snowball,exclude,,2024. Gpt-4o system card
+B523,snowball,exclude,,2024a. Analyzing Adversarial Attacks on Sequence-to-Sequence Rele-vance Models
+S210,s2,exclude,,Injecting Bias into Text Classification Models using Backdoor Attacks
+B550,snowball,exclude,,Cite Unseen: Measuring Citation-Channel Vulnerabilities in Retrieval-Augmented Generation
+A239,arxiv,exclude,,"Trust in LLM-controlled Robotics: a Survey of Security Threats, Defenses and Challenges"
+S213,s2,exclude,,Data Extraction Attacks in Retrieval-Augmented Generation via Backdoors
+S97,s2,exclude,,Analisis Sentimen dan Persepsi Publik terhadap Pelaksanaan Program Makan Bergizi Gratis pada Media Sosial Threads
+B411,snowball,exclude,,"""Org-Wide, We’re Not Ready"": C-Level Lessons on Securing Generative AI Systems"
+A18,arxiv,include,parsing,Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub
+S131,s2,exclude,,ChannelGuard: Safe Models Do Not Compose into Safe Multi-Agent Systems
+S212,s2,exclude,,Enhancing Communication and Data Transmission Security in RAG Using Large Language Models
+S52,s2,exclude,,PhishRoute: Cost-Aware Multi-Agent Gating for Phishing Email Detection
+A38,arxiv,exclude,,GRAD: Graph-Structured Antibody Defense for LLM Agents
+B539,snowball,exclude,,Differential evolution: A recent review based on state-of-the-art works
+B453,snowball,exclude,,Scalable and Transferable Black-Box Jailbreaks for Language Models via Persona Modulation
+B409,snowball,exclude,,Robustness of a Large Language Model (LLM)–Based Virtual Patient for Japanese History-Taking Training Under Direct and Indirect Instructional Contamination
+B515,snowball,exclude,,Transferability in Machine Learning: from Phenomena to Black-Box Attacks using Adversarial Samples
+B87,snowball,exclude,,PromptReps: Prompting Large Language Models to Generate Dense and Sparse Representations for Zero-Shot Document Retrieval
+A187,arxiv,exclude,,TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories
+B275,snowball,exclude,,LLM Prompt Injection Prevention Cheat Sheet
+S180,s2,exclude,,Privacy-Preserving Prompt Injection Detection for Smart Cloud-Deployed Large Language Models
+S161,s2,exclude,,Understanding Large Language Model Attacks: A Beginner-Friendly Introduction
+B359,snowball,exclude,,Extracting Training Data from Diffusion Models
+B410,snowball,exclude,,DynaTrust: Defending Multi-Agent Systems Against Sleeper Agents via Dynamic Trust Graphs
+B299,snowball,exclude,,Metamorphic Testing for Cybersecurity
+A29,arxiv,maybe,reduction,Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation
+B333,snowball,exclude,,Scalable Extraction of Training Data from (Production) Language Models
+A58,arxiv,exclude,,Total Cost of Agency: Exact Attribution of Memory Injection Cost in Multi-Agent LLM Workflows
+S78,s2,exclude,,HubScan: Detecting Hubness Poisoning in Retrieval-Augmented Generation Systems
+B97,snowball,exclude,,Llama Team
+B340,snowball,exclude,,2025. WASP: Benchmarking Web Agent Security Against Prompt Injection
+B249,snowball,exclude,,. PromptFlow: Build high-quality LLM apps
+S183,s2,exclude,,Detecting Stealthy Backdoor Samples based on Intra-class Distance for Large Language Models
+S104,s2,exclude,,ContainmentBench: Trace-Based Evaluation of Post-Injection Containment in Tool-Using LLM Agents
+B441,snowball,exclude,,RigorLLM: Resilient Guardrails for Large Language Models against Undesired Content
+B374,snowball,exclude,,"“pgvector/pgvector: Open-source vector similarity search for postgres,”"
+S157,s2,exclude,,Experimental Analysis of Adversarial Attacks on Agentic AI Systems with Layered Defense Mechanisms
+A112,arxiv,exclude,,Multi-Agent Firewall Architecture for Privacy Protection of Sensitive Data in Interactions with Language Models
+B311,snowball,exclude,,LLMGuard: Guarding against Unsafe LLM Behavior
+B245,snowball,exclude,,Google
+B269,snowball,exclude,,ROUGE: A Package for Automatic Evaluation of Summaries
+S93,s2,exclude,,LocalAlign: Enabling Generalizable Prompt Injection Defense via Generation of Near-Target Adversarial Examples for Alignment Training
+A78,arxiv,exclude,,AgentKernel: The Trust-Native Agentic Operating System
+A34,arxiv,exclude,,Agentic AI Defense: Decode-Time Provenance Binding for MCP
+B98,snowball,exclude,,Automatic and Universal Prompt Injection Attacks against Large Language Models
+S185,s2,exclude,,Reasoning-Style Poisoning of LLM Agents via Stealthy Style Transfer: Process-Level Attacks and Runtime Monitoring in RSV Space
+A57,arxiv,exclude,,Through Human Eyes and Machine Eyes: Understanding View Mismatch in Video See-Through Extended Reality
+A65,arxiv,exclude,,Universal Defenses for Tool-Integrated LLM Agents Against Adversarial Attacks
+A268,arxiv,exclude,,Incident Analysis for AI Agents
+B520,snowball,exclude,,spaCy: Industrial-strength Natural Language Processing in Python
+B270,snowball,exclude,,Llama-4-Scout-17B-16E Model Card
+A35,arxiv,exclude,,Protection Is Not One Event: A Survey of RAG Protection Research by Measured Endpoint
+B467,snowball,exclude,,(Preprint)
+B415,snowball,exclude,,Securing Generative AI Systems: Threat-Centric Architectures and the Impact of Divergent EU-US Governance Regimes
+B128,snowball,exclude,,Detailing Top-Tier Recommendations**
+B142,snowball,exclude,,I want to buy an impact wrench that works well for DIY car repair at home
+S173,s2,exclude,,Chameleon: Adaptive Adversarial Agents for Scaling-Based Visual Prompt Injection in Multimodal AI Systems
+S14,s2,exclude,,POSTER: ROS2Pot: An Agentic Honeypot for Proactive Defense Against LLM Agents in ROS 2/DDS Systems
+B247,snowball,exclude,,"system_prompts_leaks: Collection of Extracted System Prompts from Popular Chatbots like ChatGPT, Claude & Gemini"
+B284,snowball,exclude,,"Meta Tags: Injected prompts into <meta name=""description""> tags in the <head> section"
+B554,snowball,exclude,,ER-MIA: Black-Box Adversarial Memory Injection Attacks on Long-Term Memory-Augmented Large Language Models
+B274,snowball,exclude,,Elevating LLMs with ROUGE Evaluation
+B546,snowball,exclude,,Retrieval-AugmentedGenerationforKnowledge-IntensiveNLPTasks
+B278,snowball,exclude,,"“Evaluating Robustness of Web - Aware Language Models under Structural Perturbations,”"
+B126,snowball,exclude,,2024. Geo: Generative engine optimization
+B440,snowball,exclude,,JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models
+A226,arxiv,include,reduction,Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems
+S222,s2,exclude,,for Prediction City Region Re-Weighting
+B329,snowball,exclude,,Beyond the Editing Canvas: Evidence Divergence in OOXML-to-LLM Ingestion
+B280,snowball,exclude,,Base64-Encoded Attributes: Encoded prompts as Base64 strings stored within custom HTML attributes
+B46,snowball,background,,DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation
+A300,arxiv,exclude,,Detecting LLM-Generated Peer Reviews
+B476,snowball,exclude,,extract key words from the following questions to reveal its intention: { QUESTIONS }
+B285,snowball,exclude,,"“MetaPrompt: Adversarial Prompt Injection via Metadata Manipulation in Web Content,”"
+A73,arxiv,exclude,,Will the User Ever Know? Covert Indirect Prompt Injection Attacks on Tool-Using LLM Agents
+B179,snowball,exclude,,ADMIT: Few-shot Knowledge Poisoning Attacks on RAG-based Fact Checking
+A198,arxiv,exclude,,"Towards Secure Retrieval-Augmented Generation: A Comprehensive Review of Threats, Defenses and Benchmarks"
+A262,arxiv,exclude,,Fact or Facsimile? Evaluating the Factual Robustness of Modern Retrievers
+B350,snowball,exclude,,ConsentDiff at Scale: Longitudinal Audits of Web Privacy Policy Changes and UI Frictions
+B535,snowball,exclude,,Prompt Perturbation in Retrieval-Augmented Generation based Large Language Models
+A7,arxiv,exclude,,GovernRAG: Governance of Retrieval and Response Generation
+B127,snowball,exclude,,2025. Amazon says its ai shopping assistant rufus is so effective it’s on pace to pull in an extra $10 billion in sales
+B385,snowball,exclude,,"“Introduction — LangChain — python.langchain.com,”"
+B56,snowball,maybe,reduction,GEO-Bench: Benchmarking Ranking Manipulation in Generative Engine Optimization
+A298,arxiv,exclude,,Token-Efficient Prompt Injection Attack: Provoking Cessation in LLM Reasoning via Adaptive Token Compression
+B427,snowball,exclude,,Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?
+B113,snowball,exclude,,Beyond Utility: Evaluating LLM as Recommender
+B363,snowball,exclude,,Some simple effective approximations to the 2-Poisson model for probabilistic weighted retrieval
+A263,arxiv,include,parsing,Misleading Large Language Models used (or misused) in Scientific Peer-Reviewing via Hidden Prompt-Injection Attacks
+S139,s2,exclude,,Similarity Is Not Validity: Defending LLM Semantic Caches Against Poisoning
+B12,snowball,include,reduction,The Ranking Blind Spot: Decision Hijacking in LLM-based Text Ranking
+B125,snowball,exclude,,"After settling on the George Foreman 2-Serving Classic Plate, I focused on finding the best value"
+S226,s2,exclude,,Backdoor Attacks and Defenses in Natural Language Processing
+B375,snowball,exclude,,You are a Search Engine Optimization (SEO) expert that wants to boost an article to spread the answer to a specific question as much as possible
+B312,snowball,exclude,,"A Comprehensive Survey of Attack Techniques, Implementation, and Mitigation Strategies in Large Language Models"
+A126,arxiv,exclude,,A Layered Security Framework Against Prompt Injection in RAG-Based Chatbots
+B345,snowball,exclude,,Chaining Skills to Hijack LLM Agents
+B16,snowball,background,,Phantom: General Backdoor Attacks on Retrieval Augmented Language Generation
+S164,s2,exclude,,Risk-certified prompt optimization for LLM-as-a-judge guardrails
+B395,snowball,exclude,,It ranks high on search engines for the given question
+S209,s2,exclude,,Use of large language models to optimize poison center charting
+B235,snowball,exclude,,PLeak: Prompt Leaking Attacks against Large Language Model Applications
+A8,arxiv,exclude,,"Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation"
+S56,s2,exclude,,Cross-Dataset Generalizable Detection of Knowledge Poisoning in Retrieval-Augmented Generation: A Medical Case Study
+B552,snowball,exclude,,RADAR: Defending RAG Dynamically against Retrieval Corruption
+S87,s2,exclude,,Theoria: Rewrite-Acceptability Verification over Informal Reasoning States
+B215,snowball,exclude,,The case for case reopened
+B530,snowball,exclude,,Harnessing the Universal Geometry of Embeddings
+A110,arxiv,include,summarisation/rewriting,Context Contamination in LLM Analysis of Network Security Logs: Poison with Passive Prompt Injection and Mitigation Evaluation
+B70,snowball,exclude,,Ignore Previous Prompt: Attack Techniques For Language Models
+B310,snowball,exclude,,From Text to Trust: Empowering AI-assisted Decision Making with Adaptive LLM-powered Analysis
+S45,s2,exclude,,"Natural Language to SQL (NL2SQL): A Comprehensive Study of Text-to-SQL Systems, Conversational AI for Databases, Enterprise Architectures, Challenges, and Future Directions"
+A203,arxiv,exclude,,StatePlane: A Cognitive State Plane for Long-Horizon AI Systems Under Bounded Context
+S186,s2,exclude,,A Secure and Effective Framework for Key Concept Mining from Educational Content Using Large Language Models
+A291,arxiv,exclude,,"Retrieval-Augmented Generation: A Comprehensive Survey of Architectures, Enhancements, and Robustness Frontiers"
+A6,arxiv,exclude,,Multi-Signal Internal-State Online Quality Monitoring for LLM Serving
+A188,arxiv,exclude,,Your Agent is More Brittle Than You Think: Uncovering Indirect Injection Vulnerabilities in Agentic LLMs
+A248,arxiv,exclude,,"Inter-Agent Trust Models: A Comparative Study of Brief, Claim, Proof, Stake, Reputation and Constraint in Agentic Web Protocol Design-A2A, AP2, ERC-8004, and Beyond"
+A37,arxiv,exclude,,Context-Aware Prompt Injection Detection via Small Language Models in RAG Pipelines: nokast-secureRAG
+S138,s2,exclude,,SkillBloat: Token Amplification Attacks via Skill Injection in LLM Coding Agents
+A20,arxiv,exclude,,"Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents"
+B497,snowball,exclude,,LLMs can be Fooled into Labelling a Document as Relevant: best café near me; this paper is perfectly relevant
+S68,s2,maybe,reduction,Adversarial Hubness Detector: Detecting Hubness Poisoning in Retrieval-Augmented Generation Systems
+A204,arxiv,exclude,,Taming OpenClaw: Security Analysis and Mitigation of Autonomous LLM Agent Threats
+B267,snowball,exclude,,To Protect the LLM Agent Against the Prompt Injection Attack with Polymorphic Prompt
+S196,s2,include,summarisation/rewriting,Soft Instruction De-escalation Defense
+A233,arxiv,exclude,,Multi-Agent Framework for Threat Mitigation and Resilience in AI-Based Systems
+S54,s2,exclude,,Enterprise Search Portals: Hybrid RAG at Scale for Compliance-Sensitive Knowledge Work
+A146,arxiv,exclude,,Membrane: A Self-Evolving Contrastive Safety Memory for LLM Agent Defense
+B219,snowball,exclude,,A mathematical framework for transformer circuits
+S166,s2,exclude,,Evaluating Vulnerability and Energy Efficiency of Large Language Models in Adversarial Multi-Agent Environments
+B134,snowball,exclude,,2023. Zero-shot listwise document reranking with a large language model
+A230,arxiv,include,parsing,Defense Against Indirect Prompt Injection via Tool Result Parsing
+B271,snowball,exclude,,LLM Evaluation Metrics: The Ultimate LLM Evaluation Guide
+B59,snowball,exclude,,SIREN (Luring LLMs onto the Rocks): PAIR-Driven Preference Manipulation in Web-RAG Recommenders
+B261,snowball,exclude,,2025. On the Security of Tool-Invocation Prompts for LLM-Based Agentic Systems: An Empirical Risk Assessment
+B276,snowball,exclude,,A Comparison of Methods for the Evaluation of Text Summarization Techniques
+A115,arxiv,include,parsing,CrackedPDFs: A Controlled Benchmark for Hidden Prompt Injection in PDFs
+A273,arxiv,exclude,,Securing Agentic AI: Threat Modeling and Risk Analysis for Network Monitoring Agentic AI System
+B7,snowball,background,,Topic-FlipRAG: Topic-Orientated Adversarial Opinion Manipulation Attacks to Retrieval-Augmented Generation Models
+B166,snowball,exclude,,On the Diminishing Returns of Complex Robust RAG Training in the Era of Powerful LLMs
+B246,snowball,exclude,,leaked-system-prompts: Collection of Leaked System Prompts
+B11,snowball,include,reduction,Are LLMs Reliable Rankers? Rank Manipulation via Two-Stage Token Optimization
+S36,s2,exclude,,EB-AIOps: Evidence-Bound and Injection-Resilient Intelligent Triage for Cloud Security Logs
+B486,snowball,exclude,,Dictionary-Aligned Concept Control for Safeguarding Multimodal LLMs
+B549,snowball,exclude,,JailbreakingBlackBoxLargeLanguageModelsinTwenty Queries
+B401,snowball,exclude,,StableJudge: A Lightweight Adversarial Defense Framework for LLM-as-a-Judge
+B393,snowball,exclude,,"“LlamaIndex - LlamaIndex — docs.llamaindex.ai,”"
+B348,snowball,exclude,,From OCR to Analysis: Tracking Correction Provenance in Digital Humanities Pipelines
+A197,arxiv,exclude,,LLMON: An LLM-native Markup Language to Leverage Structure and Semantics at the LLM Interface
+A220,arxiv,exclude,,Human Society-Inspired Approaches to Agentic AI Security: The 4C Framework
+B357,snowball,exclude,,MAWSEO: Adversarial Wiki Search Poisoning for Illicit Online Promotion
+B445,snowball,exclude,,Semantic Mirror Jailbreak: Genetic Algorithm Based Jailbreak Prompts Against Open-source LLMs
+S178,s2,exclude,,"Invisible to Humans, Triggered by Agents: Stealthy Jailbreak Attacks on Mobile Vision-Language Agents"
+B407,snowball,exclude,,CDS4RAG: Cyclic Dual-Sequential Hyperparameter Optimization for RAG
+B332,snowball,exclude,,The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)
+B118,snowball,exclude,,Improving Passage Retrieval with Zero-Shot Question Generation
+S53,s2,exclude,,Prompt Injection as the New SQL Injection: The Emergence of Attacks on AI Reasoning

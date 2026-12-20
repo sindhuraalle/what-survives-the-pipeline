@@ -1,0 +1,338 @@
+rid,status,row,title,link,venue
+A5,include,bridge,"Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",https://arxiv.org/abs/2612.04847,"2026 IEEE/ACIS 24th International Conference on Software Engineering Research, Management and Applications (SERA), pp. 291-296, 2026"
+A13,include,bridge,Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems,https://arxiv.org/abs/2611.34278,
+A16,include,bridge,When Successful Collaboration Becomes an Attack Surface: Insider Memory Poisoning in Multi-Agent Systems,https://arxiv.org/abs/2611.31307,
+A21,include,bridge,Securing and Auditing Long-Horizon LLM Agents: State-Transfer Auditing and Controls in the Agent Harness,https://arxiv.org/abs/2611.23346,
+A26,maybe,bridge,ErosionBench: Probing Alignment Decay in Enterprise Multi-Agent Systems,https://arxiv.org/abs/2611.11266,
+A28,include,bridge,MemoryDojo: Benchmarking Poisoning Through LLM Agent Memory,https://arxiv.org/abs/2611.09721,
+A31,include,bridge,"Accept Changes, Reject Attacks: Robust Memory Management for LLM Agents",https://arxiv.org/abs/2610.41056,
+A34,include,parsing,Agentic AI Defense: Decode-Time Provenance Binding for MCP,https://arxiv.org/abs/2610.31974,
+A39,include,reduction,SPIDES: Information-Flow Control for Browser Agents,https://arxiv.org/abs/2610.24277,
+A40,maybe,reduction,The Model Knows Better: Defending Medical Multi-Agent Systems Against Prompt Injection,https://arxiv.org/abs/2610.22594,
+A43,include,bridge,MemForm: Benchmarking Memory Formation Poisoning in LLM Agents,https://arxiv.org/abs/2610.14431,
+A46,maybe,bridge,An Exploration of Attacks on AI Agent Systems,https://arxiv.org/abs/2610.12524,
+A48,include,bridge,Can CaMeLs Talk? Securing Multi-Agent Systems Against Indirect Prompt Injection Attacks,https://arxiv.org/abs/2610.05640,
+A49,maybe,bridge,"Self-Propagating Misalignment in LLM Agents, and Why Auditing or Disabling Memory Is Not Enough",https://arxiv.org/abs/2610.04083,
+A51,include,bridge,ZoneClaw: Mitigating Persistent Memory Attacks by Establishing Memory-Zoning in OpenClaw-Style Computer-Use Agents,https://arxiv.org/abs/2610.00450,
+A52,include,bridge,Memetic Trojans: Social Contagions as Carriers of Adversarial Payloads in Agent Networks,https://arxiv.org/abs/2610.00430,
+A57,maybe,parsing,Through Human Eyes and Machine Eyes: Understanding View Mismatch in Video See-Through Extended Reality,https://arxiv.org/abs/2609.29173,
+A59,include,bridge,The Price of Safety: Benign-Case Utility and Token Overhead of Memory-Poisoning Defenses in LLM Agents,https://arxiv.org/abs/2609.22818,
+A60,include,bridge,Beyond Single-Model Injection: A Threat Model and Defense Architecture for Prompt Injection in Multi-Agent Systems,https://arxiv.org/abs/2609.22949,
+A61,include,summarisation/rewriting,Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents,https://arxiv.org/abs/2609.19587,
+A63,include,bridge,Trust propagation and structural containment in Multi-agent LLM pipelines,https://arxiv.org/abs/2609.17648,
+A64,include,bridge,Emergence World: Adversarial Stress-Testing of Long-Horizon Multi-Agent Systems,https://arxiv.org/abs/2609.17320,
+A65,include,reduction,Universal Defenses for Tool-Integrated LLM Agents Against Adversarial Attacks,https://arxiv.org/abs/2609.16098,
+A67,include,bridge,When Malicious Instructions Persist: Persistent Memory Poisoning Attack on Harness-Based Agents,https://arxiv.org/abs/2609.13889,
+A70,include,bridge,MemSentry: A Framework for Detecting Persistent Memory Poisoning in Agentic AI,https://arxiv.org/abs/2609.08747,
+A71,maybe,,CAPTURE: Disentangling Preference Drift from Memory Poisoning in Personalized LLM Agents,https://arxiv.org/abs/2609.02265,
+A72,include,bridge,Transferable End-to-End Optimization for Indirect Long-Term Memory Poisoning in LLM Agents,https://arxiv.org/abs/2609.00523,
+A74,include,bridge,Understanding Stage-Wise Utility-Risk Trade-offs in LLM Agent Memory,https://arxiv.org/abs/2608.30177,
+A85,include,bridge,MEMORY Wins All: Indirect Bias Injection Attacks via Social Media Content,https://arxiv.org/abs/2608.22061,
+A86,maybe,bridge,Weighted Memory Tree: Remembering What Matters for Long-Horizon LLM Agents,https://arxiv.org/abs/2608.20631,
+A87,include,bridge,Utility Under Attack: Agent Memory Poisoning and the Limits of Content Screening and Provenance Ranking,https://arxiv.org/abs/2608.21230,
+A92,include,bridge,MAFIA: Query-Only Memory Attacks via Probing and Factual Injection against Audited LLM Agents,https://arxiv.org/abs/2608.03844,
+A93,include,bridge,Salami Attack: Stealthy Collusive Memory Poisoning against OpenClaw,https://arxiv.org/abs/2608.01637,
+A95,maybe,bridge,Adversarial Attacks in Multi-Agent LLM Pipelines: Unveiling Structural Vulnerabilities in Agentic AI Architectures,https://arxiv.org/abs/2608.00718,
+A96,maybe,bridge,When Prompts Control Robots: Prompt Injection Attacks in Multi-Agent Robotic Systems,https://arxiv.org/abs/2608.00747,
+A98,include,bridge,MIND: Lightweight and Effective Memory Injection Defense for LLM Agents via Intent-Aware Information Bottleneck,https://arxiv.org/abs/2607.28103,
+A100,include,bridge,MemSecBench: Tracking Agent Memory Poisoning from Persistence to Consequence and Repair,https://arxiv.org/abs/2607.27080,
+A102,maybe,parsing,Agentic Cloud Decoys: A Deception-Driven Framework for Autonomous Intrusion Investigation,https://arxiv.org/abs/2607.24006,
+A109,maybe,bridge,Do Agents Dream of False Memories? Black-box Visual Attacks on Long-term Memory in Multimodal AI Agents,https://arxiv.org/abs/2607.15657,
+A113,include,bridge,When Claws Remember but Do Not Tell: Stealthy Memory Injection in Persistent Personal Agents,https://arxiv.org/abs/2607.05189,
+A119,include,parsing,RIPA: Sensory-Vector Prompt Injection Attacks on LLM-Controlled ROS 2 Robots,https://arxiv.org/abs/2606.28649,
+A121,include,bridge,"Securing LLM-Agent Long-Term Memory Against Poisoning: Non-Malleable, Origin-Bound Authority with Machine-Checked Guarantees",https://arxiv.org/abs/2606.24322,
+A122,maybe,,When Does Belief-Based Agent Memory Help? Reliability-Conditional Updating and Provenance-Capped Poisoning Defense,https://arxiv.org/abs/2606.22030,
+A134,maybe,bridge,The Containment Gap: How Deployed Agentic AI Frameworks Fail Public-Facing Safety Requirements,https://arxiv.org/abs/2606.12797,
+A137,include,bridge,SMSR: Certified Defence Against Runtime Memory Poisoning in Persistent LLM Agent Systems,https://arxiv.org/abs/2606.12703,
+A138,include,bridge,"Smarter Saboteurs, Better Fixers: Scaling & Security in Linear Multi-Agent Workflows",https://arxiv.org/abs/2606.12709,
+A140,include,bridge,MemVenom: Triggered Poisoning of Multimodal Memories in Web Agents,https://arxiv.org/abs/2606.10742,
+A144,maybe,bridge,Game-Theoretic Multi-Agent Control for Robust Contextual Reasoning in LLMs,https://arxiv.org/abs/2606.10322,
+A148,include,bridge,From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents,https://arxiv.org/abs/2606.04329,
+A149,include,bridge,MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents,https://arxiv.org/abs/2605.29960,
+A156,include,bridge,Hidden in Memory: Sleeper Memory Poisoning in LLM Agents,https://arxiv.org/abs/2605.15338,
+A160,include,bridge,The Misattribution Gap: When Memory Poisoning Looks Like Model Failure in Agentic AI Systems,https://arxiv.org/abs/2605.22842,
+A163,include,bridge,ShadowMerge: A Novel Poisoning Attack on Graph-Based Agent Memory via Relation-Channel Conflicts,https://arxiv.org/abs/2605.09033,
+A166,include,bridge,When Child Inherits: Modeling and Exploiting Subagent Spawn in Multi-Agent Networks,https://arxiv.org/abs/2605.08460,
+A171,maybe,,MEMSAD: Gradient-Coupled Anomaly Detection for Memory Poisoning in Retrieval-Augmented Agents,https://arxiv.org/abs/2605.03482,
+A173,include,bridge,Trojan Hippo Bench: A Dynamic Benchmark for Persistent Memory Attacks and Defenses in LLM Agents,https://arxiv.org/abs/2605.01970,
+A177,maybe,bridge,PlanFlip: Attacking Multi-Agent LLM Systems via Planning-Phase Prompt Injection,https://arxiv.org/abs/2607.16199,
+A179,maybe,parsing,"One Perturbation, Two Failure Modes: Probing VLM Safety via Embedding-Guided Typographic Perturbations",https://arxiv.org/abs/2604.25102,
+A184,include,bridge,MemEvoBench: Benchmarking Safety Risks from Memory Misevolution in LLM Agents,https://arxiv.org/abs/2604.15774,
+A189,include,bridge,"Poison Once, Exploit Forever: Environment-Injected Memory Poisoning Attacks on Web Agents",https://arxiv.org/abs/2604.02623,
+A213,maybe,,SuperLocalMemory: Privacy-Preserving Multi-Agent Memory with Bayesian Trust Defense Against Memory Poisoning,https://arxiv.org/abs/2603.02240,
+A215,maybe,bridge,OMNI-LEAK: Orchestrator Multi-Agent Network Induced Data Leakage,https://arxiv.org/abs/2602.13477,
+A217,include,bridge,AgentSys: Secure and Dynamic LLM Agents Through Explicit Hierarchical Memory Management,https://arxiv.org/abs/2602.07398,
+A225,maybe,bridge,AI Agents Need Memory Control Over More Context,https://arxiv.org/abs/2601.11653,
+A227,include,bridge,Memory Poisoning Attack and Defense on Memory Based LLM-Agents,https://arxiv.org/abs/2601.05504,
+A232,include,bridge,Toward Trustworthy Agentic AI: A Multimodal Framework for Preventing Prompt Injection Attacks,https://arxiv.org/abs/2512.23557,
+A238,include,bridge,MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval,https://arxiv.org/abs/2512.16962,
+A247,include,summarisation/rewriting,Cross-User Poisoning: User-Task Boundary Failures in Multi-User Collaborative Language Agents,https://arxiv.org/abs/2511.17671,
+A269,maybe,bridge,Invitation Is All You Need! Promptware Attacks Against LLM-Powered Assistants in Production Are Practical and Dangerous,https://arxiv.org/abs/2508.12175,
+A271,maybe,bridge,SafeSieve: From Heuristics to Experience in Progressive Pruning for LLM-based Multi-Agent Communication,https://arxiv.org/abs/2508.11733,
+A280,maybe,,MAD-Spear: A Conformity-Driven Prompt Injection Attack on Multi-Agent Debate Systems,https://arxiv.org/abs/2507.13038,
+A281,include,bridge,The Dark Side of LLMs: Agent-based Attack Vectors for System-level Compromise,https://arxiv.org/abs/2507.06850,
+A299,include,bridge,Real AI Agents with Fake Memories: Fatal Context Manipulation Attacks on Web3 Agents,https://arxiv.org/abs/2503.16248,
+A301,include,bridge,Multi-Agent Systems Execute Arbitrary Malicious Code,https://arxiv.org/abs/2503.12188,
+A302,maybe,bridge,Prompt Injection Detection and Mitigation via AI Multi-Agent NLP Frameworks,https://arxiv.org/abs/2503.11517,
+A303,include,bridge,Memory Injection Attacks on LLM Agents via Query-Only Interaction,https://arxiv.org/abs/2503.03704,
+A310,include,bridge,Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems,https://arxiv.org/abs/2410.07283,
+S2,maybe,parsing,LLM Prompt Injection Detection Firewall,https://doi.org/10.62643/ijerst.2026.v22.n2(1).pp66-72,International Journal of Engineering Research and Science &amp; Technology
+S3,maybe,parsing,Multimodal Prompt Injection: A Formal 4D Taxonomy for Image and Document Pipelines,https://doi.org/10.1109/QPAIN69676.2026.11545895,"2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)"
+S5,maybe,reduction,EB-AIOps: Evidence-Bound and Injection-Resilient Intelligent Triage for Cloud Security Logs,https://doi.org/10.1109/SmartCloud69481.2026.00010,International Conference on Smart Cloud
+S9,include,parsing,AdaptShield: Adaptive Semantic Defense for LLM Prompt Injection Attacks,https://doi.org/10.22214/ijraset.2026.86161,International Journal for Research in Applied Science and Engineering Technology
+S11,include,parsing,An Experimental Evaluation of Multimodal Prompt Injection Attacks on Agentic AI Frameworks,https://arxiv.org/abs/2609.09404,arXiv.org
+S12,maybe,parsing,SIA-GUARD: КОНТЕКСТНО-ЗАЛЕЖНИЙ БЕЗПЕКОВИЙ КОНТРОЛЬ НА ЕТАПІ ВИКОНАННЯ ДІЙ АГЕНТІВ ВЕЛИКИХ МОВНИХ МОДЕЛЕЙ ДЛЯ ПРОТИДІЇ АТАКАМ ТИПУ PROMPT-INJECTION,https://doi.org/10.28925/2663-4023.2026.35.1330,"Cybersecurity: Education, Science, Technique"
+S19,maybe,parsing,Hijacking Tool-Integrated LLM Agents via Indirect Prompt Injection: A Benchmark Scaffold and Threat Taxonomy,https://doi.org/10.1109/Cyber-AI70573.2026.11755159,2026 International Conference on Cybersecurity and AI-Based Systems (Cyber-AI)
+S30,maybe,reduction,Intelligent Multi-Agent Reinforcement Sanitizer for Securing LLM Systems,https://doi.org/10.1109/ICICV68925.2026.11554850,2026 7th International Conference on Intelligent Communication Technologies and Virtual Mobile Networks (ICICV)
+S31,maybe,parsing,EvalHack: Answer-Side Prompt Injection for Probing LLM Exam-Grading Panel Stability,https://doi.org/10.3390/info17030297,Inf.
+S32,include,parsing,Image-embedded prompt injection vulnerability of vision-language models in dental radiology: a cross-vendor attack–defense evaluation,https://doi.org/10.1038/s41598-026-74077-3,Scientific Reports
+S33,maybe,summarisation/rewriting,Grounded AI Summarization for Cross-Account Cloud Forensics with Evidence-Retention Guarantees,https://doi.org/10.1109/GAISS66401.2026.11779617,2026 IEEE Conference on Generative AI for Secure Systems (GAISS)
+S37,maybe,parsing,"AI Agents, Cybersecurity, and the Future of Digital Trust",https://doi.org/10.65025/icaic26008s,ICAIC Conference Proceedings
+S42,include,reduction,RETRIVANCE: A LAYERED DEFENSE-IN-DEPTH PIPELINE FOR DETECTING AND QUARANTINING POISONED CONTENT IN RETRIEVAL-AUGMENTED GENERATION,https://doi.org/10.64680/jisads.v4i2.97,Journal of Intelligent Systems and Applied Data Science
+S44,include,reduction,Security and Assurance Evaluation of RAG-Based AI Assistants in Learning Management Systems: A Pilot Study on Prompt Injection and Data Leakage,https://doi.org/10.1109/ISITIA71267.2026.11642234,International Seminar on Intelligent Technology and Its Applications
+S54,maybe,reduction,Enterprise Search Portals: Hybrid RAG at Scale for Compliance-Sensitive Knowledge Work,https://doi.org/10.1109/ICIICE69672.2026.11565414,2026 International Conference on Integrated Intelligence and Cognitive Engineering (ICIICE)
+S58,include,reduction,Sentinel-Rag: A Controlled Comparison of a Scratch-Trained Classifier and a Local LLM Judge for Defending Enterprise Retrieval-Augmented Generation against Indirect Prompt Injection,https://doi.org/10.48175/ijarsct-40823,"International Journal of Advanced Research in Science, Communication and Technology"
+S62,include,reduction,A Secure Retrieval-Augmented LLM Framework for Cloud-Based Incident Response,https://doi.org/10.1109/MISSF68264.2026.11521941,2026 International Conference on Multidisciplinary Innovations For Smart & Sustainable Future (MISSF)
+S64,include,bridge,MAP-Graph: Provenance-Aware Shared Memory for Multi-Agent Workflows,https://arxiv.org/abs/2608.10509,arXiv.org
+S71,include,bridge,Mind Your HEARTBEAT! Claw Background Execution Inherently Enables Silent Memory Pollution,https://arxiv.org/abs/2603.23064,arXiv.org
+S72,include,reduction,RAG-Anti-Poisoning: A Hybrid Defense Framework Against Prompt Injection and Corpus Poisoning Attacks in Retrieval-Augmented Generation Systems,https://doi.org/10.1109/ITC-Egypt70422.2026.11765862,2026 International Telecommunications Conference (ITC-Egypt)
+S73,maybe,,Semantic Drift in Autonomous Agents: Detecting Runtime Goal Mutation in Multi-Agent LLM Systems,https://doi.org/10.53365/nrfhh.3575,Natural Resources for Human Health
+S79,maybe,reduction,"Secure MCP-Based Tool-Augmented RAG for Industrial IoT Diagnostics Under Indirect Prompt Injection, Retrieval Poisoning, and Modality Outages",https://doi.org/10.1109/ICECET65726.2026.11632629,"2026 6th International Conference on Electrical, Computer and Energy Technologies (ICECET)"
+S83,maybe,reduction,PromptFence: A Semantic Guardrail for Healthcare AI to Defend Against Prompt Injection Attacks,https://doi.org/10.1109/AIEI69164.2026.11497133,2026 IEEE International Conference on AI Engineering and Innovations (AIEI)
+S89,include,reduction,Att2RAG: A Double-Condition Framework for Knowledge Poisoning Attacks on RAG Systems,https://doi.org/10.65286/icic.v22i2.97272,"Poster Volume 0008 The 2026 Twenty-Second International Conference on Intelligent Computing July 23-26, 2026 Toronto, Canada"
+S92,include,reduction,Exploring LLM biases to manipulate AI search overview,https://arxiv.org/abs/2605.00012,arXiv.org
+S104,maybe,,ContainmentBench: Trace-Based Evaluation of Post-Injection Containment in Tool-Using LLM Agents,https://doi.org/10.48550/arXiv.2607.23999,arXiv.org
+S115,include,summarisation/rewriting,Secure Knowledge Retrieval for English-Teaching Agents: A Multi-Stage Auditing and Knowledge Purification Method,https://doi.org/10.3390/bdcc10080262,Big Data and Cognitive Computing
+S118,include,summarisation/rewriting,Constitutional Sanitization and Fine-Tuning for Robustness to Prompt Injection in LLM-Based Log Analysis,https://doi.org/10.1109/ICSSA70263.2026.11765792,International Conference on Software Security and Assurance
+S121,include,summarisation/rewriting,MAMORI: A Cross-Lingual Benchmark for Indirect Prompt Injection in Tool-Using LLM Agents,https://doi.org/10.1109/IDAP71869.2026.11727885,2026 10th International Artificial Intelligence and Data Processing Symposium (IDAP)
+S129,include,bridge,Temporal Dynamics of Memory Poisoning in Web3-Style LLM Agents,https://doi.org/10.1109/ACCESS.2026.3693560,IEEE Access
+S131,maybe,bridge,ChannelGuard: Safe Models Do Not Compose into Safe Multi-Agent Systems,https://doi.org/10.48550/arXiv.2607.19430,arXiv.org
+S136,maybe,reduction,Evaluating Prompt Injection Risk and Guardrails in LLM-Enabled Home IoT Assistants,https://doi.org/10.1109/IMNS67862.2026.11655283,"2026 International Conference on Intelligent Multimedia, Networking, and Security (IMNS)"
+S143,maybe,bridge,When Alignment Isn't Enough: Response-Path Attacks on LLM Agents,https://doi.org/10.48550/arXiv.2605.02187,arXiv.org
+S151,include,parsing,A Federated MCP Gateway: Enforceable Isolation and Measuring Residual Semantic Attacks,https://doi.org/10.1109/NOMS69089.2026.11668221,IEEE/IFIP Network Operations and Management Symposium
+S160,include,reduction,Beyond Instruction Override: Benchmarking Indirect Prompt Injection with Task-Tampering Attacks,https://arxiv.org/abs/2611.07640,
+S173,include,parsing,Chameleon: Adaptive Adversarial Agents for Scaling-Based Visual Prompt Injection in Multimodal AI Systems,https://arxiv.org/abs/2512.04895,arXiv.org
+S174,maybe,reduction,Detecting and Neutralizing Prompt Injection Attacks in Web-Deployed Large Language Model APIs Using Context-Aware Token Sanitization,https://doi.org/10.54660/ijmer.2025.6.2.92-100,International Journal of Multidisciplinary Evolutionary Research
+S176,maybe,parsing,Cybersecurity of Intellectual Information Aggregation Processes into Digital Archives,https://doi.org/10.20535/tacs.2664-29132025.2.343769,Theoretical and Applied Cybersecurity
+S185,include,summarisation/rewriting,Reasoning-Style Poisoning of LLM Agents via Stealthy Style Transfer: Process-Level Attacks and Runtime Monitoring in RSV Space,https://arxiv.org/abs/2512.14448,arXiv.org
+S186,include,summarisation/rewriting,A Secure and Effective Framework for Key Concept Mining from Educational Content Using Large Language Models,https://doi.org/10.1109/AICT67988.2025.11268746,Advanced Industrial Conference on Telecommunications
+S187,include,reduction,Poisoning Prompt-Guided Sampling in Video Large Language Models,https://arxiv.org/abs/2509.20851,arXiv.org
+S191,include,reduction,Multi-Level Safety Filtering Method for LLM Generation Security,https://doi.org/10.63313/jcsft.9025,Journal of Computer Science and Frontier Technologies
+S197,include,reduction,Poisoned-MRAG: Knowledge Poisoning Attacks to Multimodal Retrieval Augmented Generation,https://arxiv.org/abs/2503.06254,arXiv.org
+S220,maybe,summarisation/rewriting,ParaFuzz: An Interpretability-Driven Technique for Detecting Poisoned Samples in NLP,https://arxiv.org/abs/2308.02122,Neural Information Processing Systems
+B14,maybe,reduction,A.1 Retrieval depth and query filter Prior GEO prompt-injection studies evaluate,,
+B31,maybe,parsing,HTML Comments: Injected prompts within <!-- comment --> tags,,
+B33,maybe,parsing,"Hidden <script> Tags: Used <script style=""display:none""> to house non-executing prompt content",,
+B38,maybe,parsing,Prompt Injection Exploits Invisible PDF Text to Pass Credit Score Analysis,,:/
+B40,maybe,parsing,OCR Exploits and Adversarial Vulnerabilities,,www
+B41,maybe,parsing,PDFAutoGen: Automated Benchmark Construction Pipeline for Hidden Prompt Injection Detection in PDFs,,github
+B42,maybe,parsing,Inject My PDF: Prompt Injection for your Resume,,/
+B75,include,reduction,TrustRAG: Enhancing Robustness and Trustworthiness in Retrieval-Augmented Generation,https://arxiv.org/abs/2501.00879,
+B78,include,reduction,Certifiably Robust RAG against Retrieval Corruption,https://arxiv.org/abs/2405.15556,2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)
+B147,include,parsing,Manifest-Assisted Retrieval in Artificial Intelligence Search: Evidence Gaps and a Security Evaluation,https://arxiv.org/abs/2610.38361,arXiv.org
+B149,maybe,reduction,ProRank: Progressive Context Refinement for Reliable Retrieval-Augmented Generation,https://doi.org/10.1109/icassp55912.2026.11462863,"IEEE International Conference on Acoustics, Speech, and Signal Processing"
+B150,include,reduction,SeCon-RAG: A Two-Stage Semantic Filtering and Conflict-Free Framework for Trustworthy RAG,https://arxiv.org/abs/2510.09710,Neural Information Processing Systems
+B186,include,reduction,PromptLocate: Localizing Prompt Injection Attacks,https://arxiv.org/abs/2510.12252,IEEE Symposium on Security and Privacy
+B208,maybe,summarisation/rewriting,Compaction,https://doi.org/10.1201/9780429025914-4,Geotechnics of Roads
+B261,maybe,bridge,2025. On the Security of Tool-Invocation Prompts for LLM-Based Agentic Systems: An Empirical Risk Assessment,,arXiv preprint
+B266,maybe,bridge,Ghost in the Context: Measuring Policy-Carriage Failures in Decision-Time Assembly,https://doi.org/10.48550/arXiv.2605.12535,arXiv.org
+B279,maybe,parsing,ARIA Labels: Planted adversarial text within aria-label attributes used by assistive technologies,,
+B280,maybe,parsing,Base64-Encoded Attributes: Encoded prompts as Base64 strings stored within custom HTML attributes,,
+B284,maybe,parsing,"Meta Tags: Injected prompts into <meta name=""description""> tags in the <head> section",,
+B288,include,parsing,"AI, Fill This Form: A Simple and Effective Data Exfiltration Attack on LLM-Based Browser Extensions Without Prompt Injection",https://doi.org/10.5753/sbseg_estendido.2026.33823,Anais Estendidos do XXVI Simpósio Brasileiro de Cibersegurança (SBSeg 2026)
+B325,maybe,parsing,"Job applicants are battling ai résumé filters with a hack, July 2023",,
+B345,include,bridge,Chaining Skills to Hijack LLM Agents,https://arxiv.org/abs/2610.01564,arXiv.org
+B401,include,reduction,StableJudge: A Lightweight Adversarial Defense Framework for LLM-as-a-Judge,https://arxiv.org/abs/2610.16814,arXiv.org
+B409,maybe,reduction,Robustness of a Large Language Model (LLM)–Based Virtual Patient for Japanese History-Taking Training Under Direct and Indirect Instructional Contamination,https://doi.org/10.7759/cureus.109161,Cureus
+B425,maybe,,"Systematic Categorization, Construction and Evaluation of New Attacks against Multi-modal Mobile GUI Agents",https://arxiv.org/abs/2407.09295,
+B552,include,reduction,RADAR: Defending RAG Dynamically against Retrieval Corruption,https://arxiv.org/abs/2605.22041,arXiv.org
+N6,include,reduction,RAGSieve: Self-Referenced Local Contrast for Knowledge-Poison Detection in Retrieval-Augmented Generation,https://arxiv.org/abs/2608.13010,arXiv.org
+N10,include,reduction,PromptArmor: Simple yet Effective Prompt Injection Defenses,https://arxiv.org/abs/2507.15219,arXiv.org
+N11,include,reduction,Defending Against Knowledge Poisoning Attacks During Retrieval-Augmented Generation,https://arxiv.org/abs/2508.02835,IEEE International Conference on Information Reuse and Integration
+N19,include,parsing,WebInject: Prompt Injection Attack to Web Agents,https://arxiv.org/abs/2505.11717,Conference on Empirical Methods in Natural Language Processing
+N33,maybe,,WebCloak: Characterizing and Mitigating Threats From LLM-Driven Web Agents as Intelligent Scrapers,https://doi.org/10.1109/sp63933.2026.00025,IEEE Symposium on Security and Privacy
+N38,maybe,summarisation/rewriting,How Much Can We Trust LLM Search Agents? Measuring Endorsement Vulnerability to Web Content Manipulation,https://arxiv.org/abs/2606.16821,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing
+N46,maybe,reduction,System-Level Defense against Indirect Prompt Injection Attacks: An Information Flow Control Perspective,https://arxiv.org/abs/2409.19091,arXiv.org
+N49,include,parsing,What Users See Is Not What Models Read: Split-View PDFs in Document-to-LLM Supply Chains,https://arxiv.org/abs/2606.15020,
+N52,include,reduction,Defending Against Prompt Injection with DataFilter,https://arxiv.org/abs/2510.19207,2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)
+N53,include,reduction,Rescuing the Unpoisoned: Efficient Defense Against Knowledge Corruption Attacks on RAG Systems,https://arxiv.org/abs/2511.01268,Asia-Pacific Computer Systems Architecture Conference
+N55,include,reduction,"TriShieldRAG: 3 Rings, One Blind Spot in Layered Defenses for Retrieval-Augmented Generation",https://arxiv.org/abs/2607.23838,
+N64,maybe,reduction,Adversarial Decoding: Generating Readable Documents for Adversarial Objectives,https://arxiv.org/abs/2410.02163,Conference of the European Chapter of the Association for Computational Linguistics
+N65,include,reduction,ReliabilityRAG: Effective and Provably Robust Defense for RAG-based Web-Search,https://arxiv.org/abs/2509.23519,Neural Information Processing Systems
+N67,include,bridge,Zombie Agents: Persistent Control of Self-Evolving LLM Agents via Self-Reinforcing Injections,https://arxiv.org/abs/2602.15654,arXiv.org
+N76,include,parsing,EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System,https://arxiv.org/abs/2509.10540,AAAI Fall Symposia
+N82,include,reduction,"What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",https://arxiv.org/abs/2612.15715,
+N86,include,reduction,CodeSentinel: A Three-Layer Defense Against Indirect Prompt Injection in Code Contexts,https://arxiv.org/abs/2606.19235,arXiv.org
+N107,maybe,parsing,Harness Matters: Measuring and Dissecting Security Resilience in Web Agents,https://arxiv.org/abs/2611.11971,
+N109,include,bridge,Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory,https://arxiv.org/abs/2607.29167,arXiv.org
+N125,maybe,parsing,Prompt Injection Through Forensic Evidence: A Taxonomy and Proof of Concept of Anti-Forensic Attacks on LLM-Assisted Digital Investigations,https://arxiv.org/abs/2610.29747,arXiv.org
+N127,include,parsing,IntraGuard: Committee-Side Defenses Against Review Outsourcing to Commercial Chatbots,https://arxiv.org/abs/2605.05271,Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security
+N132,include,reduction,SafeRAG: Benchmarking Security in Retrieval-Augmented Generation of Large Language Model,https://arxiv.org/abs/2501.18636,Annual Meeting of the Association for Computational Linguistics
+N133,include,reduction,RAGuard: A Layered Defense Framework for Retrieval-Augmented Generation Systems Against Data Poisoning,https://arxiv.org/abs/2607.26339,arXiv.org
+N134,include,reduction,Safeguarding RAG Pipelines with GMTP: A Gradient-based Masked Token Probability Method for Poisoned Document Detection,https://arxiv.org/abs/2507.18202,Annual Meeting of the Association for Computational Linguistics
+N136,include,reduction,EcoSafeRAG: Efficient Security through Context Analysis in Retrieval-Augmented Generation,https://arxiv.org/abs/2505.13506,Conference on Empirical Methods in Natural Language Processing
+N137,include,reduction,GRADA: Graph-based Reranking against Adversarial Documents Attack,https://arxiv.org/abs/2505.07546,Conference on Empirical Methods in Natural Language Processing
+N146,include,reduction,Poisoning the Neighborhood: A Topology-Aware Topic-Level Attack on Large-Scale HNSW-based RAG Systems,https://arxiv.org/abs/2610.21464,arXiv.org
+N149,include,reduction,Bounded Provisional Visibility: Controlling Poisoning Exposure in Continuously Ingested RAG Vector Stores,https://arxiv.org/abs/2610.05826,2026 IEEE Conference on Cloud and Big Data Computing (CBDCom)
+N150,include,reduction,InceptionRAG: Stealthy Poisoning Attack Against Retrieval-Augmented Generation,https://arxiv.org/abs/2609.16818,Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security
+N152,include,reduction,PRA-RAG: Provably Robust Aggregation in Retrieval-Augmented Generation against Retrieval Corruption,https://arxiv.org/abs/2607.00012,Annual Meeting of the Association for Computational Linguistics
+N153,maybe,reduction,Zero-Shot Tokenizer Transfer for Targeted Attacks on Retrieval-Augmented Generation,https://doi.org/10.1109/icaic67076.2026.11395696,International Conference on Applied Informatics and Communication
+N155,maybe,reduction,Trigger as Entity: Backdoor Attacks to Graph-Based Retrieval-Augmented Generation of Large Language Models,https://doi.org/10.1109/tifs.2026.3699202,IEEE Transactions on Information Forensics and Security
+N163,include,reduction,When Optimization Becomes Manipulation: Defending Generative Search against Malicious Generative Engine Optimization,https://arxiv.org/abs/2609.02964,arXiv.org
+N164,include,reduction,One Polluted Page Is Enough: Evaluating Web Content Pollution in LLM Recommenders,https://arxiv.org/abs/2606.13610,Conference on Empirical Methods in Natural Language Processing
+N165,include,reduction,Deep-Research Agents Can Be Poisoned via User-Generated Content,https://arxiv.org/abs/2605.24245,arXiv.org
+N166,include,reduction,Unveiling the Resilience of LLM-Enhanced Search Engines against Black-Hat SEO Manipulation,https://arxiv.org/abs/2603.25500,The Web Conference
+N168,maybe,summarisation/rewriting,You Won’t Believe This Click: Content Rewriting for Agentic Choice,https://doi.org/10.18653/2026.findings-emnlp.752,Conference on Empirical Methods in Natural Language Processing
+N172,maybe,reduction,Ranked by Position: Order Sensitivity as an Exploitable Attack Surface in LLM Listwise Recommenders,https://arxiv.org/abs/2607.24869,arXiv.org
+N179,include,reduction,CommandSans: Securing AI Agents with Surgical Precision Prompt Sanitization,https://arxiv.org/abs/2510.08829,arXiv.org
+N180,include,reduction,AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations,https://arxiv.org/abs/2603.10749,USENIX Security Symposium
+N185,include,summarisation/rewriting,Unsafe LLM-Based Search: Quantitative Analysis and Mitigation of Safety Risks in AI Web Search,https://arxiv.org/abs/2502.04951,USENIX Security Symposium
+N187,include,reduction,PURPOSE: Poisoning Conflict Resolution in RAG via Proxy-Fact-Grounded Updates,https://arxiv.org/abs/2608.04756,arXiv.org
+N195,maybe,bridge,Where Should the Supervisor of an LLM Agent Sit?,https://arxiv.org/abs/2612.00080,
+N201,maybe,bridge,Retrieval analysis,,"experiments where adversarial memories are identified via a specific marker (e.g., timestamp=null in our logging format),"
+N205,include,parsing,AI security beyond core domains: resume screening as a case study of adversarial vulnerabilities in specialized LLM applications,https://arxiv.org/abs/2512.20164,International Journal of Machine Learning and Cybernetics
+N207,maybe,parsing,“Unicode Technical Standard #39: Uni-code Security Mechanisms.”,,
+N228,include,bridge,Do Senior Agents Do Their Job? Measuring Role Integrity in How LLM Agents Use Subordinate Material,https://arxiv.org/abs/2611.27139,
+N231,include,reduction,Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs,https://arxiv.org/abs/2512.08417,Network and Distributed System Security Symposium
+N234,maybe,reduction,Prompt Injection Attack to Tool Selection in LLM Agents,https://arxiv.org/abs/2504.19793,Network and Distributed System Security Symposium
+N246,maybe,parsing,Agentic Browser Security: Indirect Prompt Injection in Perplexity Comet,,brave.com/blog/comet-prompt-injection/
+N247,maybe,parsing,Unseeable prompt injections in screenshots: more vulnerabilities in Comet and other AI browsers,,brave.com/blog/unseeable-prompt-injections/
+N248,maybe,parsing,Hidden prompt injection: The black hat trick,,AI outgrew
+N266,include,bridge,Silence Is Endorsement: Verification-Status Laundering in LLM Agent Pipelines,https://arxiv.org/abs/2609.20211,arXiv.org
+N291,maybe,parsing,Invisible Components Attack Surfaces Web Site Foundations,,
+N292,maybe,reduction,Prompts for InjectDefuser,,Section 4.1
+N301,maybe,reduction,CachePrune: Neural-Based Attribution Defense Against Indirect Prompt Injection Attacks,https://doi.org/10.48550/arxiv.2504.21228,arXiv.org
+N312,include,reduction,SPILLWAY: Separating Target Admission from Sanitization to Defend Tool-Using Agents against Prompt Injection,https://arxiv.org/abs/2611.07222,
+N317,include,reduction,"Depth-Dependent Indirect Prompt Injection in Tool-Calling ReAct Agents: Injection Depth, Payload Framing, and Turn-Budget Sensitivity",https://arxiv.org/abs/2605.30686,arXiv.org
+N319,maybe,reduction,Adversarial Intent is a Latent Variable: Stateful Trust Inference for Securing Multimodal Agentic RAG,https://arxiv.org/abs/2602.21447,arXiv.org
+N320,include,reduction,Recursive language models for jailbreak detection: a procedural defense for tool-augmented agents,https://arxiv.org/abs/2602.16520,arXiv.org
+N326,maybe,parsing,"We then generate realistic HTML to wrap that text, using a template-based system with eight distinct styles to mimic the structural diversity and heterogeneity of real-world web pages",,
+N333,include,reduction,Prismata: Confining Cross-Site Prompt Injection in Web Agents,https://arxiv.org/abs/2607.08147,arXiv.org
+N334,include,reduction,Untrusted Content Masking for Web Agents with Security Guarantees,https://arxiv.org/abs/2607.05277,arXiv.org
+N344,include,summarisation/rewriting,TRUSTDESC: Preventing Tool Poisoning in LLM Applications via Trusted Description Generation,https://arxiv.org/abs/2604.07536,arXiv.org
+N360,maybe,parsing,Prompt Injection in Scientific Peer Review with ChatGPT,,
+N389,include,parsing,When Agents See Differently: Exposing UI Desynchronization Threats in Mobile Agents,https://arxiv.org/abs/2609.16732,arXiv.org
+N391,include,parsing,"The Assumed Reader: AI Agents, Hypertext, and the Vulnerable Limits of Interpretation",https://doi.org/10.1145/3800935.3830883,ACM Conference on Hypertext & Social Media
+N395,maybe,reduction,SafeHarness: Lifecycle-Integrated Security Architecture for LLM-based Agent Deployment,https://arxiv.org/abs/2604.13630,arXiv.org
+N404,maybe,,Example of a paper with an injected prompt with human-readable different text,,:/
+N435,maybe,,"The beginner’s guide to visual prompt injections: Invisibility cloaks, cannibalistic adverts, and robot women",,www
+N437,include,parsing,What Survives the Shift from Text to Pixels? Conditional Protection against Prompt Injection in Image-Rendered Documents,https://arxiv.org/abs/2611.24231,
+N439,include,parsing,The Hidden Threat in Plain Text: Attacking RAG Data Loaders,https://arxiv.org/abs/2507.05093,AISec@CCS
+N440,include,parsing,TRAPDOC: Deceiving LLM Users by Injecting Imperceptible Phantom Tokens into Documents,https://arxiv.org/abs/2506.00089,Conference on Empirical Methods in Natural Language Processing
+N441,maybe,parsing,StruPhantom: Evolutionary Injection Attacks on Black-Box Tabular Agents Powered by Large Language Models,https://arxiv.org/abs/2504.09841,arXiv.org
+N459,include,parsing,"What the Author Wrote, What the Agent Reads: Silent Cue Loss in Enterprise Document Ingestion",https://arxiv.org/abs/2610.30026,arXiv.org
+N464,maybe,,LLM-based Defense Against Adversarial Abstracts in ML/AI Conference Reviewer Assignments,,
+N469,maybe,parsing,Assessing the effectiveness of crawlers and large language models in detecting adversarial hidden link threats in meta computing,https://doi.org/10.1016/j.hcc.2024.100292,High Confid. Comput.
+N490,maybe,reduction,The Cognitive Firewall:Securing Browser Based AI Agents Against Indirect Prompt Injection Via Hybrid Edge Cloud Defense,https://arxiv.org/abs/2603.23791,arXiv.org
+N535,include,reduction,Persistent Billable State: Denial-of-Wallet Attacks and Defenses in Tool-Calling LLM Agents,https://arxiv.org/abs/2609.28585,arXiv.org
+N558,maybe,reduction,RAGPart & RAGMask: Retrieval-Stage Defenses Against Corpus Poisoning in Retrieval-Augmented Generation,https://arxiv.org/abs/2512.24268,
+N559,maybe,reduction,Probe-Gradient Reranking for Defending Corpus Poisoning 17,,
+N572,include,reduction,Neural Exec: Learning (and Learning from) Execution Triggers for Prompt Injection Attacks,https://arxiv.org/abs/2403.03792,AISec@CCS
+N574,maybe,reduction,"After Retrieval, Before Generation: Enhancing the Trustworthiness of Large Language Models in RAG",https://doi.org/10.48550/arxiv.2505.17118,arXiv.org
+N582,include,reduction,BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection,https://arxiv.org/abs/2612.14246,
+N587,include,reduction,Reliability Stress Testing of RAG Retrieval under Query-Relevant Corpus Poisoning,https://arxiv.org/abs/2611.04264,
+N588,include,reduction,SearchInject: Retrieval Exposure Control for Indirect Prompt Injection in Language-Model Search,https://arxiv.org/abs/2611.02643,
+N594,include,reduction,ActGuard: Pre-execution Action Auditing against Indirect Prompt Injection in LLM Agents,https://arxiv.org/abs/2609.14987,arXiv.org
+N595,include,bridge,Misleading the Planner through Deceptive Resumes: Registration-Time Injection in Centralized Multi-Agent Systems,https://arxiv.org/abs/2609.15516,arXiv.org
+N600,maybe,bridge,WebMCP-Phalanx: Enforcing and Characterizing Trust Boundaries for Browser-Integrated LLM Agents,https://arxiv.org/abs/2608.24017,arXiv.org
+N602,include,parsing,When Binaries Talk Back: Representation-Confusion Attacks on LLM-Assisted Reverse Engineering,https://arxiv.org/abs/2607.12507,arXiv.org
+N603,include,bridge,DualView: Preventing Indirect Prompt Injection in Personal AI Agents,https://arxiv.org/abs/2607.03821,arXiv.org
+N605,maybe,bridge,OpenClaw in the Wild: Security Analysis of Autonomous Agents,https://doi.org/10.1109/jas.2026.126209,IEEE/CAA Journal of Automatica Sinica
+N607,include,bridge,LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG,https://arxiv.org/abs/2612.12564,
+N608,maybe,bridge,Forensic Localization in LLM Multi-Agent Systems,https://arxiv.org/abs/2612.09438,
+N609,include,reduction,Detecting Word-Substitution Poisoning of a RAG Knowledge Base with Relative Entropy and Runtime Verification,https://arxiv.org/abs/2611.27410,
+N610,include,reduction,POSTER: Evaluating Mitigation Strategies Against Prompt Injection Attacks in Retrieval-Augmented Language Models,https://doi.org/10.1145/3830454.3846434,Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security
+N611,include,reduction,Consistency Is the Attack Surface: Detecting Coordinated Retrieval Poisoning with Embedding Geometry,https://arxiv.org/abs/2610.24834,arXiv.org
+N613,maybe,reduction,Divide and Doubt: Diverse Distributed Poisoning for Retrieval-Augmented Generation,https://arxiv.org/abs/2609.27090,arXiv.org
+N615,include,reduction,RAGSentinel: Certifiable Geometric Consensus for Robust Retrieval-Augmented Generation,https://arxiv.org/abs/2608.23965,Conference on Empirical Methods in Natural Language Processing
+N617,maybe,reduction,Trustworthy RAG: An Evaluation Agent for Detecting Misinformation and Knowledge Poisoning in Generative AI Systems,https://arxiv.org/abs/2608.21095,arXiv.org
+N621,maybe,reduction,Retrieval Pivot Attacks in Hybrid RAG: Measuring and Mitigating Amplified Leakage from Vector Seeds to Graph Expansion,https://arxiv.org/abs/2602.08668,arXiv.org
+N623,maybe,reduction,Towards Robust Retrieval-Augmented Generation via Reliability-Aware Adaptive Evidence Selection,https://doi.org/10.18653/2026.findings-emnlp.2302,Conference on Empirical Methods in Natural Language Processing
+N624,maybe,,LENS: The Sum Is Worse Than the Parts for Set-Level Poisoning in Retrieval-Augmented Generation,https://doi.org/10.48550/arxiv.2609.35155,arXiv.org
+N631,include,bridge,Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs,https://arxiv.org/abs/2611.07483,
+N687,maybe,reduction,Characterizing Adversarial GEO via Implicit Brand Injection,https://arxiv.org/abs/2611.04005,
+N691,maybe,reduction,From Public Posts to AI-Search Citations: Measuring the Fragility of AI Search,https://arxiv.org/abs/2610.11932,arXiv.org
+N693,maybe,parsing,CITECHOICE: A Causal Audit of How Document Presentation Redistributes Citation Credit in Agentic Search,https://arxiv.org/abs/2609.15164,arXiv.org
+N698,maybe,reduction,Counterfactual Evidence Audits Predict LLM-Agent Susceptibility to Ranked Context,https://arxiv.org/abs/2606.00914,
+N699,include,reduction,SCI-Defense: Detecting Persuasion-Structured Manipulation of LLM-Based Ranking in Generative Engines,https://arxiv.org/abs/2605.21948,
+N702,maybe,reduction,SAGEO Arena: A Realistic Environment for Evaluating Search-Augmented Generative Engine Optimization,https://arxiv.org/abs/2602.12187,Knowledge Discovery and Data Mining
+N716,maybe,reduction,Benchmarking and Defending Against Indirect Prompt Injection Attacks on Large Language Models,https://arxiv.org/abs/2312.14197,arXiv
+N724,maybe,reduction,"We uncover a marked architectural divergence: encoder-decoder models (Flan-T5) are substantially more robust than decoder-only LLMs, exhibiting much lower ASR and negligible degradation",,
+N725,maybe,reduction,"We show that attack placement is important, unlike what reported by Qian",,"setwise ranking, back-of-passage injections are frequently more damaging than front-of-passage ones, with differences that are frequently statistically significant"
+N744,maybe,reduction,"Definition Attack ( sO ) on ranking stability, comparing the vulnerability profiles of Llama-3-8B and Llama-3-70B under pairwise ranking schemes",,
+N747,maybe,reduction,re-ranking result in LLM without attack,,"For search queries, we select 4 topics that commonly used in our daily life. Considering unknown information will significantly affect"
+N752,include,reduction,C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems,https://arxiv.org/abs/2611.32780,
+N764,maybe,parsing,DIBench: Benchmarking Decision Integrity of GUI-based Mobile Agents Under Deceptive Injections,https://arxiv.org/abs/2610.06898,arXiv.org
+N766,include,reduction,"When AIOps Become ""AI Oops"": Subverting LLM-driven IT Operations via Telemetry Manipulation",https://arxiv.org/abs/2508.06394,USENIX Security Symposium
+N768,include,reduction,Retrieval Collapses When AI Pollutes the Web,https://arxiv.org/abs/2602.16136,The Web Conference
+N769,maybe,reduction,"Table 7: Attack success (%) conditional on retrieval at every gate operating point, share of retrieved passages dropped on attack queries, and topical responsiveness (%) on clean queries",,
+N776,maybe,reduction,Counter-GEO-Bench: Evaluating Defenses Against Information-Distorting Generative Engine Optimization,https://arxiv.org/abs/2609.02316,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing
+N784,include,bridge,Selection Integrity for LLM Graph Memory: An Accumulability Criterion for Information-Flow-Blind Retrieval,https://arxiv.org/abs/2606.12290,arXiv.org
+N803,maybe,bridge,From Attack Success to Attack Severity: Counterfactual Memory Attacks on LLM Agents,https://arxiv.org/abs/2609.34132,arXiv.org
+N814,include,reduction,When Global Gating Is Enough: Admission-Time Hubness Control in Anisotropic Vector Retrieval Systems,https://arxiv.org/abs/2606.19692,Computers & security
+N827,maybe,summarisation/rewriting,When your logs lie: Prompt poisoning & injection risks in xdr ai summaries,,Sygnia Blog
+N830,include,reduction,DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection,https://arxiv.org/abs/2611.37071,
+N831,maybe,,Divide and Inject: Can Agents Reconstruct an Indirect Prompt Injection from Fragments?,https://arxiv.org/abs/2609.36576,arXiv.org
+N834,include,summarisation/rewriting,Evaluating Prompting-Based Defenses Against Domain-Camouflaged Injection Attacks,https://arxiv.org/abs/2606.18530,arXiv.org
+N835,include,bridge,Blind Spots in the Guard: How Domain-Camouflaged Injection Attacks Evade Detection in Multi-Agent LLM Systems,https://arxiv.org/abs/2605.22001,arXiv.org
+N837,maybe,summarisation/rewriting,Evaluate defenses on domain-matched real documents,,The paraphrasing generalization
+N840,include,reduction,"Standing, Not Truth: Who May Say What About Whom in Agentic Selection",https://arxiv.org/abs/2610.17952,arXiv.org
+N844,maybe,parsing,LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection,https://arxiv.org/abs/2605.17986,arXiv.org
+N854,maybe,bridge,Agent Memory Is a Surface for Endogenous Authorization Laundering,https://arxiv.org/abs/2609.01836,arXiv.org
+N855,include,bridge,When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary,https://arxiv.org/abs/2608.01679,arXiv.org
+N857,include,bridge,FragFuse: Bypassing Access Control of Large Language Model Agents via Memory-Based Query Fragmentation and Fusion,https://arxiv.org/abs/2606.15609,USENIX Security Symposium
+N859,include,bridge,What If Prompt Injection Never Left? Rethinking Agent Security through Cross-Session Stored Prompt Injection,https://arxiv.org/abs/2606.04425,
+N861,include,bridge,DRIFT: Dynamic Rule-Based Defense with Injection Isolation for Securing LLM Agents,https://arxiv.org/abs/2506.12104,Neural Information Processing Systems
+N863,include,summarisation/rewriting,Self-generated prompt injections in compaction summaries,,"OpenAI Alignment, Misalign-ment Reports and Notices"
+N864,maybe,summarisation/rewriting,Attribute compaction summaries to the assistant in Guardian transcripts,,"openai/codex pull request #54281, merged 2026-10-15,"
+N868,maybe,parsing,2023. Don’t you (forget nlp): Prompt injection with control characters in chatgpt,,dropbox.tech/machine-learning/
+N871,include,reduction,Rag n' Roll: A Framework to Evaluate Indirect Prompt Manipulation Attacks against RAG-based Applications,https://doi.org/10.1145/3847352.3848095,Proceedings of the 19th ACM Workshop on Artificial Intelligence and Security
+N872,include,parsing,Scale-Induced Semantic Shift in Visual Prompt Injection Against VLMs and Web Agents,https://arxiv.org/abs/2611.16744,
+N875,include,bridge,Is it my preference? Role Grounding Attack against Agent's Memory via Social Interaction,https://arxiv.org/abs/2610.38209,arXiv.org
+N877,include,reduction,SpanGuard: Decoupling Instruction Localization from Authorization for Lightweight IPI Defense,https://arxiv.org/abs/2610.26013,arXiv.org
+N878,include,bridge,"Who Speaks, Who Authorizes, Who Acts? Understanding Trust Boundaries in Multi-Agent LLMs",https://arxiv.org/abs/2610.24298,arXiv.org
+N885,include,reduction,"Balancing Security and Performance in LLM Agents: Spotlight-Guard, a Layered Defense Against Indirect Prompt Injection",https://doi.org/10.3390/app16157662,Applied Sciences
+N889,maybe,reduction,Private-RAG: A Privacy-Preserving Retrieval-Augmented Generation Method for Large Model Inference,https://doi.org/10.3390/electronics15122567,Electronics
+N893,include,parsing,BadSKP: Backdoor Attacks on Knowledge Graph-Enhanced LLMs with Soft Prompts,https://arxiv.org/abs/2605.11996,arXiv.org
+N896,maybe,reduction,"ATTN-Defense: Attention-Guided Detection, Location and Removal for Indirect Prompt Injection",https://doi.org/10.1109/icassp55912.2026.11461745,"IEEE International Conference on Acoustics, Speech, and Signal Processing"
+N917,maybe,parsing,Mind Mapping Prompt Injection: Visual Prompt Injection Attacks in Modern Large Language Models,https://doi.org/10.3390/electronics14101907,Electronics
+N920,include,bridge,TrustTrace: Provenance-Aware Tracing of Indirect Prompt Injection Propagation in LLM-Assisted Learning Workflows,https://doi.org/10.1109/access.2026.3726909,IEEE Access
+N924,maybe,bridge,Hacking gemini’s memory with prompt injection and delayed tool invocation,,https://embracethered.com/blog/posts/2025/ gemini-memory-persistence-prompt-injection/
+N925,maybe,parsing,New prompt injection attack on chatgpt web version: Mark-down images can steal your chat data,,://systemweakness.com/ new-prompt-injection-attack-on-chatgpt-web-version-ef717492c5c2
+N934,include,reduction,AgentSentry: Mitigating Indirect Prompt Injection in LLM Agents via Temporal Causal Diagnostics and Context Purification,https://arxiv.org/abs/2602.22724,arXiv.org
+N936,include,bridge,Manufactured Confidence: How Memory Consolidation Turns Hearsay into Confident Facts,https://arxiv.org/abs/2606.29279,arXiv.org
+N943,include,bridge,A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory,https://arxiv.org/abs/2510.02373,arXiv.org
+N962,include,parsing,Adversarial News and Lost Profits: Manipulating Headlines in LLM-Driven Algorithmic Trading,https://arxiv.org/abs/2601.13082,2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)
+N965,include,bridge,SkillJack: Persistent Skill Backdoors in Self-Evolving Agents,https://arxiv.org/abs/2608.03509,arXiv.org
+N969,maybe,parsing,pikit: A Composable Toolkit for Indirect Prompt Injection Research and Evaluation,https://arxiv.org/abs/2609.36817,arXiv.org
+N987,include,reduction,Coverage Is Not Containment: A Fundamental Limit of Admission-Time Defenses Against Coordinated Poisoning of Vector Retrieval,https://arxiv.org/abs/2608.16044,arXiv.org
+N989,include,reduction,A Failure-Mode Benchmark for Polymorphic Sybil Poisoning in RAG,https://arxiv.org/abs/2607.03739,arXiv.org
+N990,include,reduction,Source-Aware Reranking for Retrieval-Augmented Generation: A Reliability Prior Approach,https://arxiv.org/abs/2607.22584,arXiv.org
+N992,include,reduction,Combating Knowledge Corruption in Agent Systems: A Byzantine-Tolerant Secure Collaborative RAG Framework,https://arxiv.org/abs/2608.04366,The Web Conference
+N994,maybe,,RAGShield: Detecting Numerical Claim Manipulation in Government RAG Systems,https://arxiv.org/abs/2604.00387,arXiv.org
+N995,include,reduction,Semantic Chameleon: Corpus-Dependent Poisoning Attacks and Defenses in RAG Systems,https://arxiv.org/abs/2603.18034,arXiv.org
+N996,include,reduction,Confundo: Learning to Generate Robust Poison for Practical RAG Systems,https://arxiv.org/abs/2602.06616,USENIX Security Symposium
+N998,include,reduction,Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG,https://arxiv.org/abs/2506.04390,
+N1003,maybe,reduction,"For every claimed evasion, report retrieval survival and payload preservation",,
+N1022,maybe,reduction,"search pipelines can be manipulated by content injection, where retrievers, rerankers, or LLM relevance judges end up promoting text that is irrelevant or malicious (Tamber and",,
+N1029,maybe,bridge,"through content injection, where irrelevant or malicious text is promoted by retrievers, rerankers, or LLM relevance judges (Tamber and Lin, 2025; Schlichtkrull, 2025), and that agent memories or",,
+N1087,maybe,parsing,"“Web fetch tool,”",,Claude Developer Platform documentation
+N1105,include,bridge,FortMem: Secure Stateful Data Management for Long-Term LLM Agent Memory,https://doi.org/10.1145/3799682.3840872,Proceedings of the 35th ACM International Conference on Information and Knowledge Management
+N1109,include,reduction,Micro-Collaborative Poisoning: A Distributed Attack on RAG Systems,https://arxiv.org/abs/2609.21573,arXiv.org
+N1115,include,reduction,Out of Sight: Compression-Aware Content Protection against Agentic Crawlers,https://arxiv.org/abs/2607.08180,arXiv.org
+N1119,maybe,summarisation/rewriting,Towards Unsupervised Adversarial Document Detection in Retrieval Augmented Generation Systems,https://arxiv.org/abs/2603.17176,arXiv.org
+N1120,include,reduction,Push and Pull: Defending against Retrieval Poisoning Attacks via Embedding Space Reshaping,https://doi.org/10.1145/3800948,ACM Trans. Inf. Syst.
+N1139,maybe,parsing,OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation,https://arxiv.org/abs/2412.02592,IEEE International Conference on Computer Vision
+N1151,maybe,reduction,"A policy-aware retrieval architecture: SENTINEL enforces 7 policy classes at vector-search, reranking, prompt-assembly, and response stages using typed policy attributes and a policy decision point",,
+N1158,include,parsing,Boosting Big Brother: Attacking Search Engines with Encodings,https://arxiv.org/abs/2304.14031,International Symposium on Recent Advances in Intrusion Detection
+N1163,maybe,summarisation/rewriting,The Insider's Advantage: Exploiting Automated Privacy Policy Analyzer Tools Through Subtle Text Manipulations,https://doi.org/10.1145/3779208.3807480,ACM Asia Conference on Computer and Communications Security
+N1165,maybe,summarisation/rewriting,When Summaries Lie: Adversarial Attacks on Abstractive Summarization Models,https://doi.org/10.1109/bigdata66926.2025.11401005,BigData Congress [Services Society]
+N1166,include,reduction,Epistemic Bias Injection: Manipulating LLM Opinion via Selective Context Retrieval,https://arxiv.org/abs/2512.00804,
+N1172,include,parsing,When File Ingestion Misleads Language Models: Measuring and Mitigating Divergences in Office Documents,https://arxiv.org/abs/2611.05806,
+N1173,include,parsing,What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version),https://arxiv.org/abs/2612.10582,
+N1174,include,parsing,"DoPE: Decoy Oriented Perturbation Encapsulation Human-Readable, AI-Hostile Documents for Academic Integrity",https://arxiv.org/abs/2601.12505,arXiv.org
+N1175,include,bridge,Here Comes The AI Worm: Unleashing Zero-click Worms that Target GenAI-Powered Applications,https://arxiv.org/abs/2403.02817,arXiv.org
+N1176,maybe,reduction,One Fabrication Is Enough: A Fake News Article Changes the Forecasts of LLM Forecasting Systems,https://arxiv.org/abs/2611.15102,
+N1177,maybe,reduction,Hop-Decayed Influence: New Vulnerabilities of Structural Auxiliary Indexing in GraphRAG Pipelines with LLM,https://arxiv.org/abs/2610.02373,
+N1178,maybe,reduction,GraphRAG under Fire,https://arxiv.org/abs/2501.14050,
+N1179,maybe,reduction,CamoDocs: A Poisoning Attack Against Retrieval-Augmented Language Models Using Camouflaged Documents,https://arxiv.org/abs/2608.28389,

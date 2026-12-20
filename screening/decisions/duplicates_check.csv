@@ -1,0 +1,13 @@
+rid_a,rid_b,reason,titles
+A278,S23,title word overlap 6,Manipulating LLM Web Agents with Indirect Prompt Inject || I-GCG-Enhanced Indirect Prompt Injection Against LLM We
+A250,A29,title word overlap 3,Secure Retrieval-Augmented Generation against Poisoning || Signed but Steerable: Measuring and Closing the Text-Ve
+A250,A9,title word overlap 4,"Secure Retrieval-Augmented Generation against Poisoning || Reranker Helps, but Not Enough: Towards Strong Poisonin"
+A250,A91,title word overlap 3,Secure Retrieval-Augmented Generation against Poisoning || Defending Retrieval-Augmented Intrusion Detection Again
+A250,L2,title word overlap 3,Secure Retrieval-Augmented Generation against Poisoning || DeRAG: Black-box Adversarial Attacks on Multiple Retrie
+A250,S200,title word overlap 4,Secure Retrieval-Augmented Generation against Poisoning || A Few Words Can Distort Graphs: Knowledge Poisoning Att
+A250,S63,title word overlap 4,Secure Retrieval-Augmented Generation against Poisoning || SilentRetrieval: Hijacking Retrieval-Augmented Generati
+A250,S68,title word overlap 4,Secure Retrieval-Augmented Generation against Poisoning || Adversarial Hubness Detector: Detecting Hubness Poisoni
+A250,S74,title word overlap 3,Secure Retrieval-Augmented Generation against Poisoning || GHP: Hardening Graph‐Based Reranking Defense for Poison
+A250,A79,title word overlap 3,Secure Retrieval-Augmented Generation against Poisoning || CamoDocs: A Poisoning Attack Against Retrieval-Augmente
+A250,B550,title word overlap 3,Secure Retrieval-Augmented Generation against Poisoning || Cite Unseen: Measuring Citation-Channel Vulnerabilities
+B13,B56,title word overlap 3,StealthRank: LLM Ranking Manipulation via Stealthy Prom || GEO-Bench: Benchmarking Ranking Manipulation in Generat

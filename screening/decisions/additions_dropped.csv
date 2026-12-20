@@ -1,0 +1,24 @@
+rid,reason,title
+A270,already on the original reading list (A270),Too Easily Fooled? Prompt Injection Breaks LLMs on Frustratingly Simple Multiple-Choice Questions
+A306,already on the original reading list (A306),Attention is All You Need Until You Need Retention
+A91,already on the original reading list (A91),Defending Retrieval-Augmented Intrusion Detection Against Knowledge Poisoning and Prompt Injection
+B28,duplicate of A251 (near title),2026. Artifact of When Compression Becomes an Attack Surface: Black-Box Attacks on Prompt-Compressed
+N1025,duplicate of N11 (near title),2025. Defending against knowledge poisoning attacks during retrieval-augmented generation
+N1144,duplicate of N998 (same id),Through the Stealth Lens: Rethinking Attacks and Defenses in RAG
+N13,duplicate of L1 (same id),"Illusions of Relevance: Arbitrary Content Injection Attacks Deceive Retrievers, Rerankers, and LLM J"
+N145,duplicate of B75 (same id),TrustRAG: Enhancing Robustness and Trustworthiness in RAG
+N167,duplicate of N699 (same id),SCI-Defense: Defending Manipulation Attacks from Generative Engine Optimization
+N190,duplicate of B78 (near title),2024. Certifi-ably robust rag against retrieval corruption
+N202,duplicate of B554 (near title),Black-Box Adversarial Memory Injection Attacks on Long-Term Memory-Augmented Large Language Models
+N226,duplicate of B36 (near title),"2025b. Invisible prompts, visible threats: Malicious font injection in external resources for large "
+N544,duplicate of N572 (near title),2024. Neural Exec: Learning (and Learning from) Execution Triggers for Prompt Injection At-tacks
+N852,duplicate of A310 (near title),2024. Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems
+N984,duplicate of B78 (near title),2025. Cer-tifiably Robust RAG against Retrieval Corruption Attacks
+S16,duplicate of A191 (same id),Kill-Chain Canaries: Stage-Level Tracking of Prompt Injection Across Attack Surfaces and Model Safet
+S20,already on the original reading list (S20),Security Assessment of DeepSeek Harness with A.I.G: Evaluating Resistance to Indirect Prompt Injecti
+S36,duplicate of S5 (same title),EB-AIOps: Evidence-Bound and Injection-Resilient Intelligent Triage for Cloud Security Logs
+S38,already on the original reading list (S38),AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents
+S77,already on the original reading list (S77),SENTINEL: Retrieval-Time Governance for Enterprise RAG A Controlled Red-Team Benchmark for Policy-Aw
+S78,duplicate of S68 (same id),HubScan: Detecting Hubness Poisoning in Retrieval-Augmented Generation Systems
+N559,"duplicate of A195 on the original reading list (ProGRank, arXiv 2603.22934)",Probe-Gradient Reranking for Defending Corpus Poisoning 17
+N1179,duplicate of A79 (same arXiv 2608.28389; the snowball record carried only a title fragment),CamoDocs: A Poisoning Attack Against Retrieval-Augmented Language Models Using Camouflaged Documents
