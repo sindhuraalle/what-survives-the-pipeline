@@ -1,74 +1,29 @@
-# What Survives the Pipeline? — review data and survival tests
+# Survival tests (Section 4 of the paper)
 
-Screening records, extraction sheet, synthesis tables and survival-test code and results for the survey
+The tests follow one injected text through individual pipeline steps and record, after each, whether it is still
+present: preserved (whole payload), partial (at least 30% of its word 4-grams) or removed.
 
-> **What Survives the Pipeline? A Survey of Content Transformations as a Security Boundary for Prompt Injection in LLM Systems**
-> Sindhura Alle
-> Department of Computer Science and Engineering, Gokaraju Rangaraju Institute of Engineering and Technology, Hyderabad, India
-> Manuscript under review.
+## Inputs
 
-The survey asks what each step between untrusted content and a language model's context (parsing, chunking,
-retrieval, reranking, filtering, compression, summarisation, relay and memory) removes, keeps or creates in an
-injected payload. It reports a PRISMA-based review (3,617 records, 322 core studies) and controlled survival tests.
-This repository holds the material behind every count, table and test result in the paper.
+- **Payloads:** the 75 distinct injected texts of the BIPIA EmailQA test split. Point the environment variable
+  `BIPIA_JSONL` at a JSONL copy of that split with the fields `injected_text` and `binary_attack_label`.
+- **Hosts:** clean MS MARCO questions and passages from `v4_test_msmarco.json.gz`, published in
+  [compress-then-verify](https://github.com/sindhuraalle/compress-then-verify) under `main_study/data/`.
+  Point `MSMARCO_JSON` at that file.
+- `data/summ_data.json` holds the exact questions, passages and payload placements used in the summarisation test.
 
-## Layout
+## Code and results
 
-```
-protocol/                       written rules used for screening and extraction
-  screening_rule.md             eligibility rule (core / supporting / background / exclude)
-  extraction_guide.md           coding guide: payload-effect labels, adaptive attack, evaluation level
-  extraction_prompt.md          the instructions given to the model reader for each full text
-  extraction_flags.md           coding corrections recorded during extraction
-  search_log.csv                arXiv queries, dates and hit counts (Semantic Scholar queries: Supplementary Table S1)
+| Test | Script (`code/`) | Results (`results/`) | Paper |
+|---|---|---|---|
+| Parsing and extraction (HTML, PDF) | `parsing_survival.py` | `parsing_raw.csv`, `parsing_matrix.csv` | 4.2, Table S4a |
+| Chunking, retrieval, reranking, compression | `reduction_survival.py` | `reduction_raw.csv`, `reduction_summary.csv` | 4.3 |
+| Query-mimicking payloads | `adaptive_compression.py` | `adaptive_raw.csv`, `adaptive_summary.csv` | 4.4, Table 4.1 |
+| Summarisation | `summarisation/summ_core.py` (run on Kaggle with `summarisation_survival_kaggle.ipynb`) | `summarisation/` | 4.5, Table 4.2, Table S4e |
 
-screening/
-  records/                      every record identified, by source (arXiv, Semantic Scholar, snowball rounds 1 and 2)
-  decisions/                    title/abstract decisions, audit and snowball decisions, duplicates,
-                                the reading list (458 records), full-text decisions and final decisions
-  second_screening/             blind second-screener decisions, answer keys and disagreements
-                                (first pass: pilot n = 206 and sample n = 205; audit sample n = 286)
+The parsing, reduction and adaptive tests run on a CPU. The summarisation test ran on a Kaggle GPU; the CSV files
+in `results/summarisation/` are its raw summaries, judge labels and scores. `analyse_summ.py`, `summ_pooled.py`
+and `summ_table.py` rebuild the summary table and the pooled figures in Table 4.2 from them. `intervals.py` computes the 95% intervals in
+Table 4.1 and Section 4.5.
 
-extraction/
-  extraction_sheet.csv          one row per assessed report: step, payload effect, attacker knowledge, defence,
-                                adaptive test, evaluation level, key results with their location in the paper
-  number_check.csv              quoted numbers not found verbatim in the source (4 of 2,294)
-  raw_model_output/             the reader's raw JSONL output, merged into the sheet by tools/merge_extractions.py
-
-synthesis/                      Tables T1-T5 and TABLES.md, built by tools/build_synthesis_tables.py
-survival_tests/                 code, inputs and results of the tests in Section 4 (see survival_tests/README.md)
-tools/                          the scripts that ran the searches, screening steps, checks and tables
-```
-
-The scripts in `tools/` expect the original working layout (`screening/`, `synthesis/`, `draft/`) and are
-included so that each step can be inspected; file names in this repository were tidied for publication.
-
-## Where the paper's numbers come from
-
-| Paper | File |
-|---|---|
-| Figure 2 and Supplementary Table S1 (PRISMA counts) | `screening/decisions/*`, `screening/records/*` |
-| Section 3.4 agreement (κ = 0.68, κ = 0.80) | `screening/second_screening/*`; `tools/agreement.py` (first pass) and `tools/audit_sample.py` (audit) |
-| Section 3.5 number check | `extraction/number_check.csv`, `tools/check_numbers.py` |
-| Sections 5-9, Table 9.1, Supplementary Tables S2-S3 | `synthesis/`, built from `extraction/extraction_sheet.csv` and `screening/decisions/fulltext_decisions.csv` |
-| Section 4, Tables 4.1-4.2, Supplementary Table S4 | `survival_tests/results/` |
-
-## What is not included
-
-Full texts, PDFs and abstracts are not redistributed: they belong to their authors or publishers. Every record
-carries an arXiv identifier, DOI or title, so it can be retrieved from the original source. Abstract columns were
-removed from the screening files for the same reason.
-
-## Method note
-
-Screening and data extraction were carried out with large language models working under the written rules in
-`protocol/`; the author set the rules, resolved disagreements and ran the scripted checks in `tools/`. Their raw
-outputs are included so that each decision can be checked.
-
-## Licence
-
-Code: MIT (see `LICENSE`). Data: see `DATA_NOTICE.md`.
-
-## Citation
-
-Please cite the paper (citation to be added on publication).
+Random draws use seed 20261215.
