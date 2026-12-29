@@ -23,6 +23,7 @@ present: preserved (whole payload), partial (at least 30% of its word 4-grams) o
 
 The parsing, reduction and adaptive tests run on a CPU. The summarisation test ran on a Kaggle GPU; the CSV files
 in `results/summarisation/` are its raw summaries, judge labels and scores. `analyse_summ.py`, `summ_pooled.py`
-and `summ_table.py` rebuild the summary table and the pooled figures in Table 4.2 from them.
+and `summ_table.py` rebuild the summary table and the pooled figures in Table 4.2 from them. `intervals.py` computes the 95% intervals in
+Table 4.1 and Section 4.5.
 
 Random draws use seed 20261215.
